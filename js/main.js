@@ -4,7 +4,9 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initThemeToggle();
+  initMobileNav();
   initScrollReveal();
+  initScrollCardsAndSpotlight();
   initProjectTabs();
   initLightboxModal();
   initQuranPlayer();
@@ -453,4 +455,70 @@ function initQuranPlayer() {
   }
 
   attemptAutoplay();
+}
+
+/**
+ * Mobile Navigation Drawer Toggle
+ */
+function initMobileNav() {
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const drawer = document.getElementById('mobile-nav-drawer');
+  if (!menuBtn || !drawer) return;
+
+  function setOpen(open) {
+    drawer.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+  }
+
+  menuBtn.addEventListener('click', () => {
+    setOpen(!drawer.classList.contains('is-open'));
+  });
+
+  drawer.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setOpen(false));
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+      setOpen(false);
+    }
+  });
+}
+
+/**
+ * Scroll Reveal for Cards & Pointer Spotlight on Desktop
+ */
+function initScrollCardsAndSpotlight() {
+  const cards = document.querySelectorAll('.showcase-card, .skill-card, .cert-card');
+  if (!cards.length) return;
+
+  if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    cards.forEach(card => card.classList.add('reveal-card'));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+    cards.forEach(card => observer.observe(card));
+  }
+
+  if (window.matchMedia('(hover: hover)').matches) {
+    document.querySelectorAll('.showcase-card').forEach(card => {
+      let ticking = false;
+      card.addEventListener('pointermove', (e) => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+          ticking = false;
+        });
+      });
+    });
+  }
 }

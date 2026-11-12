@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Mobile Navigation Drawer & Responsive Breakpoints
+   ========================================================================== */
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--border2);
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.mobile-nav-drawer {
+  display: none;
+  position: fixed;
+  top: 68px;
+  left: 1rem;
+  right: 1rem;
+  z-index: 99;
+  padding: 1rem;
+  border-radius: 16px;
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  box-shadow: 0 20px 50px var(--card-shadow);
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mobile-nav-drawer.is-open {
+  display: flex;
+}
+
+.mobile-nav-drawer a {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-nav-drawer a:hover {
+  background: var(--bg3);
+}
+
+@media (min-width: 769px) and (max-width: 1080px) {
+  .hero {
+    gap: 2.5rem;
+    padding: 7rem 2rem 4rem;
+  }
+  .hero-image-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+  .modern-showcase-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+  .replay-intro-btn span {
+    display: none;
+  }
+  .nav-cta {
+    display: none;
+  }
+  .hero-title {
+    font-size: clamp(2.35rem, 10vw, 3.25rem);
+  }
+  .hero-actions {
+    gap: 0.65rem;
+  }
+  .hero-actions .btn-primary,
+  .hero-actions .btn-ghost {
+    min-height: 44px;
+  }
+}
+

@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sketch-intro.css">
+<link rel="stylesheet" href="css/responsive-nav.css">
 </head>
 <body>
 <script>
@@ -17,46 +19,76 @@
   }
 </script>
 
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress-bar" aria-hidden="true"></div>
+
+<!-- Hand-Drawn Sketch Intro Overlay & Animated Stylus Cursor -->
+<div id="sketch-overlay" class="sketch-overlay" aria-hidden="true">
+  <svg id="sketch-svg" class="sketch-svg"></svg>
+</div>
+<div id="sketch-cursor" class="sketch-cursor" aria-hidden="true">
+  <div class="sketch-cursor-ring"></div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+    <path d="M4 4L19 10.5L12.5 12.8L10.2 19.5L4 4Z" fill="#4f8cff" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/>
+  </svg>
+</div>
+<button id="sketch-skip-btn" class="sketch-skip-btn is-hidden" type="button" aria-label="Skip intro animation">Skip Intro ✕</button>
+
 <div class="blob blob-1"></div>
 <div class="blob blob-2"></div>
 
 <nav>
-  <a href="#" class="nav-logo">MZ<span>.</span></a>
+  <a href="#" class="nav-logo" data-sketch="logo">MZ<span>.</span></a>
   <ul class="nav-links">
     <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#certifications">Certificates</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <div style="display: flex; align-items: center; gap: 1rem;">
+  <div style="display: flex; align-items: center; gap: 0.75rem;">
+    <button id="replay-intro-btn" class="replay-intro-btn" type="button" title="Replay Hand-Drawn Intro" aria-label="Replay Hand-Drawn Intro">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg>
+      <span>Replay</span>
+    </button>
     <!-- Theme Toggle Switcher -->
     <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme" title="Toggle Light/Dark Theme">
       <svg class="sun-icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
       <svg class="moon-icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
     </button>
     <a href="mailto:mohamed.zidanx99@gmail.com" class="nav-cta">Hire me</a>
+    <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
   </div>
 </nav>
+
+<div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile navigation">
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certificates</a>
+  <a href="#contact">Contact</a>
+  <a href="mailto:mohamed.zidanx99@gmail.com" style="color: var(--accent);">Hire me →</a>
+</div>
 
 <main>
 
   <!-- HERO -->
   <div class="hero">
     <div class="hero-content">
-      <div class="hero-eyebrow">
+      <div class="hero-eyebrow" data-sketch="eyebrow">
         <div class="status-dot"></div>
         <span class="eyebrow-text">Available for Freelance & Company Roles · Suez, Egypt</span>
       </div>
       <h1 class="hero-title">
         Mohamed<br>
-        <span class="line2">Zidan<span class="accent">.</span></span>
+        <span class="line2" data-sketch="title">Zidan<span class="accent">.</span></span>
       </h1>
       <p class="hero-sub">
         Junior Flutter Developer building <strong>mobile, Windows desktop</strong> and <strong>high-performance web apps</strong> — Clean Architecture, real backends, and modern digital platforms delivered to real clients.
       </p>
 
       <!-- QURAN AUDIO PLAYER CARD -->
-      <div class="hero-player-container">
+      <div class="hero-player-container" data-sketch="player">
         <div class="hp-header">
           <div class="hp-title-info">
             <div class="hp-icon-wrapper">📖</div>
@@ -65,7 +97,7 @@
               <div class="hp-reciter">القارئ فارس عباد</div>
             </div>
           </div>
-          <audio id="hero-audio" src="https://server8.mp3quran.net/frs_a/020.mp3" autoplay preload="auto"></audio>
+          <audio id="hero-audio" src="https://server8.mp3quran.net/frs_a/020.mp3" preload="metadata"></audio>
         </div>
         <div class="hp-controls">
           <button id="hp-play-btn" class="hp-play-btn" aria-label="Play">
@@ -97,7 +129,7 @@
         </div>
       </div>
 
-      <div class="hero-actions">
+      <div class="hero-actions" data-sketch="actions">
         <a href="#projects" class="btn-primary">
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
           View Projects
@@ -134,8 +166,8 @@
     </div>
     <div class="hero-image-wrapper">
       <div class="hero-image-glow"></div>
-      <div class="hero-image-frame">
-        <img src="assets/image/zidan_portrait.jpg" alt="Mohamed Zidan Portrait">
+      <div class="hero-image-frame" data-sketch="portrait">
+        <img src="assets/image/zidan_portrait.jpg" alt="Mohamed Zidan Portrait" width="340" height="340" fetchpriority="high" loading="eager" decoding="async">
       </div>
     </div>
   </div>
@@ -217,7 +249,7 @@
       <!-- SHOWCASE CARD 1: Clean Code Laundry (Astro) -->
       <div class="showcase-card theme-astro" data-category="web">
         <div class="showcase-preview-frame" data-open-project="cleancode-laundry" title="Click to view Clean Code Laundry case study">
-          <img src="assets/image/cleancode_laundry_home.png" alt="Clean Code Laundry Platform Preview" class="showcase-preview-img">
+          <img src="assets/image/cleancode_laundry_home.png" alt="Clean Code Laundry Platform Preview" class="showcase-preview-img" loading="lazy" decoding="async">
           <div class="showcase-preview-overlay">
             <span class="showcase-preview-badge badge-astro">⚡ Astro Framework · موقع حي</span>
             <span class="showcase-quick-explore-hint">
@@ -275,7 +307,7 @@
       <!-- SHOWCASE CARD 2: Laundry SaaS -->
       <div class="showcase-card theme-blue" data-category="saas mobile">
         <div class="showcase-preview-frame" data-open-project="laundry-saas" title="Click to view Laundry SaaS case study">
-          <img src="assets/image/super_admin_dashboard.png" alt="Laundry SaaS Platform Preview" class="showcase-preview-img">
+          <img src="assets/image/super_admin_dashboard.png" alt="Laundry SaaS Platform Preview" class="showcase-preview-img" loading="lazy" decoding="async">
           <div class="showcase-preview-overlay">
             <span class="showcase-preview-badge badge-blue">🧺 Multi-Tenant SaaS</span>
             <span class="showcase-quick-explore-hint">
@@ -327,7 +359,7 @@
       <!-- SHOWCASE CARD 2: Makhzani ERP -->
       <div class="showcase-card theme-emerald" data-category="saas">
         <div class="showcase-preview-frame" data-open-project="makhzani" title="Click to view Makhzani ERP case study">
-          <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani ERP Stock Dashboard" class="showcase-preview-img">
+          <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani ERP Stock Dashboard" class="showcase-preview-img" loading="lazy" decoding="async">
           <div class="showcase-preview-overlay">
             <span class="showcase-preview-badge badge-emerald">🏬 Enterprise ERP</span>
             <span class="showcase-quick-explore-hint">
@@ -379,7 +411,7 @@
       <!-- SHOWCASE CARD 3: Miss Safaa -->
       <div class="showcase-card theme-teal" data-category="web">
         <div class="showcase-preview-frame" data-open-project="miss-safaa" title="Click to view Miss Safaa case study">
-          <img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Platform" class="showcase-preview-img">
+          <img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Platform" class="showcase-preview-img" loading="lazy" decoding="async">
           <div class="showcase-preview-overlay">
             <span class="showcase-preview-badge badge-teal">📖 Flutter Web & SEO</span>
             <span class="showcase-quick-explore-hint">
@@ -435,7 +467,7 @@
       <!-- SHOWCASE CARD 4: Bookia Store -->
       <div class="showcase-card theme-purple" data-category="mobile">
         <div class="showcase-preview-frame" data-open-project="bookia" title="Click to view Bookia Store case study">
-          <img src="assets/image/bookia_home.png" alt="Bookia Mobile App Home" class="showcase-preview-img">
+          <img src="assets/image/bookia_home.png" alt="Bookia Mobile App Home" class="showcase-preview-img" loading="lazy" decoding="async">
           <div class="showcase-preview-overlay">
             <span class="showcase-preview-badge badge-purple">📚 Production Mobile App</span>
             <span class="showcase-quick-explore-hint">
@@ -487,7 +519,7 @@
       <!-- SHOWCASE CARD 5: Vaygoo -->
       <div class="showcase-card theme-orange" data-category="mobile web">
         <div class="showcase-preview-frame" data-open-project="vaygoo" title="Click to view Vaygoo case study">
-          <img src="assets/image/vaygoo_web.png" alt="Vaygoo Tourism Portal" class="showcase-preview-img">
+          <img src="assets/image/vaygoo_web.png" alt="Vaygoo Tourism Portal" class="showcase-preview-img" loading="lazy" decoding="async">
           <div class="showcase-preview-overlay">
             <span class="showcase-preview-badge badge-orange">🛎️ Tourism Platform</span>
             <span class="showcase-quick-explore-hint">
@@ -634,7 +666,7 @@
       <div class="cert-card reveal">
         <div class="cert-card-media gallery-card" style="cursor: pointer;" title="Click to view full certificate">
           <div class="cert-img-wrapper">
-            <img src="assets/image/eraasoft_flutter_certificate.jpg" alt="EraaSoft Flutter Diploma Certificate — Mohamed Zidan">
+            <img src="assets/image/eraasoft_flutter_certificate.jpg" alt="EraaSoft Flutter Diploma Certificate — Mohamed Zidan" loading="lazy" decoding="async">
             <div class="cert-overlay">
               <span class="cert-zoom-btn">
                 <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
@@ -679,7 +711,7 @@
       <div class="cert-card reveal">
         <div class="cert-card-media gallery-card" style="cursor: pointer;" title="Click to view full certificate">
           <div class="cert-img-wrapper">
-            <img src="assets/image/code_smarter_with_ai_certificate.png" alt="Code Smarter With AI Certificate — Mohamed Zidan">
+            <img src="assets/image/code_smarter_with_ai_certificate.png" alt="Code Smarter With AI Certificate — Mohamed Zidan" loading="lazy" decoding="async">
             <div class="cert-overlay">
               <span class="cert-zoom-btn">
                 <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
@@ -922,7 +954,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cleancode-laundry.com / Home</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/cleancode_laundry_home.png" alt="Clean Code Laundry Home Hero">
+                <img src="assets/image/cleancode_laundry_home.png" alt="Clean Code Laundry Home Hero" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">الواجهة الرئيسية وعرض الهوية (Hero & Value Proposition)</div>
@@ -941,7 +973,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cleancode-laundry.com / Services</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/cleancode_laundry_services.png" alt="Clean Code Laundry Services and Calculator">
+                <img src="assets/image/cleancode_laundry_services.png" alt="Clean Code Laundry Services and Calculator" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">دليل الخدمات وحاسبة السجاد التفاعلية (Services & Dynamic Calculator)</div>
@@ -1034,7 +1066,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">super_admin_dashboard.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/super_admin_dashboard.png" alt="Super Admin Dashboard Panel">
+                <img src="assets/image/super_admin_dashboard.png" alt="Super Admin Dashboard Panel" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">لوحة تحكم المدير العام (SaaS Admin Panel)</div>
@@ -1050,7 +1082,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">add_laundry_modal.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/super_admin_add_laundry.png" alt="Add Laundry Popup Modal">
+                <img src="assets/image/super_admin_add_laundry.png" alt="Add Laundry Popup Modal" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل مغسلة جديدة (Add Laundry Tenant)</div>
@@ -1066,7 +1098,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">add_cashier_modal.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/super_admin_add_cashier.png" alt="Add Cashier Modal Popup">
+                <img src="assets/image/super_admin_add_cashier.png" alt="Add Cashier Modal Popup" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تعيين حساب كاشير (Add Tenant Cashier)</div>
@@ -1086,7 +1118,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cashier_order_details.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/cashier_order_details.png" alt="Cashier Order Details">
+                <img src="assets/image/cashier_order_details.png" alt="Cashier Order Details" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تفاصيل الفاتورة والطلب (Live Order Details)</div>
@@ -1102,7 +1134,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cashier_sidebar_navigation.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/cashier_sidebar.png" alt="Cashier Sidebar Grid">
+                <img src="assets/image/cashier_sidebar.png" alt="Cashier Sidebar Grid" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">قائمة التحكم والإدارة (Sidebar Control)</div>
@@ -1121,7 +1153,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">delivery_home.jpg</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/delivery_home.jpg" alt="Delivery App Home Screen">
+                <img src="assets/image/delivery_home.jpg" alt="Delivery App Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">الشاشة الرئيسية للمندوب (Driver Home Screen)</div>
@@ -1137,7 +1169,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">delivery_new_order_1.jpg</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/delivery_new_order_1.jpg" alt="Delivery Register Order 1">
+                <img src="assets/image/delivery_new_order_1.jpg" alt="Delivery Register Order 1" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل طلب جديد — جزء 1 (Register Order - Client & Items)</div>
@@ -1153,7 +1185,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">delivery_new_order_2.jpg</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/delivery_new_order_2.jpg" alt="Delivery Register Order 2">
+                <img src="assets/image/delivery_new_order_2.jpg" alt="Delivery Register Order 2" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل طلب جديد — جزء 2 (Register Order - Finalize & Invoice)</div>
@@ -1288,7 +1320,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">dashboard_stock.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani Dashboard & Stock Balance">
+                <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani Dashboard & Stock Balance" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">لوحة رصيد المخزن (Stock Balance & Alerts)</div>
@@ -1304,7 +1336,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">add_item.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/makhzani_add_item.png" alt="Makhzani Add New Item">
+                <img src="assets/image/makhzani_add_item.png" alt="Makhzani Add New Item" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تكويد صنف جديد (Add & Code New Item)</div>
@@ -1323,7 +1355,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">returns_settlement.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/makhzani_returns_settlement.png" alt="Returns & Supplier Settlement">
+                <img src="assets/image/makhzani_returns_settlement.png" alt="Returns & Supplier Settlement" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">المرتجع وتسوية الموردين (Returns & Settlement)</div>
@@ -1339,7 +1371,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">movements_log.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/makhzani_movements_log.png" alt="Movements Log">
+                <img src="assets/image/makhzani_movements_log.png" alt="Movements Log" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">سجل الحركات المخزنية (Movement Audit Log)</div>
@@ -1358,7 +1390,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">audit_session.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/makhzani_audit_session.png" alt="Digital Stock Audit Session">
+                <img src="assets/image/makhzani_audit_session.png" alt="Digital Stock Audit Session" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">جلسة الجرد الرقمية (Digital Stock Audit Session)</div>
@@ -1485,7 +1517,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">miss-safaa.web.app</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Platform Landing Page">
+                <img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Platform Landing Page" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">الواجهة الرئيسية لمنصة صفاء زيدان (Miss Safaa Web Landing Page)</div>
@@ -1610,7 +1642,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_splash.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step1_splash.png" alt="Bookia Splash Screen">
+                <img src="assets/image/bookia_step1_splash.png" alt="Bookia Splash Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة التشغيل الترحيبية (Splash Screen)</div>
@@ -1626,7 +1658,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_welcome.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step2_welcome.png" alt="Bookia Welcome Screen">
+                <img src="assets/image/bookia_step2_welcome.png" alt="Bookia Welcome Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة الترحيب (Welcome Screen)</div>
@@ -1645,7 +1677,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_login.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step3_login.png" alt="Bookia Login Screen">
+                <img src="assets/image/bookia_step3_login.png" alt="Bookia Login Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل الدخول (Login Screen)</div>
@@ -1661,7 +1693,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_register.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step4_register.png" alt="Bookia Register Screen">
+                <img src="assets/image/bookia_step4_register.png" alt="Bookia Register Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">إنشاء حساب جديد (Register Screen)</div>
@@ -1680,7 +1712,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_forgot_password.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step5_forgot.png" alt="Bookia Forgot Password">
+                <img src="assets/image/bookia_step5_forgot.png" alt="Bookia Forgot Password" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">نسيان كلمة المرور (Forgot Password)</div>
@@ -1696,7 +1728,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_otp.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step6_otp.png" alt="Bookia OTP Verification">
+                <img src="assets/image/bookia_step6_otp.png" alt="Bookia OTP Verification" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">التحقق بالـ OTP (OTP Verification)</div>
@@ -1712,7 +1744,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_reset_password.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step7_reset.png" alt="Bookia Create New Password">
+                <img src="assets/image/bookia_step7_reset.png" alt="Bookia Create New Password" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تعيين كلمة مرور جديدة (Create New Password)</div>
@@ -1728,7 +1760,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_changed_success.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_step8_changed.png" alt="Bookia Password Changed Success">
+                <img src="assets/image/bookia_step8_changed.png" alt="Bookia Password Changed Success" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تأكيد نجاح التغيير (Password Changed)</div>
@@ -1747,7 +1779,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_home.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_home.png" alt="Bookia Home Screen">
+                <img src="assets/image/bookia_home.png" alt="Bookia Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة المتجر الرئيسية (Bookstore Home Screen)</div>
@@ -1763,7 +1795,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_wishlist.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_wishlist.png" alt="Bookia Wishlist Screen">
+                <img src="assets/image/bookia_wishlist.png" alt="Bookia Wishlist Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة المفضلة (Wishlist Screen)</div>
@@ -1779,7 +1811,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_cart.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/bookia_cart.png" alt="Bookia Cart Screen">
+                <img src="assets/image/bookia_cart.png" alt="Bookia Cart Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">سلة المشتريات (Cart Screen)</div>
@@ -1923,7 +1955,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">www.vaygoo.com</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/vaygoo_web.png" alt="Vaygoo Web Tourism Services Portal">
+                <img src="assets/image/vaygoo_web.png" alt="Vaygoo Web Tourism Services Portal" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">بوابة الخدمات السياحية على الويب (Vaygoo Web Portal)</div>
@@ -1942,7 +1974,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_login.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/vaygoo_login.png" alt="Vaygoo Mobile Login Screen">
+                <img src="assets/image/vaygoo_login.png" alt="Vaygoo Mobile Login Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل الدخول والمصادقة (Social & OTP Login)</div>
@@ -1958,7 +1990,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_client_home.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/vaygoo_client_home.png" alt="Vaygoo Client Home Screen">
+                <img src="assets/image/vaygoo_client_home.png" alt="Vaygoo Client Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة العميل الرئيسية (Client Home Screen)</div>
@@ -1977,7 +2009,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_provider_home.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/vaygoo_provider_home.png" alt="Vaygoo Provider Home Screen">
+                <img src="assets/image/vaygoo_provider_home.png" alt="Vaygoo Provider Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">لوحة تحكم مقدم الخدمة (Provider Dashboard)</div>
@@ -1993,7 +2025,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_add_service.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/vaygoo_add_service.png" alt="Vaygoo Add Service">
+                <img src="assets/image/vaygoo_add_service.png" alt="Vaygoo Add Service" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">إضافة خدمة سياحية جديدة (Add Tourism Service)</div>
@@ -2012,7 +2044,7 @@
                 <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_bookings.png</span>
               </div>
               <div class="gallery-card-img-container">
-                <img src="assets/image/vaygoo_bookings.png" alt="Vaygoo Bookings Management">
+                <img src="assets/image/vaygoo_bookings.png" alt="Vaygoo Bookings Management" loading="lazy" decoding="async" fetchpriority="low">
               </div>
               <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
                 <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">إدارة الحجوزات والرحلات (Reservations & Schedule)</div>
@@ -2054,6 +2086,7 @@
   </div>
 </div>
 
+<script src="js/sketch-intro.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>

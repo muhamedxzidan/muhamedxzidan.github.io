@@ -127,6 +127,7 @@ function initProjectShowcase() {
     const targetIndex = projectOrder.indexOf(projectId);
     if (targetIndex === -1) return;
 
+    const wasOpen = modalOverlay && modalOverlay.classList.contains('active');
     currentProjectIndex = targetIndex;
     const meta = projectMeta[projectId];
 
@@ -153,18 +154,32 @@ function initProjectShowcase() {
       document.body.style.overflow = 'hidden';
     }
 
-    // Update hash for deep linking
+    // Push a new history entry on first open so browser Back returns to main page
     if (updateHash) {
-      history.replaceState(null, '', `#project-${projectId}`);
+      const nextUrl = `#project-${projectId}`;
+      if (!wasOpen) {
+        history.pushState({ modalProject: projectId }, '', nextUrl);
+      } else {
+        history.replaceState({ modalProject: projectId }, '', nextUrl);
+      }
     }
   }
 
-  // 3. Close Modal
-  function closeModal() {
+  // 3. Close Modal UI & History Sync
+  function closeModalUI() {
     if (!modalOverlay) return;
     modalOverlay.classList.remove('active');
     document.body.style.overflow = '';
-    history.replaceState(null, '', window.location.pathname + window.location.search);
+  }
+
+  function closeModal() {
+    if (!modalOverlay || !modalOverlay.classList.contains('active')) return;
+    if (history.state && history.state.modalProject) {
+      history.back();
+    } else {
+      closeModalUI();
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
   }
 
   // 4. Navigation (Next / Prev)
@@ -227,19 +242,24 @@ function initProjectShowcase() {
     }
   });
 
-  // Deep Linking / Hash on Initial Page Load
-  function checkInitialHash() {
+  // Deep Linking / Hash & Browser Back Support
+  function syncFromHash() {
     const hash = window.location.hash;
     if (hash && hash.startsWith('#project-')) {
       const projectId = hash.replace('#project-', '');
       if (projectOrder.includes(projectId)) {
-        setTimeout(() => openProject(projectId, false), 150);
+        openProject(projectId, false);
+        return;
       }
     }
+    closeModalUI();
   }
 
-  window.addEventListener('hashchange', checkInitialHash);
-  checkInitialHash();
+  window.addEventListener('popstate', syncFromHash);
+  window.addEventListener('hashchange', syncFromHash);
+  if (window.location.hash && window.location.hash.startsWith('#project-')) {
+    setTimeout(syncFromHash, 150);
+  }
 }
 
 /**

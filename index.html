@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark light">
 <title>Mohamed Zidan — Junior Flutter Developer Portfolio</title>
 <meta name="description" content="Mohamed Zidan — Junior Flutter Developer specializing in Mobile, Windows Desktop & Flutter Web platforms. Clean Architecture, Real-time streams, Enterprise ERPs & SaaS platforms.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -105,7 +106,7 @@
     <li><a href="#certifications">Certificates</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <div style="display: flex; align-items: center; gap: 0.75rem;">
+  <div class="nav-controls">
     <button id="replay-intro-btn" class="replay-intro-btn" type="button" title="Replay Hand-Drawn Intro" aria-label="Replay Hand-Drawn Intro">
       <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg>
       <span>Replay</span>
@@ -127,7 +128,7 @@
   <a href="#skills">Skills</a>
   <a href="#certifications">Certificates</a>
   <a href="#contact">Contact</a>
-  <a href="mailto:mohamed.zidanx99@gmail.com" style="color: var(--accent);">Hire me →</a>
+  <a href="mailto:mohamed.zidanx99@gmail.com" class="mobile-nav-cta">Hire me →</a>
 </div>
 
 <main>
@@ -164,7 +165,7 @@
             <!-- Play icon -->
             <svg class="hp-play-icon" width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             <!-- Pause icon -->
-            <svg class="hp-pause-icon" width="12" height="12" fill="currentColor" viewBox="0 0 24 24" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            <svg class="hp-pause-icon" width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
           </button>
           
           <div class="hp-progress-wrapper">
@@ -180,7 +181,7 @@
               <!-- Speaker icon -->
               <svg class="hp-speaker-icon" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
               <!-- Mute icon -->
-              <svg class="hp-mute-icon" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:none;"><path d="M11 5L6 9H2v6h4l5 4V5zM23 9l-6 6M17 9l6 6"/></svg>
+              <svg class="hp-mute-icon" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5zM23 9l-6 6M17 9l6 6"/></svg>
             </button>
             <div id="hp-volume-container" class="hp-vol-slider-container" title="Volume">
               <div id="hp-volume-fill" class="hp-vol-slider-fill"></div>
@@ -194,7 +195,7 @@
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
           View Projects
         </a>
-        <a href="https://drive.google.com/file/d/1YW1Rs6aq8rhikrYlhnnih9BcMx3jHTZb/view?usp=sharing" target="_blank" class="btn-primary" style="background: var(--accent2);">
+        <a href="https://drive.google.com/file/d/1YW1Rs6aq8rhikrYlhnnih9BcMx3jHTZb/view?usp=sharing" target="_blank" class="btn-primary btn-primary--secondary">
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
           View CV / Resume
         </a>
@@ -235,27 +236,27 @@
   <!-- PLATFORMS BAR -->
   <div class="platforms-bar">
     <div class="platform-item">
-      <div class="platform-dot" style="background:var(--green)"></div>
+      <div class="platform-dot dot--green"></div>
       Android & iOS
     </div>
     <div class="platform-item">
-      <div class="platform-dot" style="background:var(--accent)"></div>
+      <div class="platform-dot dot--accent"></div>
       Windows Desktop
     </div>
     <div class="platform-item">
-      <div class="platform-dot" style="background:var(--accent2)"></div>
+      <div class="platform-dot dot--accent2"></div>
       Flutter Web & SEO
     </div>
     <div class="platform-item">
-      <div class="platform-dot" style="background:#ff5d01"></div>
+      <div class="platform-dot dot--astro"></div>
       Astro Modern Web
     </div>
     <div class="platform-item">
-      <div class="platform-dot" style="background:var(--amber)"></div>
+      <div class="platform-dot dot--amber"></div>
       Firebase · Supabase
     </div>
     <div class="platform-item">
-      <div class="platform-dot" style="background:var(--pink)"></div>
+      <div class="platform-dot dot--pink"></div>
       Clean Architecture
     </div>
   </div>
@@ -331,7 +332,7 @@
           </p>
           <div class="showcase-highlights cs-rtl">
             <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="#22d3ee" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              <svg width="14" height="14" class="icon--cyan" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
               <span><strong>باركود تسلسلي ودفتر ثابت:</strong> تتبّع كل قطعة (استلام ← شحن ← مرتجع ← جرد) محمي بـ 111 PostgreSQL Trigger</span>
             </div>
             <div class="showcase-highlight-item">
@@ -479,16 +480,16 @@
         </div>
         <div class="showcase-body">
           <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(249, 115, 22, 0.12);">🛎️</div>
+            <div class="showcase-icon showcase-icon--orange">🛎️</div>
             <div class="showcase-title-area">
               <h3 class="showcase-title">Vaygoo</h3>
-              <div class="showcase-subtitle" style="color: #f97316;">Collaborative On-Demand Service & Tourism Ecosystem</div>
+              <div class="showcase-subtitle showcase-subtitle--orange">Collaborative On-Demand Service & Tourism Ecosystem</div>
             </div>
           </div>
-          <p class="showcase-desc">
+          <p class="showcase-desc cs-rtl">
             منظومة سياحية وخدمية متكاملة لربط السياح بمقدمي الخدمات والرحلات الترفيهية في مدينة الغردقة، تشمل تطبيق الموبايل المنشور على App Store وGoogle Play وبوابة الويب الرسمية الحية.
           </p>
-          <div class="showcase-highlights">
+          <div class="showcase-highlights cs-rtl">
             <div class="showcase-highlight-item">
               <svg width="14" height="14" fill="var(--green)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
               <span><strong>App Store & Google Play + Live Web:</strong> التطبيق منشور ومتاح على App Store وGoogle Play مع بوابة ويب حية</span>
@@ -498,7 +499,7 @@
               <span><strong>Supabase & Google Maps:</strong> خرائط تفاعلية وتحديد المواقع الجغرافية</span>
             </div>
             <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="#f97316" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+              <svg width="14" height="14" class="icon--orange" fill="currentColor" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
               <span><strong>Team GitFlow:</strong> عمل جماعي احترافي وإدارة الفروع والـ PRs</span>
             </div>
           </div>
@@ -545,16 +546,16 @@
         </div>
         <div class="showcase-body">
           <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(16, 185, 129, 0.12);">🏬</div>
+            <div class="showcase-icon showcase-icon--emerald">🏬</div>
             <div class="showcase-title-area">
               <h3 class="showcase-title">Makhzani (مخزني)</h3>
-              <div class="showcase-subtitle" style="color: var(--emerald);">Warehouse, Inventory & Stock Audit ERP</div>
+              <div class="showcase-subtitle showcase-subtitle--emerald">Warehouse, Inventory & Stock Audit ERP</div>
             </div>
           </div>
-          <p class="showcase-desc">
+          <p class="showcase-desc cs-rtl">
             منظومة متطورة لإدارة المخازن والمستودعات والرقابة على الأرصدة، مصممة بنبض فوري للرصيد، ودورة تسوية المرتجعات، وجلسات جرد رقمية واعتماد الفروق بضغطة زر.
           </p>
-          <div class="showcase-highlights">
+          <div class="showcase-highlights cs-rtl">
             <div class="showcase-highlight-item">
               <svg width="14" height="14" fill="var(--emerald)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
               <span><strong>دورة الـ 4 مراحل:</strong> تكويد ← نبض رصيد ← تسوية مرتجع ← جرد</span>
@@ -597,18 +598,18 @@
         </div>
         <div class="showcase-body">
           <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(255, 93, 1, 0.12);">✨</div>
+            <div class="showcase-icon showcase-icon--astro">✨</div>
             <div class="showcase-title-area">
               <h3 class="showcase-title">Clean Code Laundry</h3>
-              <div class="showcase-subtitle" style="color: #ff8a4c;">Modern Astro Web Platform & Instant Booking Engine</div>
+              <div class="showcase-subtitle showcase-subtitle--astro">Modern Astro Web Platform & Instant Booking Engine</div>
             </div>
           </div>
-          <p class="showcase-desc">
+          <p class="showcase-desc cs-rtl">
             منصة ويب عصرية متكاملة لمغاسل وخدمات العناية بالسجاد والمفروشات بالغردقة، مبنية بإطار العمل الحديث Astro لأقصى سرعة تحميل وأرشفة SEO مع حاسبة أسعار تفاعلية ونظام استعلام الفواتير وربط مباشر بالواتساب.
           </p>
-          <div class="showcase-highlights">
+          <div class="showcase-highlights cs-rtl">
             <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="#ff5d01" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <svg width="14" height="14" class="icon--astro" fill="currentColor" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
               <span><strong>Astro & Core Web Vitals:</strong> أداء فائق وسرعة تحميل فورية (Zero-JS by default)</span>
             </div>
             <div class="showcase-highlight-item">
@@ -655,16 +656,16 @@
         </div>
         <div class="showcase-body">
           <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(34, 211, 176, 0.12);">📖</div>
+            <div class="showcase-icon showcase-icon--teal">📖</div>
             <div class="showcase-title-area">
               <h3 class="showcase-title">Miss Safaa (صفاء زيدان)</h3>
-              <div class="showcase-subtitle" style="color: var(--teal);">Interactive Children Educational Books Platform</div>
+              <div class="showcase-subtitle showcase-subtitle--teal">Interactive Children Educational Books Platform</div>
             </div>
           </div>
-          <p class="showcase-desc">
+          <p class="showcase-desc cs-rtl">
             منصة ويب تفاعلية حية صُممت وبُنيت بـ Flutter Web لتقديم تجربة استعراض مناهج الأطفال، مدعومة بمحرك متكامل لأرشفة محركات البحث (SEO Engine) وتصميم متجاوب 100%.
           </p>
-          <div class="showcase-highlights">
+          <div class="showcase-highlights cs-rtl">
             <div class="showcase-highlight-item">
               <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
               <span><strong>SEO Engine (meta_seo & seo):</strong> أرشفة وتوليد وسوم الميتا ديناميكياً</span>
@@ -711,16 +712,16 @@
         </div>
         <div class="showcase-body">
           <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(124, 92, 252, 0.12);">📚</div>
+            <div class="showcase-icon showcase-icon--purple">📚</div>
             <div class="showcase-title-area">
               <h3 class="showcase-title">Bookia Store</h3>
-              <div class="showcase-subtitle" style="color: var(--accent2);">Production-Style Bookstore Mobile App</div>
+              <div class="showcase-subtitle showcase-subtitle--purple">Production-Style Bookstore Mobile App</div>
             </div>
           </div>
-          <p class="showcase-desc">
+          <p class="showcase-desc cs-rtl">
             تطبيق هاتف محمول لبيع وتصفح الكتب مصمم بهندسة Clean Architecture؛ يشمل رحلة مصادقة مؤمنة من 8 خطوات، وإدارة السلة والمفضلة مع REST APIs.
           </p>
-          <div class="showcase-highlights">
+          <div class="showcase-highlights cs-rtl">
             <div class="showcase-highlight-item">
               <svg width="14" height="14" fill="var(--accent2)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
               <span><strong>رحلة مصادقة كاملة:</strong> 8 شاشات من الـ Splash إلى استعادة الـ OTP</span>
@@ -841,7 +842,7 @@
 
       <!-- Certificate 1: EraaSoft Flutter Diploma -->
       <div class="cert-card reveal">
-        <div class="cert-card-media gallery-card" style="cursor: pointer;" title="Click to view full certificate">
+        <div class="cert-card-media gallery-card" title="Click to view full certificate">
           <div class="cert-img-wrapper">
             <img src="assets/image/eraasoft_flutter_certificate.jpg" alt="EraaSoft Flutter Diploma Certificate — Mohamed Zidan" loading="lazy" decoding="async">
             <div class="cert-overlay">
@@ -851,13 +852,13 @@
               </span>
             </div>
           </div>
-          <span class="gallery-card-title" style="display:none;">Flutter Developer Diploma — EraaSoft Academy</span>
-          <span class="gallery-card-desc" style="display:none;">Certified by EraaSoft Academy for successful completion of comprehensive Flutter Track (Dart, OOP, SOLID, Clean Architecture MVVM, BLoC/Cubit, Firebase & REST APIs).</span>
+          <span class="gallery-card-title">Flutter Developer Diploma — EraaSoft Academy</span>
+          <span class="gallery-card-desc">Certified by EraaSoft Academy for successful completion of comprehensive Flutter Track (Dart, OOP, SOLID, Clean Architecture MVVM, BLoC/Cubit, Firebase & REST APIs).</span>
         </div>
 
         <div class="cert-card-content">
           <div class="cert-meta-top">
-            <span class="cert-badge" style="background: rgba(34, 211, 176, 0.12); color: var(--teal); border-color: rgba(34, 211, 176, 0.25);">
+            <span class="cert-badge cert-badge--teal">
               <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
               Professional Diploma
             </span>
@@ -886,7 +887,7 @@
 
       <!-- Certificate 2: Code Smarter With AI -->
       <div class="cert-card reveal">
-        <div class="cert-card-media gallery-card" style="cursor: pointer;" title="Click to view full certificate">
+        <div class="cert-card-media gallery-card" title="Click to view full certificate">
           <div class="cert-img-wrapper">
             <img src="assets/image/code_smarter_with_ai_certificate.png" alt="Code Smarter With AI Certificate — Mohamed Zidan" loading="lazy" decoding="async">
             <div class="cert-overlay">
@@ -896,13 +897,13 @@
               </span>
             </div>
           </div>
-          <span class="gallery-card-title" style="display:none;">Code Smarter With AI — Professional Certification</span>
-          <span class="gallery-card-desc" style="display:none;">Certified by Eng. Usama Elgendy (Software Engineer) for completing 18 Total Hours intensive AI-assisted software development and developer prompt engineering track.</span>
+          <span class="gallery-card-title">Code Smarter With AI — Professional Certification</span>
+          <span class="gallery-card-desc">Certified by Eng. Usama Elgendy (Software Engineer) for completing 18 Total Hours intensive AI-assisted software development and developer prompt engineering track.</span>
         </div>
 
         <div class="cert-card-content">
           <div class="cert-meta-top">
-            <span class="cert-badge" style="background: rgba(124, 92, 252, 0.12); color: var(--accent2); border-color: rgba(124, 92, 252, 0.25);">
+            <span class="cert-badge cert-badge--purple">
               <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
               AI Engineering Track
             </span>
@@ -948,7 +949,7 @@
         <div class="contact-links">
 
           <a href="mailto:mohamed.zidanx99@gmail.com" class="contact-link">
-            <div class="contact-link-icon" style="background:rgba(79,140,255,0.15)">
+            <div class="contact-link-icon contact-link-icon--email">
               <svg width="16" height="16" fill="none" stroke="var(--accent)" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             </div>
             <div>
@@ -958,7 +959,7 @@
           </a>
 
           <a href="https://github.com/muhamedxzidan" target="_blank" class="contact-link">
-            <div class="contact-link-icon" style="background:rgba(255,255,255,0.07)">
+            <div class="contact-link-icon contact-link-icon--github">
               <svg width="16" height="16" fill="var(--text)" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
             </div>
             <div>
@@ -968,8 +969,8 @@
           </a>
 
           <a href="https://www.linkedin.com/in/mohamedxzidan/" target="_blank" class="contact-link">
-            <div class="contact-link-icon" style="background:rgba(10,102,194,0.2)">
-              <svg width="16" height="16" fill="#4f8cff" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <div class="contact-link-icon contact-link-icon--linkedin">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             </div>
             <div>
               <div class="contact-link-label">LinkedIn</div>
@@ -978,8 +979,8 @@
           </a>
 
           <a href="https://wa.me/201210560229" target="_blank" class="contact-link">
-            <div class="contact-link-icon" style="background:rgba(37,211,102,0.15)">
-              <svg width="16" height="16" fill="#25D366" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.637-1.03-5.115-2.905-6.99C16.457 1.876 13.979.845 11.34.845 5.9.845 1.477 5.263 1.475 10.71c-.001 1.701.453 3.361 1.314 4.816l-.995 3.637 3.736-.979zm11.367-7.25c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+            <div class="contact-link-icon contact-link-icon--whatsapp">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.637-1.03-5.115-2.905-6.99C16.457 1.876 13.979.845 11.34.845 5.9.845 1.477 5.263 1.475 10.71c-.001 1.701.453 3.361 1.314 4.816l-.995 3.637 3.736-.979zm11.367-7.25c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
             </div>
             <div>
               <div class="contact-link-label">WhatsApp & Phone</div>
@@ -988,8 +989,8 @@
           </a>
 
           <a href="https://www.facebook.com/mohamedxzedan" target="_blank" class="contact-link">
-            <div class="contact-link-icon" style="background:rgba(24,119,242,0.15)">
-              <svg width="16" height="16" fill="#1877F2" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            <div class="contact-link-icon contact-link-icon--facebook">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </div>
             <div>
               <div class="contact-link-label">Facebook</div>
@@ -1003,17 +1004,17 @@
       <div class="contact-side reveal">
         <div class="side-card">
           <div class="side-card-title">Availability</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--green)"></div> Freelance & Full-time Roles</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--accent)"></div> Mobile & Windows Desktop Apps</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--accent2)"></div> Flutter Web Dashboards & Platforms</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--amber)"></div> Suez, Egypt · Remote Worldwide</div>
+          <div class="avail-row"><div class="avail-dot dot--green"></div> Freelance & Full-time Roles</div>
+          <div class="avail-row"><div class="avail-dot dot--accent"></div> Mobile & Windows Desktop Apps</div>
+          <div class="avail-row"><div class="avail-dot dot--accent2"></div> Flutter Web Dashboards & Platforms</div>
+          <div class="avail-row"><div class="avail-dot dot--amber"></div> Suez, Egypt · Remote Worldwide</div>
         </div>
         <div class="side-card">
           <div class="side-card-title">What I build</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--muted)"></div> Enterprise ERP & Inventory Systems</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--muted)"></div> Multi-Tenant SaaS Platforms</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--muted)"></div> Field Operations & Delivery Apps</div>
-          <div class="avail-row"><div class="avail-dot" style="background:var(--muted)"></div> Production Flutter Web Portals</div>
+          <div class="avail-row"><div class="avail-dot dot--muted"></div> Enterprise ERP & Inventory Systems</div>
+          <div class="avail-row"><div class="avail-dot dot--muted"></div> Multi-Tenant SaaS Platforms</div>
+          <div class="avail-row"><div class="avail-dot dot--muted"></div> Field Operations & Delivery Apps</div>
+          <div class="avail-row"><div class="avail-dot dot--muted"></div> Production Flutter Web Portals</div>
         </div>
       </div>
 
@@ -1763,7 +1764,7 @@
       <!-- ==========================================
            ARTICLE 6: CLEAN CODE LAUNDRY (ASTRO)
            ========================================== -->
-      <article id="case-study-cleancode-laundry" class="case-study-article">
+      <article id="case-study-cleancode-laundry" class="case-study-article theme-astro">
 
         <div class="case-study-hero-banner">
           <div class="case-study-badge badge-astro">
@@ -1771,51 +1772,51 @@
             Featured Live Astro Web Platform
           </div>
           <h2 class="case-study-main-title">Clean Code Laundry Platform</h2>
-          <div class="case-study-main-type" style="color: #ff8a4c;">Modern Astro Web Architecture & Instant Booking Engine</div>
+          <div class="case-study-main-type showcase-subtitle--astro">Modern Astro Web Architecture & Instant Booking Engine</div>
           <div class="case-study-platform-pill pill-multi">
             Astro Framework · Interactive Calculator · WhatsApp Direct Flow
           </div>
-          <div style="margin: 1.25rem 0;">
-            <a href="https://cleancode-laundry.com/" target="_blank" class="btn-card-live" style="font-size: 14px; padding: 12px 22px;">
+          <div class="case-study-links-row">
+            <a href="https://cleancode-laundry.com/" target="_blank" class="btn-card-live btn-card-live--lg">
               <span class="live-pulse-dot"></span>
               زيارة الموقع الحي المباشر (cleancode-laundry.com) ↗
             </a>
           </div>
-          <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text);">
+          <p class="project-desc cs-lead-desc cs-rtl">
             منصة ويب عصرية وحية لمركز كلين كود للعناية بالسجاد والمفروشات بمدينة الغردقة، صُممت وبُنيت بأحدث معايير الويب باستخدام إطار العمل <strong>Astro</strong> لتحقيق أعلى معايير السرعة الفائقة والأداء القياسي (Zero-JS Architecture)، مع توفير تجربة مستخدم سلسة تفاعلية تشمل حاسبة تسعير لحظية بالمتر المربع، ونظام استعلام الفواتير، وتحويل تفاصيل الحجز مباشرة إلى رسائل WhatsApp مجهزة تلقائياً.
           </p>
         </div>
 
         <!-- 3 Pillars -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: #ff8a4c; font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">⚡ Astro Islands Architecture</h4>
-            <p style="font-size: 14px; color: var(--muted);">توليد المحتوى الثابت كـ HTML فائق السرعة، مع عزل الجافاسكريبت داخل جزر تفاعلية مستقلة (Interactive Islands) للمكونات التفاعلية فقط، مما يحقق زمن تحميل قياسي وأعلى تقييم في Core Web Vitals.</p>
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--astro">⚡ Astro Islands Architecture</h4>
+            <p class="cs-pillar-text cs-rtl">توليد المحتوى الثابت كـ HTML فائق السرعة، مع عزل الجافاسكريبت داخل جزر تفاعلية مستقلة (Interactive Islands) للمكونات التفاعلية فقط، مما يحقق زمن تحميل قياسي وأعلى تقييم في Core Web Vitals.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--green); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🧮 Interactive Carpet Calculator</h4>
-            <p style="font-size: 14px; color: var(--muted);">محرك حساب تفاعلي ذكي يتيح للعميل إدخال المقاسات (الطول × العرض) واختيار فئة الخدمة (سجاد عادي، شاج، بطاطين، تعقيم مراتب) مع احتساب الخصومات الترويجية بدقة وشفافية كاملة.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--green">🧮 Interactive Carpet Calculator</h4>
+            <p class="cs-pillar-text cs-rtl">محرك حساب تفاعلي ذكي يتيح للعميل إدخال المقاسات (الطول × العرض) واختيار فئة الخدمة (سجاد عادي، شاج، بطاطين، تعقيم مراتب) مع احتساب الخصومات الترويجية بدقة وشفافية كاملة.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--teal); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">📲 WhatsApp Lead Flow & Bill Tracking</h4>
-            <p style="font-size: 14px; color: var(--muted);">ربط تلقائي يجمع بيانات العميل وحساب التكلفة وينقلها فورياً إلى محادثة واتساب موجهة لفريق الاستلام والتوصيل، بالإضافة إلى واجهة رقمية للاستعلام عن حالة الفاتورة برقم الإيصال.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">📲 WhatsApp Lead Flow & Bill Tracking</h4>
+            <p class="cs-pillar-text cs-rtl">ربط تلقائي يجمع بيانات العميل وحساب التكلفة وينقلها فورياً إلى محادثة واتساب موجهة لفريق الاستلام والتوصيل، بالإضافة إلى واجهة رقمية للاستعلام عن حالة الفاتورة برقم الإيصال.</p>
           </div>
         </div>
 
-        <div class="project-tags" style="margin-bottom: 2.5rem;">
-          <span class="tag" style="background: rgba(255,93,1,0.1); color: #ff8a4c;">Astro Framework</span>
-          <span class="tag" style="background: rgba(79,140,255,0.1); color: var(--accent);">JavaScript / TypeScript</span>
-          <span class="tag" style="background: rgba(34,211,176,0.1); color: var(--teal);">Islands Architecture</span>
-          <span class="tag" style="background: rgba(74,222,128,0.1); color: var(--green);">Core Web Vitals 100%</span>
-          <span class="tag" style="background: rgba(245,166,35,0.1); color: var(--amber);">Interactive Pricing Engine</span>
-          <span class="tag" style="background: rgba(244,114,182,0.1); color: var(--pink);">WhatsApp Automation</span>
+        <div class="project-tags cs-tags-row">
+          <span class="tag tag--astro">Astro Framework</span>
+          <span class="tag tag--accent">JavaScript / TypeScript</span>
+          <span class="tag tag--teal">Islands Architecture</span>
+          <span class="tag tag--green">Core Web Vitals 100%</span>
+          <span class="tag tag--amber">Interactive Pricing Engine</span>
+          <span class="tag tag--pink">WhatsApp Automation</span>
           <span class="tag">LocalBusiness Schema.org</span>
           <span class="tag">Responsive RTL</span>
         </div>
 
         <!-- Screenshots Showcase Area -->
-        <div style="width: 100%; margin-bottom: 3rem;">
-          <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Platform Mockups & Live Previews</h4>
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 Platform Mockups & Live Previews</h4>
 
           <div class="gallery-tabs">
             <button class="gallery-tab active" data-tab="cleancode-home">✨ الرئيسية والتعريف (Home & Hero)</button>
@@ -1825,18 +1826,18 @@
           <!-- Tab 1 Grid -->
           <div id="cleancode-home" class="gallery-container active">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cleancode-laundry.com / Home</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">cleancode-laundry.com / Home</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/cleancode_laundry_home.png" alt="Clean Code Laundry Home Hero" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">الواجهة الرئيسية وعرض الهوية (Hero & Value Proposition)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة عصرية سريعة التحميل تعرف برؤية المركز، نظام العمل المتكامل، ومواعيد الاستقبال والتوصيل المنزلي.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">الواجهة الرئيسية وعرض الهوية (Hero & Value Proposition)</div>
+                <div class="gallery-card-desc">واجهة عصرية سريعة التحميل تعرف برؤية المركز، نظام العمل المتكامل، ومواعيد الاستقبال والتوصيل المنزلي.</div>
               </div>
             </div>
           </div>
@@ -1844,18 +1845,18 @@
           <!-- Tab 2 Grid -->
           <div id="cleancode-services" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cleancode-laundry.com / Services</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">cleancode-laundry.com / Services</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/cleancode_laundry_services.png" alt="Clean Code Laundry Services and Calculator" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">دليل الخدمات وحاسبة السجاد التفاعلية (Services & Dynamic Calculator)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">استعراض باقات الغسيل والتعقيم الكيميائي مع محرك التسعير الفوري الشفاف قبل إرسال الطلب.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">دليل الخدمات وحاسبة السجاد التفاعلية (Services & Dynamic Calculator)</div>
+                <div class="gallery-card-desc">استعراض باقات الغسيل والتعقيم الكيميائي مع محرك التسعير الفوري الشفاف قبل إرسال الطلب.</div>
               </div>
             </div>
           </div>
@@ -1880,7 +1881,7 @@
       <!-- ==========================================
            ARTICLE 5: MAKHZANI (مخزني) ERP
            ========================================== -->
-      <article id="case-study-makhzani" class="case-study-article">
+      <article id="case-study-makhzani" class="case-study-article theme-emerald">
         
         <div class="case-study-hero-banner">
           <div class="case-study-badge badge-emerald">
@@ -1888,74 +1889,74 @@
             Featured Enterprise Warehouse & Inventory ERP
           </div>
           <h2 class="case-study-main-title">Makhzani (مخزني)</h2>
-          <div class="case-study-main-type" style="color: var(--emerald);">Enterprise Warehouse, Inventory & Stock Audit System</div>
-          <div class="case-study-platform-pill pill-multi" style="background: rgba(16, 185, 129, 0.1); color: var(--emerald);">
+          <div class="case-study-main-type showcase-subtitle--emerald">Enterprise Warehouse, Inventory & Stock Audit System</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--emerald">
             Flutter (Windows Desktop / Web / Mobile) · Real-time Sync · Offline Resilience
           </div>
-          <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text);">
+          <p class="project-desc cs-lead-desc cs-rtl">
             منظومة برمجية متطورة لإدارة المخازن والمستودعات والرقابة الشاملة على الأرصدة وحركات التوريد والصرف، مصممة بهندسة برمجية صارمة للقضاء النهائي على عجز الجرد وفوضى الدفاتر. تتميز المنظومة بـ <strong>نبض فوري للرصيد</strong>، و<strong>دورة ذكية لمعالجة المرتجعات وتسوية الموردين</strong>، و<strong>جلسات جرد رقمية تفاعلية</strong> تطابق المخزون الفعلي مع رصيد النظام وتعتمد الفروق بضغطة زر واحدة.
           </p>
         </div>
 
         <!-- Operational Lifecycle Highlight -->
-        <div style="margin: 1.5rem 0 2.5rem 0; padding: 1.25rem 1.5rem; background: rgba(16, 185, 129, 0.05); border-left: 4px solid var(--emerald); border-radius: 8px;">
-          <h4 style="color: var(--emerald); font-family: 'Syne', sans-serif; font-size: 15px; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🔄 End-to-End Operational Lifecycle (دورة العمليات المخزنية المتكاملة)</h4>
-          <p style="font-size: 14px; color: var(--muted); margin: 0; line-height: 1.6;">
+        <div class="cs-callout">
+          <h4 class="cs-callout-title">🔄 End-to-End Operational Lifecycle (دورة العمليات المخزنية المتكاملة)</h4>
+          <p class="cs-callout-body cs-rtl">
             يبدأ المسار بـ <strong>تكويد الصنف التلقائي وتحديد الرصيد الافتتاحي</strong> ← متابعة <strong>نبض المخزن وحركات الوارد والمنصرف اللحظية</strong> ← معالجة <strong>المرتجع المزدوج (إرجاع للمخزن + تسوية المورد)</strong> ← إتمام <strong>جلسات الجرد الرقمية ومطابقة العجز والزيادة واعتماد الفروق دفعة واحدة</strong>.
           </p>
         </div>
 
         <!-- 3 Pillars -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--emerald); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">⚡ نبض المخزن والرصيد اللحظي</h4>
-            <p style="font-size: 14px; color: var(--muted);">لوحة مراقبة فورية تعرض الرصيد الحي، تنبيهات الأصناف منخفضة الرصيد لتفادي النواقص، مع اختصارات تشغيل سريعة لتسجيل حركات الوارد والمنصرف والطباعة الفورية.</p>
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--emerald">⚡ نبض المخزن والرصيد اللحظي</h4>
+            <p class="cs-pillar-text cs-rtl">لوحة مراقبة فورية تعرض الرصيد الحي، تنبيهات الأصناف منخفضة الرصيد لتفادي النواقص، مع اختصارات تشغيل سريعة لتسجيل حركات الوارد والمنصرف والطباعة الفورية.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--teal); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🔁 دورة المرتجع وتسوية المورد</h4>
-            <p style="font-size: 14px; color: var(--muted);">معالجة ذكية ومترابطة؛ بمجرد استقبال المرتجع يُعاد حسابه في رصيد المخزن فورياً، مع توثيق الحركة وتعليق مستحقات المورد حتى اعتماد الاستبدال أو التسوية المالية.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🔁 دورة المرتجع وتسوية المورد</h4>
+            <p class="cs-pillar-text cs-rtl">معالجة ذكية ومترابطة؛ بمجرد استقبال المرتجع يُعاد حسابه في رصيد المخزن فورياً، مع توثيق الحركة وتعليق مستحقات المورد حتى اعتماد الاستبدال أو التسوية المالية.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--amber); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🎯 جلسات الجرد ومطابقة الفروق</h4>
-            <p style="font-size: 14px; color: var(--muted);">جلسات جرد رقمية تمكن أمين المخزن من عدّ الواقع الفعلي لكل صنف، واحتساب الفروق تلقائياً ضد رصيد النظام، واعتماد التسوية المخزنية بضغطة زر دون توقف العمل.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--amber">🎯 جلسات الجرد ومطابقة الفروق</h4>
+            <p class="cs-pillar-text cs-rtl">جلسات جرد رقمية تمكن أمين المخزن من عدّ الواقع الفعلي لكل صنف، واحتساب الفروق تلقائياً ضد رصيد النظام، واعتماد التسوية المخزنية بضغطة زر دون توقف العمل.</p>
           </div>
         </div>
 
         <!-- Dependencies & Technical Blueprint Card -->
-        <div style="margin: 2.5rem 0; background: #13131a; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);">
-          <div style="background: #1c1c24; padding: 10px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-              <span style="margin-left: 10px; font-size: 12px; font-weight: 600; color: var(--text); font-family: monospace;">pubspec.yaml</span>
+        <div class="cs-yaml-card">
+          <div class="cs-yaml-bar">
+            <div class="cs-yaml-bar-left">
+              <span class="gallery-dot gallery-dot--red"></span>
+              <span class="gallery-dot gallery-dot--yellow"></span>
+              <span class="gallery-dot gallery-dot--green"></span>
+              <span class="cs-yaml-filename">pubspec.yaml</span>
             </div>
-            <span style="font-size: 11px; color: var(--emerald); background: rgba(16, 185, 129, 0.1); padding: 2px 8px; border-radius: 4px; font-family: monospace;">Makhzani Architecture Specs</span>
+            <span class="cs-yaml-badge">Makhzani Architecture Specs</span>
           </div>
           
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
-            <div style="padding: 1.5rem; background: #0f0f15; border-right: 1px solid var(--border); font-family: 'Fira Code', monospace; font-size: 12.5px; line-height: 1.65; overflow-x: auto; color: #a9b1d6;">
-              <span style="color: #f7768e;">dependencies:</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter:</span><br>
-              &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #7aa2f7;">sdk:</span> flutter<br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_bloc:</span> <span style="color: #e0af68;">^8.1.6</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">equatable:</span> <span style="color: #e0af68;">^2.0.5</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">supabase_flutter:</span> <span style="color: #e0af68;">^2.8.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">get_it:</span> <span style="color: #e0af68;">^7.7.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">shared_preferences:</span> <span style="color: #e0af68;">^2.3.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_secure_storage:</span> <span style="color: #e0af68;">^9.2.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">intl:</span> <span style="color: #e0af68;">^0.19.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">pdf:</span> <span style="color: #e0af68;">^3.11.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">printing:</span> <span style="color: #e0af68;">^5.13.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">excel:</span> <span style="color: #e0af68;">^4.0.6</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">file_picker:</span> <span style="color: #e0af68;">^8.1.4</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">esc_pos_utils_plus:</span> <span style="color: #e0af68;">^2.0.3</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">audioplayers:</span> <span style="color: #e0af68;">^6.1.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">window_manager:</span> <span style="color: #e0af68;">^0.3.9</span>
+          <div class="cs-yaml-grid">
+            <div class="cs-yaml-code">
+              <span class="code-section">dependencies:</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter:</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-subkey">sdk:</span> flutter<br>
+              &nbsp;&nbsp;<span class="code-key">flutter_bloc:</span> <span class="code-value">^8.1.6</span><br>
+              &nbsp;&nbsp;<span class="code-key">equatable:</span> <span class="code-value">^2.0.5</span><br>
+              &nbsp;&nbsp;<span class="code-key">supabase_flutter:</span> <span class="code-value">^2.8.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">get_it:</span> <span class="code-value">^7.7.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">shared_preferences:</span> <span class="code-value">^2.3.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter_secure_storage:</span> <span class="code-value">^9.2.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">intl:</span> <span class="code-value">^0.19.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">pdf:</span> <span class="code-value">^3.11.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">printing:</span> <span class="code-value">^5.13.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">excel:</span> <span class="code-value">^4.0.6</span><br>
+              &nbsp;&nbsp;<span class="code-key">file_picker:</span> <span class="code-value">^8.1.4</span><br>
+              &nbsp;&nbsp;<span class="code-key">esc_pos_utils_plus:</span> <span class="code-value">^2.0.3</span><br>
+              &nbsp;&nbsp;<span class="code-key">audioplayers:</span> <span class="code-value">^6.1.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">window_manager:</span> <span class="code-value">^0.3.9</span>
             </div>
-            <div style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg2);">
-              <h5 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 14px; text-transform: uppercase; margin: 0; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🎯 Key Architecture Decisions</h5>
-              <ul style="font-size: 13px; color: var(--muted); margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; line-height: 1.6;">
+            <div class="cs-yaml-notes">
+              <h5 class="cs-arch-title">🎯 Key Architecture Decisions</h5>
+              <ul class="cs-arch-list cs-rtl">
                 <li><strong>Supabase Flutter:</strong> إدارة التخزين السحابي وقواعد البيانات اللحظية ومزامنة الأرصدة عبر الأجهزة.</li>
                 <li><strong>BLoC / Cubit & Equatable:</strong> عزل منطق الأعمال تماماً عن واجهات المستخدم لضمان استقرار العمليات المحاسبية.</li>
                 <li><strong>PDF, Printing & ESC/POS:</strong> توليد التقارير والفواتير تلقائياً والطباعة الحرارية على طابعات الإيصالات.</li>
@@ -1968,8 +1969,8 @@
         </div>
 
         <!-- Screenshots Gallery -->
-        <div style="width: 100%; margin-bottom: 3rem;">
-          <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Operational Screenshots & Modules</h4>
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 Operational Screenshots & Modules</h4>
           
           <div class="gallery-tabs">
             <button class="gallery-tab active" data-tab="makhzani-stock">📦 Stock & Items</button>
@@ -1980,34 +1981,34 @@
           <!-- Tab 1: Stock & Items -->
           <div id="makhzani-stock" class="gallery-container active">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">dashboard_stock.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">dashboard_stock.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani Dashboard & Stock Balance" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">لوحة رصيد المخزن (Stock Balance & Alerts)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">متابعة فورية للأصناف المتاحة، تنبيهات النواقص، والأزرار السريعة لحركات الإضافة والصرف.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">لوحة رصيد المخزن (Stock Balance & Alerts)</div>
+                <div class="gallery-card-desc">متابعة فورية للأصناف المتاحة، تنبيهات النواقص، والأزرار السريعة لحركات الإضافة والصرف.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">add_item.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">add_item.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/makhzani_add_item.png" alt="Makhzani Add New Item" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تكويد صنف جديد (Add & Code New Item)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة ذكية لتعيين اسم الصنف، الكود، الوحدة، حد الطلب، والرصيد الافتتاحي مع التحقق الفوري.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">تكويد صنف جديد (Add & Code New Item)</div>
+                <div class="gallery-card-desc">واجهة ذكية لتعيين اسم الصنف، الكود، الوحدة، حد الطلب، والرصيد الافتتاحي مع التحقق الفوري.</div>
               </div>
             </div>
           </div>
@@ -2015,34 +2016,34 @@
           <!-- Tab 2: Movements & Returns -->
           <div id="makhzani-movements" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">returns_settlement.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">returns_settlement.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/makhzani_returns_settlement.png" alt="Returns & Supplier Settlement" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">المرتجع وتسوية الموردين (Returns & Settlement)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">تسجيل المرتجعات مع إعادة الصنف للرصيد وتعليق التسوية حتى اعتماد الإجراء المالي أو الاستبدال.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">المرتجع وتسوية الموردين (Returns & Settlement)</div>
+                <div class="gallery-card-desc">تسجيل المرتجعات مع إعادة الصنف للرصيد وتعليق التسوية حتى اعتماد الإجراء المالي أو الاستبدال.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">movements_log.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">movements_log.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/makhzani_movements_log.png" alt="Movements Log" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">سجل الحركات المخزنية (Movement Audit Log)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">تتبع تفصيلي لكل حركة وارد ومنصرف ومرتجع وتعديل جرد مع توثيق التوقيت والمستخدم المسؤول.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">سجل الحركات المخزنية (Movement Audit Log)</div>
+                <div class="gallery-card-desc">تتبع تفصيلي لكل حركة وارد ومنصرف ومرتجع وتعديل جرد مع توثيق التوقيت والمستخدم المسؤول.</div>
               </div>
             </div>
           </div>
@@ -2050,18 +2051,18 @@
           <!-- Tab 3: Digital Audit -->
           <div id="makhzani-audit" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">audit_session.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">audit_session.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/makhzani_audit_session.png" alt="Digital Stock Audit Session" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">جلسة الجرد الرقمية (Digital Stock Audit Session)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">مطابقة الرصيد الفعلي مع رصيد النظام، احتساب الفروق تلقائياً، واعتماد التسوية بضغطة زر واحدة.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">جلسة الجرد الرقمية (Digital Stock Audit Session)</div>
+                <div class="gallery-card-desc">مطابقة الرصيد الفعلي مع رصيد النظام، احتساب الفروق تلقائياً، واعتماد التسوية بضغطة زر واحدة.</div>
               </div>
             </div>
           </div>
@@ -2085,7 +2086,7 @@
       <!-- ==========================================
            ARTICLE 7: MISS SAFAA WEB PLATFORM
            ========================================== -->
-      <article id="case-study-miss-safaa" class="case-study-article">
+      <article id="case-study-miss-safaa" class="case-study-article theme-teal">
         
         <div class="case-study-hero-banner">
           <div class="case-study-badge badge-teal">
@@ -2093,70 +2094,70 @@
             Featured Production Flutter Web Platform
           </div>
           <h2 class="case-study-main-title">Miss Safaa (صفاء زيدان)</h2>
-          <div class="case-study-main-type" style="color: var(--teal);">Interactive Children Foundation Books & Web Platform</div>
-          <div class="case-study-platform-pill pill-multi" style="background: rgba(34,211,176,0.1); color: var(--teal);">
+          <div class="case-study-main-type showcase-subtitle--teal">Interactive Children Foundation Books & Web Platform</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--teal">
             Flutter Web (Production) · Full SEO Engine & Responsive UI
           </div>
           <div class="case-study-links-row">
-            <a href="https://miss-safaa.web.app/" target="_blank" class="project-live-btn" style="border-color: rgba(34,211,176,0.3); background: rgba(34,211,176,0.08); color: var(--teal);">
+            <a href="https://miss-safaa.web.app/" target="_blank" class="project-live-btn project-live-btn--teal">
               <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               Live Website (miss-safaa.web.app) ↗
             </a>
           </div>
-          <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text); margin-top: 1.25rem;">
+          <p class="project-desc cs-lead-desc cs-rtl">
             منصة تعليمية تفاعلية على الويب مخصصة لعرض وسرد كتب تأسيس وتطوير مهارات الأطفال (سلسلة كتب أ. صفاء زيدان التعليمية). صُممت وبُنيت بالكامل بتقنيات <strong>Flutter Web</strong> لتقديم تجربة تصفح هادئة وسريعة الاستجابة، مدعومة بمحرك متكامل لأرشفة محركات البحث (SEO Engine)، وتصميم متجاوب بنسبة 100% مع كافة الشاشات والأجهزة (Responsive UI)، وتكامل مباشر للطلب والتواصل عبر WhatsApp.
           </p>
         </div>
 
         <!-- 3 Pillars -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--teal); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🌐 Web SEO & Social Meta</h4>
-            <p style="font-size: 14px; color: var(--muted);">تهيئة شاملة لمحركات البحث وشبكات التواصل باستخدام حزمتي <code>seo</code> و <code>meta_seo</code> للتحكم الديناميكي بوسوم الميتا و OpenGraph لتسهيل الفهرسة والمشاركة.</p>
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🌐 Web SEO & Social Meta</h4>
+            <p class="cs-pillar-text cs-rtl">تهيئة شاملة لمحركات البحث وشبكات التواصل باستخدام حزمتي <code>seo</code> و <code>meta_seo</code> للتحكم الديناميكي بوسوم الميتا و OpenGraph لتسهيل الفهرسة والمشاركة.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--accent); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">📐 Pixel-Perfect Responsive UI</h4>
-            <p style="font-size: 14px; color: var(--muted);">هندسة واجهات متكيفة بالكامل عبر <code>flutter_screenutil</code> لتناسب مقاسات شاشات الهواتف المحمولة، الأجهزة اللوحية، وشاشات الحواسيب المكتبية بتناسق تام.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--accent">📐 Pixel-Perfect Responsive UI</h4>
+            <p class="cs-pillar-text cs-rtl">هندسة واجهات متكيفة بالكامل عبر <code>flutter_screenutil</code> لتناسب مقاسات شاشات الهواتف المحمولة، الأجهزة اللوحية، وشاشات الحواسيب المكتبية بتناسق تام.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--amber); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">⚡ BLoC & Visibility Motion</h4>
-            <p style="font-size: 14px; color: var(--muted);">تطبيق معمارية BLoC/Cubit لفصل منطق الأعمال، مدعومة بحركات وظهور سلس للأقسام عند التمرير باستخدام <code>visibility_detector</code>.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--amber">⚡ BLoC & Visibility Motion</h4>
+            <p class="cs-pillar-text cs-rtl">تطبيق معمارية BLoC/Cubit لفصل منطق الأعمال، مدعومة بحركات وظهور سلس للأقسام عند التمرير باستخدام <code>visibility_detector</code>.</p>
           </div>
         </div>
 
         <!-- Dependencies YAML Card -->
-        <div style="margin: 2.5rem 0; background: #13131a; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);">
-          <div style="background: #1c1c24; padding: 10px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-              <span style="margin-left: 10px; font-size: 12px; font-weight: 600; color: var(--text); font-family: monospace;">pubspec.yaml</span>
+        <div class="cs-yaml-card">
+          <div class="cs-yaml-bar">
+            <div class="cs-yaml-bar-left">
+              <span class="gallery-dot gallery-dot--red"></span>
+              <span class="gallery-dot gallery-dot--yellow"></span>
+              <span class="gallery-dot gallery-dot--green"></span>
+              <span class="cs-yaml-filename">pubspec.yaml</span>
             </div>
-            <span style="font-size: 11px; color: var(--teal); background: rgba(34,211,176,0.1); padding: 2px 8px; border-radius: 4px; font-family: monospace;">Flutter Web Stack</span>
+            <span class="cs-yaml-badge">Flutter Web Stack</span>
           </div>
           
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
-            <div style="padding: 1.5rem; background: #0f0f15; border-right: 1px solid var(--border); font-family: 'Fira Code', monospace; font-size: 12.5px; line-height: 1.65; overflow-x: auto; color: #a9b1d6;">
-              <span style="color: #f7768e;">dependencies:</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter:</span><br>
-              &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #7aa2f7;">sdk:</span> flutter<br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">easy_localization:</span> <span style="color: #e0af68;">^3.0.8</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_screenutil:</span> <span style="color: #e0af68;">^5.9.3</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_bloc:</span> <span style="color: #e0af68;">^9.1.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">bloc:</span> <span style="color: #e0af68;">^9.2.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">cached_network_image:</span> <span style="color: #e0af68;">^3.4.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">equatable:</span> <span style="color: #e0af68;">^2.0.8</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">firebase_core:</span> <span style="color: #e0af68;">^4.10.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">url_launcher:</span> <span style="color: #e0af68;">^6.3.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">seo:</span> <span style="color: #e0af68;">^0.0.10</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">meta_seo:</span> <span style="color: #e0af68;">^3.0.9</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">intl:</span> <span style="color: #e0af68;">^0.20.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">visibility_detector:</span> <span style="color: #e0af68;">^0.4.0+2</span>
+          <div class="cs-yaml-grid">
+            <div class="cs-yaml-code">
+              <span class="code-section">dependencies:</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter:</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-subkey">sdk:</span> flutter<br>
+              &nbsp;&nbsp;<span class="code-key">easy_localization:</span> <span class="code-value">^3.0.8</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter_screenutil:</span> <span class="code-value">^5.9.3</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter_bloc:</span> <span class="code-value">^9.1.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">bloc:</span> <span class="code-value">^9.2.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">cached_network_image:</span> <span class="code-value">^3.4.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">equatable:</span> <span class="code-value">^2.0.8</span><br>
+              &nbsp;&nbsp;<span class="code-key">firebase_core:</span> <span class="code-value">^4.10.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">url_launcher:</span> <span class="code-value">^6.3.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">seo:</span> <span class="code-value">^0.0.10</span><br>
+              &nbsp;&nbsp;<span class="code-key">meta_seo:</span> <span class="code-value">^3.0.9</span><br>
+              &nbsp;&nbsp;<span class="code-key">intl:</span> <span class="code-value">^0.20.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">visibility_detector:</span> <span class="code-value">^0.4.0+2</span>
             </div>
-            <div style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg2);">
-              <h5 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 14px; text-transform: uppercase; margin: 0; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🎯 Key Flutter Web Packages</h5>
-              <ul style="font-size: 13px; color: var(--muted); margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; line-height: 1.6;">
+            <div class="cs-yaml-notes">
+              <h5 class="cs-arch-title">🎯 Key Flutter Web Packages</h5>
+              <ul class="cs-arch-list cs-rtl">
                 <li><strong>seo & meta_seo:</strong> محرك تحسين أرشفة محركات البحث وتوليد الـ Meta Tags وعناوين OpenGraph ديناميكياً لـ Flutter Web.</li>
                 <li><strong>flutter_screenutil:</strong> ضبط التناسق البصري والأبعاد بدقة عبر شاشات الهواتف والتابلت والحواسيب المكتبية.</li>
                 <li><strong>easy_localization & intl:</strong> دعم اللغة العربية وتنسيق اتجاه الواجهة (RTL) والتواريخ والأرقام بسلاسة.</li>
@@ -2168,8 +2169,8 @@
         </div>
 
         <!-- Screenshots Showcase -->
-        <div style="width: 100%; margin-bottom: 3rem;">
-          <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Miss Safaa Web Platform Experience</h4>
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 Miss Safaa Web Platform Experience</h4>
           
           <div class="gallery-tabs">
             <button class="gallery-tab active" data-tab="safaa-preview">🌐 Live Web Platform Preview</button>
@@ -2177,18 +2178,18 @@
 
           <div id="safaa-preview" class="gallery-container active">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">miss-safaa.web.app</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">miss-safaa.web.app</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Platform Landing Page" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">الواجهة الرئيسية لمنصة صفاء زيدان (Miss Safaa Web Landing Page)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة ويب تفاعلية صُممت بدقة عالية لعرض كتب تأسيس الأطفال واستعراض المنهج التعليمي، مدعومة بتهيئة الـ SEO الكاملة وميزة التواصل والطلب السريع عبر WhatsApp.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">الواجهة الرئيسية لمنصة صفاء زيدان (Miss Safaa Web Landing Page)</div>
+                <div class="gallery-card-desc">واجهة ويب تفاعلية صُممت بدقة عالية لعرض كتب تأسيس الأطفال واستعراض المنهج التعليمي، مدعومة بتهيئة الـ SEO الكاملة وميزة التواصل والطلب السريع عبر WhatsApp.</div>
               </div>
             </div>
           </div>
@@ -2212,7 +2213,7 @@
       <!-- ==========================================
            ARTICLE 4: BOOKIA STORE
            ========================================== -->
-      <article id="case-study-bookia" class="case-study-article">
+      <article id="case-study-bookia" class="case-study-article theme-purple">
         
         <div class="case-study-hero-banner">
           <div class="case-study-badge badge-purple">
@@ -2220,64 +2221,64 @@
             Featured Mobile App Project
           </div>
           <h2 class="case-study-main-title">Bookia Store</h2>
-          <div class="case-study-main-type" style="color: var(--accent2);">Production-Style Bookstore Mobile App</div>
-          <div class="case-study-platform-pill pill-multi" style="background: rgba(124,92,252,0.1); color: var(--accent2);">
+          <div class="case-study-main-type showcase-subtitle--purple">Production-Style Bookstore Mobile App</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--purple">
             Flutter iOS + Android Mobile App · Clean Architecture
           </div>
-          <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text);">
+          <p class="project-desc cs-lead-desc cs-rtl">
             تطبيق متكامل لبيع وتصفح الكتب بالهاتف المحمول مصمم بهندسة برمجية متكاملة (Feature-First + Clean Architecture)؛ يضم رحلة مصادقة مؤمنة بالكامل ومتجر كتب تفاعلي متصل بخوادم REST APIs ومزود بميزات السلة والمفضلة وحلول تخزين محلية وتحريكات متقدمة.
           </p>
         </div>
 
         <!-- 3 Pillars -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--accent); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🔌 REST APIs Integration</h4>
-            <p style="font-size: 14px; color: var(--muted);">اتصال كامل بخادم متجر الكتب لإرسال واستقبال البيانات ومعالجة طلبات السلة والمفضلة والمصادقة بالاعتماد على مكتبة <code>Dio</code>.</p>
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--accent">🔌 REST APIs Integration</h4>
+            <p class="cs-pillar-text cs-rtl">اتصال كامل بخادم متجر الكتب لإرسال واستقبال البيانات ومعالجة طلبات السلة والمفضلة والمصادقة بالاعتماد على مكتبة <code>Dio</code>.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--teal); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🔐 Secure Storage & Caching</h4>
-            <p style="font-size: 14px; color: var(--muted);">تخزين جلسات دخول العملاء والبيانات الحساسة محلياً بشكل مشفر بـ <code>flutter_secure_storage</code> وحفظ الإعدادات بـ <code>shared_preferences</code>.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🔐 Secure Storage & Caching</h4>
+            <p class="cs-pillar-text cs-rtl">تخزين جلسات دخول العملاء والبيانات الحساسة محلياً بشكل مشفر بـ <code>flutter_secure_storage</code> وحفظ الإعدادات بـ <code>shared_preferences</code>.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--amber); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">✨ Premium UX & Animations</h4>
-            <p style="font-size: 14px; color: var(--muted);">توفير تجربة مستخدم سلسة وحركات ذكية بالاعتماد على تحريكات <code>Rive</code> ومؤشرات تحميل هيكلية <code>Skeletonizer</code>.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--amber">✨ Premium UX & Animations</h4>
+            <p class="cs-pillar-text cs-rtl">توفير تجربة مستخدم سلسة وحركات ذكية بالاعتماد على تحريكات <code>Rive</code> ومؤشرات تحميل هيكلية <code>Skeletonizer</code>.</p>
           </div>
         </div>
 
         <!-- Dependencies YAML Card -->
-        <div style="margin: 2.5rem 0; background: #13131a; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);">
-          <div style="background: #1c1c24; padding: 10px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-              <span style="margin-left: 10px; font-size: 12px; font-weight: 600; color: var(--text); font-family: monospace;">pubspec.yaml</span>
+        <div class="cs-yaml-card">
+          <div class="cs-yaml-bar">
+            <div class="cs-yaml-bar-left">
+              <span class="gallery-dot gallery-dot--red"></span>
+              <span class="gallery-dot gallery-dot--yellow"></span>
+              <span class="gallery-dot gallery-dot--green"></span>
+              <span class="cs-yaml-filename">pubspec.yaml</span>
             </div>
-            <span style="font-size: 11px; color: var(--accent2); background: rgba(124,92,252,0.1); padding: 2px 8px; border-radius: 4px; font-family: monospace;">Dependencies Specs</span>
+            <span class="cs-yaml-badge">Dependencies Specs</span>
           </div>
           
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
-            <div style="padding: 1.5rem; background: #0f0f15; border-right: 1px solid var(--border); font-family: 'Fira Code', monospace; font-size: 12.5px; line-height: 1.65; overflow-x: auto; color: #a9b1d6;">
-              <span style="color: #f7768e;">dependencies:</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter:</span><br>
-              &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #7aa2f7;">sdk:</span> flutter<br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_screenutil:</span> <span style="color: #e0af68;">^5.9.3</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">bloc:</span> <span style="color: #e0af68;">^9.2.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">easy_localization:</span> <span style="color: #e0af68;">^3.0.8</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">pinput:</span> <span style="color: #e0af68;">^6.0.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">dio:</span> <span style="color: #e0af68;">^5.9.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_bloc:</span> <span style="color: #e0af68;">^9.1.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">shared_preferences:</span> <span style="color: #e0af68;">^2.5.4</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_secure_storage:</span> <span style="color: #e0af68;">^10.0.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">carousel_slider:</span> <span style="color: #e0af68;">^5.1.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">smooth_page_indicator:</span> <span style="color: #e0af68;">^2.0.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">skeletonizer:</span> <span style="color: #e0af68;">^2.1.3</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">rive:</span> <span style="color: #e0af68;">^0.14.4</span>
+          <div class="cs-yaml-grid">
+            <div class="cs-yaml-code">
+              <span class="code-section">dependencies:</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter:</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-subkey">sdk:</span> flutter<br>
+              &nbsp;&nbsp;<span class="code-key">flutter_screenutil:</span> <span class="code-value">^5.9.3</span><br>
+              &nbsp;&nbsp;<span class="code-key">bloc:</span> <span class="code-value">^9.2.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">easy_localization:</span> <span class="code-value">^3.0.8</span><br>
+              &nbsp;&nbsp;<span class="code-key">pinput:</span> <span class="code-value">^6.0.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">dio:</span> <span class="code-value">^5.9.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter_bloc:</span> <span class="code-value">^9.1.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">shared_preferences:</span> <span class="code-value">^2.5.4</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter_secure_storage:</span> <span class="code-value">^10.0.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">carousel_slider:</span> <span class="code-value">^5.1.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">smooth_page_indicator:</span> <span class="code-value">^2.0.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">skeletonizer:</span> <span class="code-value">^2.1.3</span><br>
+              &nbsp;&nbsp;<span class="code-key">rive:</span> <span class="code-value">^0.14.4</span>
             </div>
-            <div style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg2);">
-              <h5 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 14px; text-transform: uppercase; margin: 0; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🎯 Key Architecture Decisions</h5>
-              <ul style="font-size: 13px; color: var(--muted); margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; line-height: 1.6;">
+            <div class="cs-yaml-notes">
+              <h5 class="cs-arch-title">🎯 Key Architecture Decisions</h5>
+              <ul class="cs-arch-list cs-rtl">
                 <li><strong>Dio (v5.9.1):</strong> إرسال طلبات الـ HTTP والتعامل مع الـ Interceptors وإدارة اتصالات الـ REST APIs.</li>
                 <li><strong>Bloc & Flutter Bloc (v9.x):</strong> فصل منطق الأعمال وإدارة الحالة بنمط Cubits بشكل متكامل.</li>
                 <li><strong>Skeletonizer:</strong> إظهار مؤشرات تحميل هيكلية تلقائية وجذابة متلائمة مع حجم العناصر.</li>
@@ -2289,8 +2290,8 @@
         </div>
 
         <!-- Screenshots Showcase Area -->
-        <div style="width: 100%; margin-bottom: 3rem;">
-          <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Bookia Mobile Application Journey</h4>
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 Bookia Mobile Application Journey</h4>
           
           <div class="gallery-tabs">
             <button class="gallery-tab active" data-tab="bookia-welcome-m">👋 Entry & Onboarding</button>
@@ -2302,34 +2303,34 @@
           <!-- Tab 1: Entry & Onboarding -->
           <div id="bookia-welcome-m" class="gallery-container active">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_splash.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_splash.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step1_splash.png" alt="Bookia Splash Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة التشغيل الترحيبية (Splash Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">شاشة الدخول الأولى للتحقق من تهيئة التطبيق وعرض الشعار بأسلوب بسيط وجذاب.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة التشغيل الترحيبية (Splash Screen)</div>
+                <div class="gallery-card-desc">شاشة الدخول الأولى للتحقق من تهيئة التطبيق وعرض الشعار بأسلوب بسيط وجذاب.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_welcome.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_welcome.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step2_welcome.png" alt="Bookia Welcome Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة الترحيب (Welcome Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة ترحيبية مصقولة تتيح للمستخدم الاختيار المباشر بين تسجيل الدخول أو إنشاء حساب جديد.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة الترحيب (Welcome Screen)</div>
+                <div class="gallery-card-desc">واجهة ترحيبية مصقولة تتيح للمستخدم الاختيار المباشر بين تسجيل الدخول أو إنشاء حساب جديد.</div>
               </div>
             </div>
           </div>
@@ -2337,34 +2338,34 @@
           <!-- Tab 2: Login & Register -->
           <div id="bookia-login-m" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_login.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_login.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step3_login.png" alt="Bookia Login Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل الدخول (Login Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة تسجيل الدخول مع حقول إدخال آمنة لكلمة المرور وربط بريد العميل الإلكتروني.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">تسجيل الدخول (Login Screen)</div>
+                <div class="gallery-card-desc">واجهة تسجيل الدخول مع حقول إدخال آمنة لكلمة المرور وربط بريد العميل الإلكتروني.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_register.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_register.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step4_register.png" alt="Bookia Register Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">إنشاء حساب جديد (Register Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة تسجيل متكاملة للعملاء الجدد تطلب البريد، الاسم، وتأكيد كلمة المرور بشكل متناسق وسلس.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">إنشاء حساب جديد (Register Screen)</div>
+                <div class="gallery-card-desc">واجهة تسجيل متكاملة للعملاء الجدد تطلب البريد، الاسم، وتأكيد كلمة المرور بشكل متناسق وسلس.</div>
               </div>
             </div>
           </div>
@@ -2372,66 +2373,66 @@
           <!-- Tab 3: Verification & OTP -->
           <div id="bookia-verification-m" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_forgot_password.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_forgot_password.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step5_forgot.png" alt="Bookia Forgot Password" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">نسيان كلمة المرور (Forgot Password)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة إدخال البريد الإلكتروني لإرسال كود التحقق الأمني وإعادة تعيين الحساب.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">نسيان كلمة المرور (Forgot Password)</div>
+                <div class="gallery-card-desc">واجهة إدخال البريد الإلكتروني لإرسال كود التحقق الأمني وإعادة تعيين الحساب.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_otp.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_otp.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step6_otp.png" alt="Bookia OTP Verification" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">التحقق بالـ OTP (OTP Verification)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة التحقق من الرمز المكون من 4 أرقام لتأمين استعادة الحساب وتفعيله.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">التحقق بالـ OTP (OTP Verification)</div>
+                <div class="gallery-card-desc">واجهة التحقق من الرمز المكون من 4 أرقام لتأمين استعادة الحساب وتفعيله.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_reset_password.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_reset_password.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step7_reset.png" alt="Bookia Create New Password" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تعيين كلمة مرور جديدة (Create New Password)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">حقول إدخال وتأكيد كلمة المرور الجديدة للتحقق وتخطي المرحلة الأمنية وحفظ التغييرات.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">تعيين كلمة مرور جديدة (Create New Password)</div>
+                <div class="gallery-card-desc">حقول إدخال وتأكيد كلمة المرور الجديدة للتحقق وتخطي المرحلة الأمنية وحفظ التغييرات.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_changed_success.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_changed_success.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_step8_changed.png" alt="Bookia Password Changed Success" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تأكيد نجاح التغيير (Password Changed)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">شاشة تأكيد نجاح إعادة تعيين الحساب بنجاح وإمكانية تسجيل الدخول الفوري بكلمة المرور الجديدة.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">تأكيد نجاح التغيير (Password Changed)</div>
+                <div class="gallery-card-desc">شاشة تأكيد نجاح إعادة تعيين الحساب بنجاح وإمكانية تسجيل الدخول الفوري بكلمة المرور الجديدة.</div>
               </div>
             </div>
           </div>
@@ -2439,50 +2440,50 @@
           <!-- Tab 4: Shop Core -->
           <div id="bookia-shop-m" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_home.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_home.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_home.png" alt="Bookia Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة المتجر الرئيسية (Bookstore Home Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">تصفح الكتب الأكثر مبيعاً (Best Seller)، الكتب الحديثة، والتمرير بين الإعلانات (Carousel Slider).</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة المتجر الرئيسية (Bookstore Home Screen)</div>
+                <div class="gallery-card-desc">تصفح الكتب الأكثر مبيعاً (Best Seller)، الكتب الحديثة، والتمرير بين الإعلانات (Carousel Slider).</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_wishlist.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_wishlist.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_wishlist.png" alt="Bookia Wishlist Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة المفضلة (Wishlist Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">قائمة الكتب المفضلة للمستخدم مع إمكانية تصفح التفاصيل والتحقق من التوفر والأسعار.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة المفضلة (Wishlist Screen)</div>
+                <div class="gallery-card-desc">قائمة الكتب المفضلة للمستخدم مع إمكانية تصفح التفاصيل والتحقق من التوفر والأسعار.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">bookia_cart.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">bookia_cart.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/bookia_cart.png" alt="Bookia Cart Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">سلة المشتريات (Cart Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">إدارة الكميات والكتب المختارة وحساب المجموع الكلي، مدعومة بمؤشرات تحميل هيكلية (Skeletonizer).</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">سلة المشتريات (Cart Screen)</div>
+                <div class="gallery-card-desc">إدارة الكميات والكتب المختارة وحساب المجموع الكلي، مدعومة بمؤشرات تحميل هيكلية (Skeletonizer).</div>
               </div>
             </div>
           </div>
@@ -2506,7 +2507,7 @@
       <!-- ==========================================
            ARTICLE 4: VAYGOO PLATFORM
            ========================================== -->
-      <article id="case-study-vaygoo" class="case-study-article">
+      <article id="case-study-vaygoo" class="case-study-article theme-orange">
         
         <div class="case-study-hero-banner">
           <div class="case-study-badge badge-orange">
@@ -2514,12 +2515,12 @@
             Featured Multi-Platform Tourism Ecosystem
           </div>
           <h2 class="case-study-main-title">Vaygoo</h2>
-          <div class="case-study-main-type" style="color: #f97316;">Collaborative On-Demand Service & Tourism Platform</div>
-          <div class="case-study-platform-pill pill-multi" style="background: rgba(249, 115, 22, 0.1); color: #f97316;">
+          <div class="case-study-main-type showcase-subtitle--orange">Collaborative On-Demand Service & Tourism Platform</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--orange">
             Flutter iOS + Android App & Web Platform (www.vaygoo.com)
           </div>
           <div class="case-study-links-row">
-            <a href="https://www.vaygoo.com" target="_blank" class="project-live-btn" style="border-color: rgba(249, 115, 22, 0.3); background: rgba(249, 115, 22, 0.08); color: #f97316;">
+            <a href="https://www.vaygoo.com" target="_blank" class="project-live-btn project-live-btn--orange">
               <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               Live Web Platform (www.vaygoo.com) ↗
             </a>
@@ -2532,69 +2533,69 @@
               App Store (iOS) ↗
             </a>
           </div>
-          <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text); margin-top: 1.25rem;">
+          <p class="project-desc cs-lead-desc cs-rtl">
             منظومة سياحية وخدمية متكاملة لربط السياح والعملاء بمقدمي الخدمات والرحلات الترفيهية في مدينة الغردقة (رحلات بحرية، سفاري الصحراء، مساج وسبا، وصالونات تجميل). تتضمن المنظومة <strong>تطبيق الهاتف المحمول المنشور على App Store وGoogle Play</strong>، و<strong>بوابة الويب الرسمية الحية (www.vaygoo.com)</strong>، ولوحة تحكم إدارية. تم تطوير المشروع بالتعاون مع فريق برمجي، مما صقل مهارات العمل الجماعي، وإدارة الشيفرة عبر Git & GitHub، وتقسيم المهام والبرانشات وحل التعارضات برمجياً.
           </p>
         </div>
 
         <!-- Team Collaboration Highlight -->
-        <div style="margin: 1.5rem 0 2.5rem 0; padding: 1.25rem 1.5rem; background: rgba(249, 115, 22, 0.05); border-left: 4px solid #f97316; border-radius: 8px;">
-          <h4 style="color: #f97316; font-family: 'Syne', sans-serif; font-size: 15px; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🤝 Team Collaboration & Git Workflow (العمل الجماعي وإدارة الجيت)</h4>
-          <p style="font-size: 14px; color: var(--muted); margin: 0; line-height: 1.6;">
+        <div class="cs-callout">
+          <h4 class="cs-callout-title">🤝 Team Collaboration & Git Workflow (العمل الجماعي وإدارة الجيت)</h4>
+          <p class="cs-callout-body cs-rtl">
             مشروع جماعي متكامل صُقلت فيه مهارات التنسيق البرمجي. تم استخدام منهجية <code>GitFlow</code> لإدارة الشيفرة البرمجية عبر الفروع (Feature Branches)، وتقديم طلبات الدمج (Pull Requests)، وحل التعارضات (Merge Conflicts) مع مراجعة الأكواد (Code Reviews).
           </p>
         </div>
 
         <!-- 3 Pillars -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--accent); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🔑 OAuth Authentication</h4>
-            <p style="font-size: 14px; color: var(--muted);">تطوير وتكامل وحدات تسجيل الدخول الموحد والتأكيد من خلال Google و Facebook OAuth لتسهيل رحلة دخول العميل الآمنة.</p>
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--accent">🔑 OAuth Authentication</h4>
+            <p class="cs-pillar-text cs-rtl">تطوير وتكامل وحدات تسجيل الدخول الموحد والتأكيد من خلال Google و Facebook OAuth لتسهيل رحلة دخول العميل الآمنة.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--teal); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🌍 Layout, Cities & Profile</h4>
-            <p style="font-size: 14px; color: var(--muted);">تنظيم الكاتيجري وترتيب عناصر الصفحة الرئيسية، بالإضافة إلى إضافة محدد المدن الديناميكي وتهيئة ملف تعريف المستخدم واللغات.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🌍 Layout, Cities & Profile</h4>
+            <p class="cs-pillar-text cs-rtl">تنظيم الكاتيجري وترتيب عناصر الصفحة الرئيسية، بالإضافة إلى إضافة محدد المدن الديناميكي وتهيئة ملف تعريف المستخدم واللغات.</p>
           </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--amber); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">💾 Database & Supabase</h4>
-            <p style="font-size: 14px; color: var(--muted);">الاتصال بقاعدة بيانات Supabase واسترجاع بيانات الحجوزات والطلبات، بالإضافة للتخزين المحلي وإعدادات الإشعارات.</p>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--amber">💾 Database & Supabase</h4>
+            <p class="cs-pillar-text cs-rtl">الاتصال بقاعدة بيانات Supabase واسترجاع بيانات الحجوزات والطلبات، بالإضافة للتخزين المحلي وإعدادات الإشعارات.</p>
           </div>
         </div>
 
         <!-- Dependencies YAML Card -->
-        <div style="margin: 2.5rem 0; background: #13131a; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);">
-          <div style="background: #1c1c24; padding: 10px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-              <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-              <span style="margin-left: 10px; font-size: 12px; font-weight: 600; color: var(--text); font-family: monospace;">pubspec.yaml</span>
+        <div class="cs-yaml-card">
+          <div class="cs-yaml-bar">
+            <div class="cs-yaml-bar-left">
+              <span class="gallery-dot gallery-dot--red"></span>
+              <span class="gallery-dot gallery-dot--yellow"></span>
+              <span class="gallery-dot gallery-dot--green"></span>
+              <span class="cs-yaml-filename">pubspec.yaml</span>
             </div>
-            <span style="font-size: 11px; color: #f97316; background: rgba(249, 115, 22, 0.1); padding: 2px 8px; border-radius: 4px; font-family: monospace;">Dependencies Specs</span>
+            <span class="cs-yaml-badge">Dependencies Specs</span>
           </div>
           
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
-            <div style="padding: 1.5rem; background: #0f0f15; border-right: 1px solid var(--border); font-family: 'Fira Code', monospace; font-size: 12.5px; line-height: 1.65; overflow-x: auto; color: #a9b1d6;">
-              <span style="color: #f7768e;">dependencies:</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">bloc:</span> <span style="color: #e0af68;">^9.1.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">flutter_bloc:</span> <span style="color: #e0af68;">^9.1.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">supabase_flutter:</span> <span style="color: #e0af68;">^2.8.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">google_sign_in:</span> <span style="color: #e0af68;">^7.2.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">google_maps_flutter:</span> <span style="color: #e0af68;">^2.10.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">geolocator:</span> <span style="color: #e0af68;">^13.0.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">hive_flutter:</span> <span style="color: #e0af68;">^1.1.0</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">app_links:</span> <span style="color: #e0af68;">^6.4.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">easy_localization:</span> <span style="color: #e0af68;">^3.0.8</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">carousel_slider:</span> <span style="color: #e0af68;">^5.1.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">cached_network_image:</span> <span style="color: #e0af68;">^3.4.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">webview_flutter:</span> <span style="color: #e0af68;">^4.13.1</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">wheel_picker:</span> <span style="color: #e0af68;">^0.2.2</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">hugeicons:</span> <span style="color: #e0af68;">^1.1.5</span><br>
-              &nbsp;&nbsp;<span style="color: #9ece6a;">pinput:</span> <span style="color: #e0af68;">^5.0.2</span>
+          <div class="cs-yaml-grid">
+            <div class="cs-yaml-code">
+              <span class="code-section">dependencies:</span><br>
+              &nbsp;&nbsp;<span class="code-key">bloc:</span> <span class="code-value">^9.1.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">flutter_bloc:</span> <span class="code-value">^9.1.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">supabase_flutter:</span> <span class="code-value">^2.8.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">google_sign_in:</span> <span class="code-value">^7.2.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">google_maps_flutter:</span> <span class="code-value">^2.10.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">geolocator:</span> <span class="code-value">^13.0.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">hive_flutter:</span> <span class="code-value">^1.1.0</span><br>
+              &nbsp;&nbsp;<span class="code-key">app_links:</span> <span class="code-value">^6.4.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">easy_localization:</span> <span class="code-value">^3.0.8</span><br>
+              &nbsp;&nbsp;<span class="code-key">carousel_slider:</span> <span class="code-value">^5.1.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">cached_network_image:</span> <span class="code-value">^3.4.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">webview_flutter:</span> <span class="code-value">^4.13.1</span><br>
+              &nbsp;&nbsp;<span class="code-key">wheel_picker:</span> <span class="code-value">^0.2.2</span><br>
+              &nbsp;&nbsp;<span class="code-key">hugeicons:</span> <span class="code-value">^1.1.5</span><br>
+              &nbsp;&nbsp;<span class="code-key">pinput:</span> <span class="code-value">^5.0.2</span>
             </div>
-            <div style="padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg2);">
-              <h5 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 14px; text-transform: uppercase; margin: 0; letter-spacing: 0.05em; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">🎯 Vaygoo Package Architecture</h5>
-              <ul style="font-size: 13px; color: var(--muted); margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; line-height: 1.6;">
+            <div class="cs-yaml-notes">
+              <h5 class="cs-arch-title">🎯 Vaygoo Package Architecture</h5>
+              <ul class="cs-arch-list cs-rtl">
                 <li><strong>Supabase Flutter (v2.8.0):</strong> المحرك الخلفي لإدارة بيانات الخدمات والمستخدمين والحجوزات الفورية.</li>
                 <li><strong>Social Logins & Auth:</strong> دمج <code>google_sign_in</code> لخدمة مصادقة المستخدمين بسلاسة وأمان.</li>
                 <li><strong>Google Maps & Geolocator:</strong> إظهار الخرائط التفاعلية وتحديد مواقع مقدمي الخدمات والعملاء جغرافياً.</li>
@@ -2606,8 +2607,8 @@
         </div>
 
         <!-- Screenshots Showcase Area -->
-        <div style="width: 100%; margin-bottom: 3rem;">
-          <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Vaygoo Multi-Platform Journey</h4>
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 Vaygoo Multi-Platform Journey</h4>
           
           <div class="gallery-tabs">
             <button class="gallery-tab active" data-tab="vaygoo-web-m">🌐 Live Web Platform (www.vaygoo.com)</button>
@@ -2619,18 +2620,18 @@
           <!-- Tab 1: Web Platform Experience -->
           <div id="vaygoo-web-m" class="gallery-container active">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">www.vaygoo.com</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">www.vaygoo.com</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/vaygoo_web.png" alt="Vaygoo Web Tourism Services Portal" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">بوابة الخدمات السياحية على الويب (Vaygoo Web Portal)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة ويب شاملة لاستعراض باقات الرحلات البحرية (Sea Cruises)، رحلات السفاري، المساج والسبا، مع أزرار التحويل لتطبيقات المتاجر.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">بوابة الخدمات السياحية على الويب (Vaygoo Web Portal)</div>
+                <div class="gallery-card-desc">واجهة ويب شاملة لاستعراض باقات الرحلات البحرية (Sea Cruises)، رحلات السفاري، المساج والسبا، مع أزرار التحويل لتطبيقات المتاجر.</div>
               </div>
             </div>
           </div>
@@ -2638,34 +2639,34 @@
           <!-- Tab 2: Client Experience -->
           <div id="vaygoo-client-m" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_login.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">vaygoo_login.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/vaygoo_login.png" alt="Vaygoo Mobile Login Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل الدخول والمصادقة (Social & OTP Login)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة تسجيل دخول سلسة تدعم Google Sign-In وتأكيد الهوية للعملاء ومقدمي الخدمات.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">تسجيل الدخول والمصادقة (Social & OTP Login)</div>
+                <div class="gallery-card-desc">واجهة تسجيل دخول سلسة تدعم Google Sign-In وتأكيد الهوية للعملاء ومقدمي الخدمات.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_client_home.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">vaygoo_client_home.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/vaygoo_client_home.png" alt="Vaygoo Client Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">شاشة العميل الرئيسية (Client Home Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">تصفح أقسام الخدمات السياحية (صالونات تجميل، مساج، سفاري، رحلات بحرية) مع محدد المدن الديناميكي.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة العميل الرئيسية (Client Home Screen)</div>
+                <div class="gallery-card-desc">تصفح أقسام الخدمات السياحية (صالونات تجميل، مساج، سفاري، رحلات بحرية) مع محدد المدن الديناميكي.</div>
               </div>
             </div>
           </div>
@@ -2673,34 +2674,34 @@
           <!-- Tab 3: Provider Dashboard -->
           <div id="vaygoo-provider-m" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_provider_home.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">vaygoo_provider_home.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/vaygoo_provider_home.png" alt="Vaygoo Provider Home Screen" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">لوحة تحكم مقدم الخدمة (Provider Dashboard)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">إدارة الخدمات المضافة، التحكم في الأسعار ومواعيد العمل وتلقي الحجوزات المباشرة.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">لوحة تحكم مقدم الخدمة (Provider Dashboard)</div>
+                <div class="gallery-card-desc">إدارة الخدمات المضافة، التحكم في الأسعار ومواعيد العمل وتلقي الحجوزات المباشرة.</div>
               </div>
             </div>
 
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_add_service.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">vaygoo_add_service.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/vaygoo_add_service.png" alt="Vaygoo Add Service" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">إضافة خدمة سياحية جديدة (Add Tourism Service)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">نموذج متكامل لتحديد نوع الخدمة، رفع الصور، وتحديد الموقع الجغرافي وتفاصيل الباقة.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">إضافة خدمة سياحية جديدة (Add Tourism Service)</div>
+                <div class="gallery-card-desc">نموذج متكامل لتحديد نوع الخدمة، رفع الصور، وتحديد الموقع الجغرافي وتفاصيل الباقة.</div>
               </div>
             </div>
           </div>
@@ -2708,18 +2709,18 @@
           <!-- Tab 4: Reservations & Orders -->
           <div id="vaygoo-bookings-m" class="gallery-container">
             <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">vaygoo_bookings.png</span>
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">vaygoo_bookings.png</span>
               </div>
               <div class="gallery-card-img-container">
                 <img src="assets/image/vaygoo_bookings.png" alt="Vaygoo Bookings Management" loading="lazy" decoding="async" fetchpriority="low">
               </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">إدارة الحجوزات والرحلات (Reservations & Schedule)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">لوحة متابعة حالة الحجوزات (قيد التأكيد، مؤكدة، مكتملة) مع تواريخ وأوقات الرحلات.</div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">إدارة الحجوزات والرحلات (Reservations & Schedule)</div>
+                <div class="gallery-card-desc">لوحة متابعة حالة الحجوزات (قيد التأكيد، مؤكدة، مكتملة) مع تواريخ وأوقات الرحلات.</div>
               </div>
             </div>
           </div>

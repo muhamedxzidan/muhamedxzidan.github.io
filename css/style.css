@@ -12,7 +12,8 @@
   --border: rgba(255, 255, 255, 0.06);
   --border2: rgba(255, 255, 255, 0.14);
   --text: #f3f3fb;
-  --muted: #8e8ea6;
+  --muted: #a3a3b8;
+  --text-body: #cfcfdc;
   --accent: #4f8cff;
   --accent2: #7c5cfc;
   --accent2-text: #a590ff;
@@ -176,6 +177,7 @@
   --border2: rgba(0, 0, 0, 0.16);
   --text: #212529;
   --muted: #59626a;
+  --text-body: #343a40;
   --accent: #155ea3;
   --accent2: #5c3eaf;
   --accent2-text: #5c3eaf;
@@ -578,7 +580,7 @@ main {
   font-size: var(--fs-md);
   font-weight: var(--fw-regular);
   line-height: var(--lh-relaxed);
-  color: var(--muted);
+  color: var(--text-body);
   max-width: 58ch;
   margin-bottom: var(--space-7);
   opacity: 0;
@@ -985,7 +987,7 @@ section {
 
 .project-desc {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-relaxed);
   margin-bottom: var(--space-5);
 }
@@ -1296,7 +1298,7 @@ section {
 
 .showcase-desc {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-arabic);
   margin: var(--space-3) 0 var(--space-5);
   display: -webkit-box;
@@ -1590,7 +1592,7 @@ section {
 
 .skill-list li {
   font-size: var(--fs-sm);
-  color: var(--muted);
+  color: var(--text-body);
   display: flex;
   align-items: center;
   gap: var(--space-2);
@@ -1773,7 +1775,7 @@ section {
 
 .cert-desc {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-relaxed);
   margin-bottom: var(--space-5);
   flex-grow: 1;
@@ -1832,7 +1834,7 @@ section {
 
 .contact-sub {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-relaxed);
   margin-bottom: var(--space-6);
 }
@@ -2107,7 +2109,7 @@ footer {
 
 .gallery-card-caption .gallery-card-desc {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   margin-top: var(--space-2);
   line-height: var(--lh-arabic);
 }
@@ -2425,7 +2427,7 @@ footer {
 
 .cs-callout-body {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-arabic);
   margin: 0;
 }
@@ -2483,7 +2485,7 @@ footer {
 
 .cs-pillar-text {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-arabic);
 }
 
@@ -2567,7 +2569,7 @@ footer {
 
 .cs-spec-text {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-arabic);
 }
 
@@ -2665,7 +2667,7 @@ footer {
 
 .cs-arch-list {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   margin: 0;
   padding-inline-start: var(--space-5);
   display: flex;
@@ -2702,7 +2704,7 @@ footer {
 
 .cs-ps-solution {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-arabic);
 }
 
@@ -2729,7 +2731,7 @@ footer {
 
 .cs-roadmap-text {
   font-size: var(--fs-base);
-  color: var(--muted);
+  color: var(--text-body);
   line-height: var(--lh-arabic);
 }
 

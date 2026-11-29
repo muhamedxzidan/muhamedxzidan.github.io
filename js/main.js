@@ -78,15 +78,28 @@ function initProjectTabs() {
  * Project Showcase Controller: Filtering, Case Study Modal, and Deep Linking
  */
 function initProjectShowcase() {
-  const projectOrder = ['cleancode-laundry', 'laundry-saas', 'makhzani', 'miss-safaa', 'bookia', 'vaygoo'];
+  const projectOrder = [
+    'stocked',
+    'laundry-system',
+    'pay-oil',
+    'vaygoo',
+    'makhzani',
+    'cleancode-laundry',
+    'miss-safaa',
+    'bookia'
+  ];
   const projectMeta = {
-    'cleancode-laundry': { title: 'Clean Code Laundry (Astro)', icon: '✨', category: 'Live Web Platform' },
-    'laundry-saas': { title: 'Laundry SaaS Platform', icon: '🧺', category: 'SaaS Platform' },
+    'stocked': { title: 'Stocked', icon: '📦', category: '3PL Warehouse & Fulfillment' },
+    'laundry-system': { title: 'Laundry System', icon: '🧺', category: 'Operations & POS Suite' },
+    'pay-oil': { title: 'Pay-Oil POS', icon: '🛢️', category: 'Automotive POS & Inventory' },
+    'vaygoo': { title: 'Vaygoo', icon: '🛎️', category: 'Tourism Platform' },
     'makhzani': { title: 'Makhzani (مخزني)', icon: '🏬', category: 'Enterprise ERP' },
+    'cleancode-laundry': { title: 'Clean Code Laundry (Astro)', icon: '✨', category: 'Live Web Platform' },
     'miss-safaa': { title: 'Miss Safaa (صفاء زيدان)', icon: '📖', category: 'Flutter Web' },
-    'bookia': { title: 'Bookia Store', icon: '📚', category: 'Mobile App' },
-    'vaygoo': { title: 'Vaygoo', icon: '🛎️', category: 'Tourism Platform' }
+    'bookia': { title: 'Bookia Store', icon: '📚', category: 'Mobile App' }
   };
+
+  initImageFallbacks(projectMeta);
 
   const filterChips = document.querySelectorAll('.filter-chip');
   const showcaseCards = document.querySelectorAll('.showcase-card');
@@ -263,6 +276,82 @@ function initProjectShowcase() {
 }
 
 /**
+ * Graceful fallback for missing/unloaded screenshots in showcase cards & case-study galleries
+ */
+function initImageFallbacks(projectMeta) {
+  const images = document.querySelectorAll('.showcase-preview-frame img, .gallery-card img');
+  if (!images.length) return;
+
+  function resolveProjectInfo(img, container) {
+    let projectId = container.getAttribute('data-open-project');
+    if (!projectId) {
+      const article = img.closest('.case-study-article');
+      if (article && article.id && article.id.startsWith('case-study-')) {
+        projectId = article.id.replace('case-study-', '');
+      }
+    }
+    if (projectId && projectMeta && projectMeta[projectId]) {
+      return projectMeta[projectId];
+    }
+    const card = img.closest('.showcase-card');
+    const titleEl = card
+      ? card.querySelector('.showcase-title')
+      : img.closest('.case-study-article')?.querySelector('.case-study-main-title');
+    const iconEl = card ? card.querySelector('.showcase-icon') : null;
+    return {
+      icon: iconEl ? iconEl.textContent.trim() : '🖼️',
+      title: titleEl ? titleEl.textContent.trim() : 'Project Preview'
+    };
+  }
+
+  function applyFallback(img) {
+    const frame = img.closest('.showcase-preview-frame');
+    const galleryCard = img.closest('.gallery-card');
+    const container = frame || galleryCard;
+    if (!container || container.classList.contains('img-fallback-active')) return;
+
+    img.classList.add('is-broken-img');
+    container.classList.add('img-fallback-active');
+
+    const slot = frame || galleryCard.querySelector('.gallery-card-img-container') || galleryCard;
+    slot.classList.add('img-fallback-active');
+
+    const info = resolveProjectInfo(img, container);
+    const placeholder = document.createElement('div');
+    placeholder.className = 'img-fallback-placeholder';
+
+    const iconEl = document.createElement('span');
+    iconEl.className = 'img-fallback-icon';
+    iconEl.setAttribute('aria-hidden', 'true');
+    iconEl.textContent = info.icon;
+
+    const titleEl = document.createElement('span');
+    titleEl.className = 'img-fallback-title';
+    titleEl.textContent = info.title;
+
+    const captionEl = document.createElement('span');
+    captionEl.className = 'img-fallback-caption';
+    captionEl.textContent = 'Screenshots coming soon';
+
+    placeholder.append(iconEl, titleEl, captionEl);
+
+    const overlay = frame ? frame.querySelector('.showcase-preview-overlay') : null;
+    if (overlay) {
+      frame.insertBefore(placeholder, overlay);
+    } else {
+      slot.appendChild(placeholder);
+    }
+  }
+
+  images.forEach(img => {
+    img.addEventListener('error', () => applyFallback(img), { once: true });
+    if (img.complete && img.naturalWidth === 0) {
+      applyFallback(img);
+    }
+  });
+}
+
+/**
  * Lightbox Modal for gallery preview
  */
 function initLightboxModal() {
@@ -301,11 +390,11 @@ function initLightboxModal() {
   // Delegated click listener so any gallery card (even dynamically rendered or in modal) opens cleanly
   document.addEventListener('click', (e) => {
     const card = e.target.closest('.gallery-card');
-    if (!card) return;
+    if (!card || card.classList.contains('img-fallback-active')) return;
 
     // Find the container parent of this card to scope prev/next
     const parentContainer = card.closest('.gallery-container') || card.closest('.case-study-article') || document;
-    currentGalleryItems = Array.from(parentContainer.querySelectorAll('.gallery-card'));
+    currentGalleryItems = Array.from(parentContainer.querySelectorAll('.gallery-card:not(.img-fallback-active)'));
     currentIndex = currentGalleryItems.indexOf(card);
 
     if (currentIndex === -1) currentIndex = 0;

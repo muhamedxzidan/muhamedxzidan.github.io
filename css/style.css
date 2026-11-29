@@ -1089,6 +1089,7 @@ footer {
   cursor: zoom-in;
   display: flex;
   flex-direction: column;
+  min-inline-size: 0;
 }
 .gallery-card:hover {
   transform: translateY(-4px);
@@ -1167,11 +1168,13 @@ footer {
   font-size: 18px;
   font-weight: 700;
   margin-bottom: 0.5rem;
+  unicode-bidi: plaintext;
 }
 .lightbox-desc {
   font-size: 14px;
   color: var(--muted);
-  line-height: 1.6;
+  line-height: 1.65;
+  unicode-bidi: plaintext;
 }
 .lightbox-close {
   position: absolute;
@@ -1577,6 +1580,16 @@ footer {
   box-shadow: 0 22px 50px rgba(255, 93, 1, 0.2);
 }
 
+.showcase-card.theme-cyan:hover {
+  border-color: rgba(6, 182, 212, 0.55);
+  box-shadow: 0 22px 50px rgba(6, 182, 212, 0.18);
+}
+
+.showcase-card.theme-amber:hover {
+  border-color: rgba(245, 166, 35, 0.55);
+  box-shadow: 0 22px 50px rgba(245, 166, 35, 0.18);
+}
+
 /* Showcase Teaser Mockup Window */
 .showcase-preview-frame {
   position: relative;
@@ -1638,6 +1651,12 @@ footer {
 .badge-purple { background: rgba(124, 92, 252, 0.25); color: #c4b5fd; border: 1px solid rgba(124, 92, 252, 0.4); }
 .badge-orange { background: rgba(249, 115, 22, 0.25); color: #fdba74; border: 1px solid rgba(249, 115, 22, 0.4); }
 .badge-astro { background: rgba(255, 93, 1, 0.25); color: #ffb088; border: 1px solid rgba(255, 93, 1, 0.45); }
+.badge-cyan { background: rgba(6, 182, 212, 0.25); color: #67e8f9; border: 1px solid rgba(6, 182, 212, 0.45); }
+.badge-amber { background: rgba(245, 166, 35, 0.25); color: #fcd34d; border: 1px solid rgba(245, 166, 35, 0.45); }
+
+:root.light-mode .badge-cyan { background: rgba(6, 182, 212, 0.14); color: #0e7490; border-color: rgba(6, 182, 212, 0.35); }
+:root.light-mode .badge-amber { background: rgba(245, 166, 35, 0.14); color: #b45309; border-color: rgba(245, 166, 35, 0.35); }
+:root.light-mode .badge-blue { background: rgba(25, 113, 194, 0.14); color: #1971c2; border-color: rgba(25, 113, 194, 0.35); }
 
 .showcase-quick-explore-hint {
   display: inline-flex;
@@ -2221,6 +2240,635 @@ footer {
 
   .btn-card-external {
     width: 100%;
+  }
+}
+
+/* ==========================================================================
+   PROJECT-THEMED HELPERS, CASE STUDY SECTIONS & SCREENSHOT FALLBACKS
+   ========================================================================== */
+
+.theme-cyan { --project-accent: #06b6d4; --project-accent-soft: rgba(6, 182, 212, 0.14); --project-accent-border: rgba(6, 182, 212, 0.35); }
+.theme-blue { --project-accent: var(--accent); --project-accent-soft: rgba(79, 140, 255, 0.14); --project-accent-border: rgba(79, 140, 255, 0.35); }
+.theme-amber { --project-accent: var(--amber); --project-accent-soft: rgba(245, 166, 35, 0.14); --project-accent-border: rgba(245, 166, 35, 0.35); }
+.theme-orange { --project-accent: #f97316; --project-accent-soft: rgba(249, 115, 22, 0.14); --project-accent-border: rgba(249, 115, 22, 0.35); }
+.theme-emerald { --project-accent: var(--emerald); --project-accent-soft: rgba(16, 185, 129, 0.14); --project-accent-border: rgba(16, 185, 129, 0.35); }
+.theme-teal { --project-accent: var(--teal); --project-accent-soft: rgba(34, 211, 176, 0.14); --project-accent-border: rgba(34, 211, 176, 0.35); }
+.theme-purple { --project-accent: var(--accent2); --project-accent-soft: rgba(124, 92, 252, 0.14); --project-accent-border: rgba(124, 92, 252, 0.35); }
+.theme-astro { --project-accent: #ff5d01; --project-accent-soft: rgba(255, 93, 1, 0.14); --project-accent-border: rgba(255, 93, 1, 0.35); }
+
+.showcase-icon--cyan { background: rgba(6, 182, 212, 0.14); }
+.showcase-icon--blue { background: rgba(79, 140, 255, 0.14); }
+.showcase-icon--amber { background: rgba(245, 166, 35, 0.14); }
+
+.showcase-subtitle--cyan { color: #22d3ee; }
+.showcase-subtitle--blue { color: var(--accent); }
+.showcase-subtitle--amber { color: var(--amber); }
+
+:root.light-mode .showcase-subtitle--cyan { color: #0e7490; }
+
+/* Card Store Links Row (e.g. Vaygoo Google Play + App Store) */
+.showcase-store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.showcase-store-links .project-live-btn {
+  margin-top: 0;
+  padding: 6px 12px;
+  font-size: 12px;
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+.project-live-btn--play {
+  border-color: rgba(74, 222, 128, 0.35);
+  background: rgba(74, 222, 128, 0.08);
+  color: var(--green);
+}
+
+.project-live-btn--play:hover {
+  border-color: var(--green);
+  background: rgba(74, 222, 128, 0.18);
+  box-shadow: 0 6px 20px rgba(74, 222, 128, 0.2);
+}
+
+.project-live-btn--apple {
+  border-color: rgba(243, 243, 251, 0.3);
+  background: rgba(243, 243, 251, 0.08);
+  color: var(--text);
+}
+
+.project-live-btn--apple:hover {
+  border-color: var(--text);
+  background: rgba(243, 243, 251, 0.16);
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.12);
+}
+
+:root.light-mode .project-live-btn--apple {
+  border-color: rgba(33, 37, 41, 0.28);
+  background: rgba(33, 37, 41, 0.06);
+  color: var(--text);
+}
+
+:root.light-mode .project-live-btn--apple:hover {
+  background: rgba(33, 37, 41, 0.12);
+  color: var(--text);
+}
+
+/* Reusable Case Study Layout Classes */
+.cs-lead-desc {
+  font-size: 16px;
+  line-height: 1.85;
+  color: var(--text);
+  margin-top: 1.25rem;
+}
+
+.cs-rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+.cs-platform-pill--cyan {
+  background: rgba(6, 182, 212, 0.12);
+  color: #22d3ee;
+}
+
+.cs-platform-pill--blue {
+  background: rgba(79, 140, 255, 0.12);
+  color: var(--accent);
+}
+
+.cs-platform-pill--amber {
+  background: rgba(245, 166, 35, 0.12);
+  color: var(--amber);
+}
+
+:root.light-mode .cs-platform-pill--cyan {
+  color: #0e7490;
+}
+
+.cs-callout {
+  margin: 1.5rem 0 2.25rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--project-accent-soft, rgba(79, 140, 255, 0.06));
+  border-inline-start: 4px solid var(--project-accent, var(--accent));
+  border-radius: 10px;
+}
+
+.cs-callout-title {
+  color: var(--project-accent, var(--accent));
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-callout-body {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 0;
+}
+
+.cs-section-heading {
+  font-family: 'Syne', sans-serif;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 700;
+  margin: 2.25rem 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 2.25rem;
+}
+
+.cs-pillar-card {
+  background: var(--bg3);
+  padding: 1.4rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.cs-pillar-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--project-accent, var(--accent));
+}
+
+.cs-pillar-title--teal { color: var(--teal); }
+.cs-pillar-title--emerald { color: var(--emerald); }
+.cs-pillar-title--amber { color: var(--amber); }
+.cs-pillar-title--purple { color: var(--accent2); }
+.cs-pillar-title--pink { color: var(--pink); }
+
+.cs-pillar-text {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+/* Dedicated Backend Engineering / Technical Deep-Dive Panel */
+.cs-deepdive-panel {
+  margin: 2.25rem 0;
+  background: var(--bg2);
+  border: 1px solid var(--project-accent-border, var(--border2));
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 34px var(--card-shadow);
+}
+
+.cs-deepdive-header {
+  background: var(--bg3);
+  padding: 1rem 1.4rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cs-deepdive-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cs-deepdive-badge {
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--project-accent-soft, rgba(79, 140, 255, 0.14));
+  color: var(--project-accent, var(--accent));
+  border: 1px solid var(--project-accent-border, var(--border2));
+}
+
+.cs-deepdive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 1rem;
+  padding: 1.4rem;
+}
+
+.cs-spec-item {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+}
+
+.cs-spec-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.45rem;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.cs-spec-text {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.cs-spec-text code {
+  font-family: 'Fira Code', monospace;
+  font-size: 11.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+}
+
+:root.light-mode .cs-spec-text code {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Problem -> Solution Table/Grid for Pay-Oil */
+.cs-ps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.cs-ps-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.cs-ps-problem {
+  font-size: 13px;
+  color: var(--amber);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.cs-ps-solution {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.cs-roadmap-strip {
+  margin: 1.5rem 0 2rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: var(--bg3);
+  border: 1px dashed var(--border2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-roadmap-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--amber);
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: rgba(245, 166, 35, 0.14);
+}
+
+.cs-roadmap-text {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Gallery Card Chrome & Caption Utility Classes */
+.gallery-window-bar {
+  background: #1c1c24;
+  padding: 8px 16px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+:root.light-mode .gallery-window-bar {
+  background: #e9ecef;
+}
+
+.gallery-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.gallery-dot--red { background: #ff5f56; }
+.gallery-dot--yellow { background: #ffbd2e; }
+.gallery-dot--green { background: #27c93f; }
+
+.gallery-window-filename {
+  margin-inline-start: 10px;
+  font-size: 11px;
+  color: var(--muted);
+  font-family: 'Fira Code', monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gallery-card-caption {
+  padding: 1rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg3);
+  flex-grow: 1;
+  overflow-wrap: break-word;
+}
+
+.gallery-card-caption .gallery-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.gallery-card-caption .gallery-card-desc {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+  line-height: 1.7;
+}
+
+.cs-tags-row {
+  margin-bottom: 2.25rem;
+}
+
+.cs-gallery-section {
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+/* Wide Full-Width Desktop Screenshot Gallery (Stocked & Pay-Oil POS) */
+.gallery-container--wide.active {
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.gallery-container--wide .gallery-card {
+  border-color: var(--border2);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+:root.light-mode .gallery-container--wide .gallery-card {
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+
+.gallery-container--wide .gallery-card-img-container {
+  display: block;
+  aspect-ratio: auto;
+  padding: 0;
+  background: var(--bg2);
+  overflow: hidden;
+}
+
+.gallery-container--wide .gallery-card-img-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  object-fit: initial;
+}
+
+.gallery-container--wide .gallery-card:hover .gallery-card-img-container img {
+  transform: scale(1.015);
+}
+
+.gallery-container--wide .gallery-card-caption {
+  padding: 1.125rem 1.25rem;
+}
+
+/* Light-UI Card Cover Polish (Stocked & Pay-Oil POS) */
+.showcase-preview-frame--light-ui {
+  background: #f8fafc;
+}
+
+:root.light-mode .showcase-preview-frame--light-ui {
+  background: #f1f5f9;
+}
+
+.showcase-preview-frame--light-ui .showcase-preview-img {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.showcase-preview-frame--light-ui .showcase-preview-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0) 0%,
+    rgba(15, 23, 42, 0) 56%,
+    rgba(15, 23, 42, 0.5) 100%
+  );
+  opacity: 1;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.showcase-card:hover .showcase-preview-frame--light-ui .showcase-preview-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0) 0%,
+    rgba(15, 23, 42, 0) 62%,
+    rgba(15, 23, 42, 0.42) 100%
+  );
+}
+
+:root.light-mode .showcase-preview-frame--light-ui .showcase-preview-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0) 0%,
+    rgba(15, 23, 42, 0) 62%,
+    rgba(15, 23, 42, 0.28) 100%
+  );
+}
+
+:root.light-mode .showcase-card:hover .showcase-preview-frame--light-ui .showcase-preview-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0) 0%,
+    rgba(15, 23, 42, 0) 68%,
+    rgba(15, 23, 42, 0.22) 100%
+  );
+}
+
+.showcase-preview-frame--light-ui .showcase-preview-badge {
+  background: rgba(15, 23, 42, 0.78);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
+}
+
+:root.light-mode .showcase-preview-frame--light-ui .showcase-preview-badge {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+.showcase-preview-frame--light-ui .showcase-quick-explore-hint {
+  background: rgba(15, 23, 42, 0.78);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  opacity: 0.96;
+}
+
+.showcase-card:hover .showcase-preview-frame--light-ui .showcase-quick-explore-hint {
+  background: var(--accent);
+  border-color: transparent;
+  opacity: 1;
+}
+
+/* ==========================================================================
+   GRACEFUL IMAGE FALLBACK PLACEHOLDER
+   ========================================================================== */
+
+.is-broken-img {
+  display: none !important;
+}
+
+.gallery-card.img-fallback-active {
+  cursor: default;
+}
+
+.gallery-card.img-fallback-active:hover {
+  transform: none;
+}
+
+.showcase-preview-frame.img-fallback-active,
+.gallery-card-img-container.img-fallback-active {
+  background:
+    radial-gradient(circle at 20% 20%, var(--project-accent-soft, rgba(79, 140, 255, 0.2)), transparent 55%),
+    radial-gradient(circle at 85% 80%, rgba(124, 92, 252, 0.14), transparent 55%),
+    linear-gradient(135deg, var(--bg3) 0%, var(--bg2) 100%);
+  position: relative;
+}
+
+.img-fallback-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 1.25rem;
+  text-align: center;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 28px 28px;
+  z-index: 1;
+}
+
+.showcase-preview-frame .img-fallback-placeholder {
+  padding-bottom: 3.25rem;
+}
+
+.showcase-preview-frame.img-fallback-active .showcase-preview-overlay {
+  z-index: 2;
+  background: linear-gradient(180deg, transparent 45%, rgba(6, 6, 10, 0.72) 100%);
+}
+
+:root.light-mode .showcase-preview-frame.img-fallback-active .showcase-preview-overlay {
+  background: linear-gradient(180deg, transparent 50%, rgba(15, 23, 42, 0.55) 100%);
+}
+
+.img-fallback-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  background: var(--project-accent-soft, rgba(79, 140, 255, 0.16));
+  border: 1px solid var(--project-accent-border, var(--border2));
+  box-shadow: 0 8px 24px var(--card-shadow);
+}
+
+.img-fallback-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.img-fallback-caption {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+}
+
+@media (max-width: 480px) {
+  .cs-deepdive-header,
+  .cs-deepdive-grid {
+    padding: 1rem;
+  }
+
+  .gallery-container.active {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-container--wide.active {
+    gap: 1.5rem;
+  }
+
+  .gallery-card-caption {
+    padding: 0.875rem;
+  }
+
+  .gallery-container--wide .gallery-card-caption {
+    padding: 0.875rem 1rem;
+  }
+
+  .showcase-preview-frame--light-ui .showcase-preview-overlay {
+    padding: 0.875rem;
+  }
+
+  .case-study-scroll-body {
+    padding: 1rem;
+  }
+
+  .showcase-body {
+    padding: 1.25rem;
   }
 }
 

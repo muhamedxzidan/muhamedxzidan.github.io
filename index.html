@@ -270,7 +270,7 @@
 
     <div class="stats-row reveal">
       <div class="stat-cell">
-        <div class="stat-num">6</div>
+        <div class="stat-num">8</div>
         <div class="stat-label">Major Production Systems</div>
       </div>
       <div class="stat-cell">
@@ -287,11 +287,11 @@
     <div class="project-filter-bar reveal">
       <button class="filter-chip active" data-filter="all">
         الكل (All Projects)
-        <span class="filter-badge">6</span>
+        <span class="filter-badge">8</span>
       </button>
       <button class="filter-chip" data-filter="web">
         🌐 مواقع ومنصات ويب حية (Live Web & Astro)
-        <span class="filter-badge">3</span>
+        <span class="filter-badge">6</span>
       </button>
       <button class="filter-chip" data-filter="mobile">
         📱 تطبيقات الموبايل (Mobile Apps)
@@ -299,14 +299,291 @@
       </button>
       <button class="filter-chip" data-filter="saas">
         🏢 أنظمة سحابية وشركات (SaaS & ERP)
-        <span class="filter-badge">2</span>
+        <span class="filter-badge">4</span>
       </button>
     </div>
 
     <!-- Modern Projects Showcase Grid -->
     <div class="modern-showcase-grid reveal">
 
-      <!-- SHOWCASE CARD 1: Clean Code Laundry (Astro) -->
+      <!-- SHOWCASE CARD 1: Stocked -->
+      <div class="showcase-card theme-cyan" data-category="saas web">
+        <div class="showcase-preview-frame showcase-preview-frame--light-ui" data-open-project="stocked" title="Click to view Stocked case study">
+          <img src="assets/image/stocked_dashboard.png" alt="Stocked 3PL Warehouse Balance Dashboard" class="showcase-preview-img" width="2000" height="992" loading="lazy" decoding="async">
+          <div class="showcase-preview-overlay">
+            <span class="showcase-preview-badge badge-cyan">📦 3PL Warehouse · Full-Stack</span>
+            <span class="showcase-quick-explore-hint">
+              تفاصيل المشروع
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <div class="showcase-header">
+            <div class="showcase-icon showcase-icon--cyan">📦</div>
+            <div class="showcase-title-area">
+              <h3 class="showcase-title">Stocked</h3>
+              <div class="showcase-subtitle showcase-subtitle--cyan">Multi-Merchant 3PL Warehouse & Fulfillment System</div>
+            </div>
+          </div>
+          <p class="showcase-desc cs-rtl">
+            نظام متكامل لإدارة مستودعات شركات الشحن والتخزين للغير (3PL) لخدمة عدة تجار في مستودع واحد، مبني بعميل Flutter متعدد المنصات وخادم خلفي مستقل بـ NestJS وPostgreSQL 17 وPrisma 7 مع تتبّع بالباركود التسلسلي لكل قطعة وبوابة تجار ذاتية.
+          </p>
+          <div class="showcase-highlights cs-rtl">
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="#22d3ee" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              <span><strong>باركود تسلسلي ودفتر ثابت:</strong> تتبّع كل قطعة (استلام ← شحن ← مرتجع ← جرد) محمي بـ 111 PostgreSQL Trigger</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--accent)" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+              <span><strong>خادم NestJS محصّن بـ 6 مراحل:</strong> 4 أدوار، مفاتيح Idempotency، قفل كتابة أثناء الجرد، و419 حزمة اختبار</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span><strong>بوابة تجار واستيراد Excel:</strong> رفع طلبات جماعي محمي، حجز ذري للمخزون، وبوالص وملصقات CODE128</span>
+            </div>
+          </div>
+          <div class="showcase-tags">
+            <span class="showcase-tag">Flutter</span>
+            <span class="showcase-tag">NestJS</span>
+            <span class="showcase-tag">PostgreSQL 17</span>
+            <span class="showcase-tag">Prisma 7</span>
+            <span class="showcase-tag">Docker & Caddy</span>
+          </div>
+          <div class="showcase-footer">
+            <button class="btn-explore-case-study" data-open-project="stocked">
+              عرض تفاصيل ودراسة المشروع
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOWCASE CARD 2: Laundry System -->
+      <div class="showcase-card theme-blue" data-category="saas web mobile">
+        <div class="showcase-preview-frame showcase-preview-frame--light-ui" data-open-project="laundry-system" title="Click to view Laundry System case study">
+          <img src="assets/image/laundry_system_orders.png" alt="Laundry System Carpets Orders Board &amp; POS Preview" class="showcase-preview-img" width="2000" height="959" loading="lazy" decoding="async">
+          <div class="showcase-preview-overlay">
+            <span class="showcase-preview-badge badge-blue">🧺 POS, Fleet & Accounting</span>
+            <span class="showcase-quick-explore-hint">
+              تفاصيل المشروع
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <div class="showcase-header">
+            <div class="showcase-icon showcase-icon--blue">🧺</div>
+            <div class="showcase-title-area">
+              <h3 class="showcase-title">Laundry System</h3>
+              <div class="showcase-subtitle showcase-subtitle--blue">Operations, POS, Accounting & Fleet Dispatch Suite</div>
+            </div>
+          </div>
+          <p class="showcase-desc cs-rtl">
+            منظومة تشغيل متكاملة لإدارة المغاسل ومراكز العناية، تضم لوحة إدارة ونقطة بيع ويب للكاشير والمشرف وتطبيقًا ميدانيًا لمناديب الاستلام وصفحة تتبّع عامة للعملاء، مع طباعة حرارية ودفتر خزنة غير قابل للتعديل وحضور ورواتب وولاء.
+          </p>
+          <div class="showcase-highlights cs-rtl">
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--accent)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span><strong>استلام وتسعير وطباعة حرارية:</strong> تكويد عملاء موحّد، تسعير بالمتر المربع أو القطعة، واتساب نصي، WebUSB وQZ Tray</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--green)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              <span><strong>خزنة ثابتة وأقسام متعددة:</strong> دفتر Append-Only لقسم السجاد وقسم غسيل السيارات بتقارير يومية ودورية</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span><strong>فريق وأسطول وصلاحيات دقيقة:</strong> حضور ورواتب وكوبونات وولاء مع 34 وحدة Firestore Rules وتطبيق مناديب</span>
+            </div>
+          </div>
+          <div class="showcase-tags">
+            <span class="showcase-tag">Flutter Web & Mobile</span>
+            <span class="showcase-tag">Cloud Firestore</span>
+            <span class="showcase-tag">WebUSB (ESC/POS)</span>
+            <span class="showcase-tag">QZ Tray (TSPL)</span>
+            <span class="showcase-tag">BLoC / Cubit</span>
+          </div>
+          <div class="showcase-footer">
+            <button class="btn-explore-case-study" data-open-project="laundry-system">
+              عرض تفاصيل ودراسة المشروع
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOWCASE CARD 3: Pay-Oil POS -->
+      <div class="showcase-card theme-amber" data-category="saas web">
+        <div class="showcase-preview-frame showcase-preview-frame--light-ui" data-open-project="pay-oil" title="Click to view Pay-Oil POS case study">
+          <img src="assets/image/payoil_pos.png" alt="Pay-Oil POS Cashier Checkout &amp; Live Oil Search" class="showcase-preview-img" width="2000" height="986" loading="lazy" decoding="async">
+          <div class="showcase-preview-overlay">
+            <span class="showcase-preview-badge badge-amber">🛢️ Automotive POS & Inventory</span>
+            <span class="showcase-quick-explore-hint">
+              تفاصيل المشروع
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <div class="showcase-header">
+            <div class="showcase-icon showcase-icon--amber">🛢️</div>
+            <div class="showcase-title-area">
+              <h3 class="showcase-title">Pay-Oil POS</h3>
+              <div class="showcase-subtitle showcase-subtitle--amber">Automotive Lubricants POS & Inventory System</div>
+            </div>
+          </div>
+          <p class="showcase-desc cs-rtl">
+            نظام نقاط بيع وإدارة مخزون لمحلات زيوت وفلاتر وكماليات السيارات بواجهة عربية كاملة وتجربة كاشير سريعة بالسكانر واختصارات الكيبورد، يدعم البيع بالجركن أو باللتر السايب من رصيد واحد موحّد وطباعة WebUSB على خطة Firebase Spark المجانية.
+          </p>
+          <div class="showcase-highlights cs-rtl">
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--amber)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              <span><strong>جركن أو لتر سايب من رصيد واحد:</strong> دقة الملي-وحدة، متوسط تكلفة مرجّح، وحركات مخزون ذرية تمنع البيع بالسالب</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span><strong>طباعة WebUSB وسرعة كاونتر:</strong> إيصالات 80 مم وليبلات Code128 بمقاس 50×30 مم، مثبت سكانر واختصارات F2–F10</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--green)" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+              <span><strong>أمان خطة Spark ودفتر موردين:</strong> عزل أسعار التكلفة للمدير فقط داخل Firestore Rules وسداد موردين بـ 5 طرق</span>
+            </div>
+          </div>
+          <div class="showcase-tags">
+            <span class="showcase-tag">Flutter Web</span>
+            <span class="showcase-tag">Cloud Firestore</span>
+            <span class="showcase-tag">Firestore Rules (Spark)</span>
+            <span class="showcase-tag">WebUSB / ESC-POS</span>
+            <span class="showcase-tag">GoRouter</span>
+          </div>
+          <div class="showcase-footer">
+            <button class="btn-explore-case-study" data-open-project="pay-oil">
+              عرض تفاصيل ودراسة المشروع
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOWCASE CARD 4: Vaygoo -->
+      <div class="showcase-card theme-orange" data-category="mobile web">
+        <div class="showcase-preview-frame" data-open-project="vaygoo" title="Click to view Vaygoo case study">
+          <img src="assets/image/vaygoo_web.png" alt="Vaygoo Tourism Portal" class="showcase-preview-img" loading="lazy" decoding="async">
+          <div class="showcase-preview-overlay">
+            <span class="showcase-preview-badge badge-orange">🛎️ Tourism Platform</span>
+            <span class="showcase-quick-explore-hint">
+              تفاصيل المشروع
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <div class="showcase-header">
+            <div class="showcase-icon" style="background: rgba(249, 115, 22, 0.12);">🛎️</div>
+            <div class="showcase-title-area">
+              <h3 class="showcase-title">Vaygoo</h3>
+              <div class="showcase-subtitle" style="color: #f97316;">Collaborative On-Demand Service & Tourism Ecosystem</div>
+            </div>
+          </div>
+          <p class="showcase-desc">
+            منظومة سياحية وخدمية متكاملة لربط السياح بمقدمي الخدمات والرحلات الترفيهية في مدينة الغردقة، تشمل تطبيق الموبايل المنشور على App Store وGoogle Play وبوابة الويب الرسمية الحية.
+          </p>
+          <div class="showcase-highlights">
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--green)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              <span><strong>App Store & Google Play + Live Web:</strong> التطبيق منشور ومتاح على App Store وGoogle Play مع بوابة ويب حية</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span><strong>Supabase & Google Maps:</strong> خرائط تفاعلية وتحديد المواقع الجغرافية</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="#f97316" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+              <span><strong>Team GitFlow:</strong> عمل جماعي احترافي وإدارة الفروع والـ PRs</span>
+            </div>
+          </div>
+          <div class="showcase-tags">
+            <span class="showcase-tag">Flutter Mobile + Web</span>
+            <span class="showcase-tag">Supabase</span>
+            <span class="showcase-tag">Google Maps</span>
+            <span class="showcase-tag">Google/FB OAuth</span>
+          </div>
+          <div class="showcase-store-links">
+            <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank" rel="noopener noreferrer" class="project-live-btn project-live-btn--play">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.793 12 3.61 22.186a2.43 2.43 0 0 1-.61-.75V2.564c.163-.3.376-.56.609-.75zm11.246 11.248l2.585 2.586-11.45 6.611 8.865-9.197zm0-2.124L5.99 1.74l11.45 6.612-2.585 2.586zm1.472 1.062l3.414 1.972a1.328 1.328 0 0 1 0 2.056l-3.414 1.972-2.327-2.328 2.327-2.672z"/></svg>
+              Google Play ↗
+            </a>
+            <a href="https://apps.apple.com/app/id6826380839" target="_blank" rel="noopener noreferrer" class="project-live-btn project-live-btn--apple">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.82 1.12-1.95 1-3.09-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1 2.97 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+              App Store ↗
+            </a>
+          </div>
+          <div class="showcase-footer">
+            <a href="https://www.vaygoo.com" target="_blank" class="btn-card-live" title="زيارة المنصة الحية (www.vaygoo.com)">
+              <span class="live-pulse-dot"></span>
+              موقع حي متاح
+            </a>
+            <button class="btn-explore-case-study" data-open-project="vaygoo">
+              تفاصيل المشروع
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOWCASE CARD 5: Makhzani ERP -->
+      <div class="showcase-card theme-emerald" data-category="saas">
+        <div class="showcase-preview-frame" data-open-project="makhzani" title="Click to view Makhzani ERP case study">
+          <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani ERP Stock Dashboard" class="showcase-preview-img" loading="lazy" decoding="async">
+          <div class="showcase-preview-overlay">
+            <span class="showcase-preview-badge badge-emerald">🏬 Enterprise ERP</span>
+            <span class="showcase-quick-explore-hint">
+              تفاصيل المشروع
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+        <div class="showcase-body">
+          <div class="showcase-header">
+            <div class="showcase-icon" style="background: rgba(16, 185, 129, 0.12);">🏬</div>
+            <div class="showcase-title-area">
+              <h3 class="showcase-title">Makhzani (مخزني)</h3>
+              <div class="showcase-subtitle" style="color: var(--emerald);">Warehouse, Inventory & Stock Audit ERP</div>
+            </div>
+          </div>
+          <p class="showcase-desc">
+            منظومة متطورة لإدارة المخازن والمستودعات والرقابة على الأرصدة، مصممة بنبض فوري للرصيد، ودورة تسوية المرتجعات، وجلسات جرد رقمية واعتماد الفروق بضغطة زر.
+          </p>
+          <div class="showcase-highlights">
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--emerald)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+              <span><strong>دورة الـ 4 مراحل:</strong> تكويد ← نبض رصيد ← تسوية مرتجع ← جرد</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <span><strong>مطابقة الجرد الفوري:</strong> احتساب العجز والزيادة واعتماد التسوية</span>
+            </div>
+            <div class="showcase-highlight-item">
+              <svg width="14" height="14" fill="var(--amber)" viewBox="0 0 24 24"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+              <span><strong>Offline Resilience:</strong> عمل مستمر مع مزامنة فورية للبيانات</span>
+            </div>
+          </div>
+          <div class="showcase-tags">
+            <span class="showcase-tag">Flutter Windows/Web</span>
+            <span class="showcase-tag">Offline First</span>
+            <span class="showcase-tag">Stock Audit Engine</span>
+            <span class="showcase-tag">+6 tags</span>
+          </div>
+          <div class="showcase-footer">
+            <button class="btn-explore-case-study" data-open-project="makhzani">
+              عرض تفاصيل ودراسة المشروع
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHOWCASE CARD 6: Clean Code Laundry (Astro) -->
       <div class="showcase-card theme-astro" data-category="web">
         <div class="showcase-preview-frame" data-open-project="cleancode-laundry" title="Click to view Clean Code Laundry case study">
           <img src="assets/image/cleancode_laundry_home.png" alt="Clean Code Laundry Platform Preview" class="showcase-preview-img" loading="lazy" decoding="async">
@@ -364,111 +641,7 @@
         </div>
       </div>
 
-      <!-- SHOWCASE CARD 2: Laundry SaaS -->
-      <div class="showcase-card theme-blue" data-category="saas mobile">
-        <div class="showcase-preview-frame" data-open-project="laundry-saas" title="Click to view Laundry SaaS case study">
-          <img src="assets/image/super_admin_dashboard.png" alt="Laundry SaaS Platform Preview" class="showcase-preview-img" loading="lazy" decoding="async">
-          <div class="showcase-preview-overlay">
-            <span class="showcase-preview-badge badge-blue">🧺 Multi-Tenant SaaS</span>
-            <span class="showcase-quick-explore-hint">
-              تفاصيل المشروع
-              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </span>
-          </div>
-        </div>
-        <div class="showcase-body">
-          <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(79, 140, 255, 0.12);">🧺</div>
-            <div class="showcase-title-area">
-              <h3 class="showcase-title">Laundry SaaS Platform</h3>
-              <div class="showcase-subtitle" style="color: var(--accent);">Super Admin Web + Cashier Panel + Delivery Mobile</div>
-            </div>
-          </div>
-          <p class="showcase-desc">
-            منظومة سحابية متكاملة لإدارة فروع واشتراكات المغاسل، مدعومة ببث مباشر لحظي للطلبات، وتوليد الفواتير وإرسالها فوراً للعميل عبر WhatsApp.
-          </p>
-          <div class="showcase-highlights">
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--accent)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-              <span><strong>بث مباشر للطلبات:</strong> تحديث فوري للكاشير دون إعادة تحميل</span>
-            </div>
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--green)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-              <span><strong>فواتير WhatsApp:</strong> إرسال تلقائي مباشر لبيانات الفاتورة</span>
-            </div>
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <span><strong>Multi-Tenant:</strong> تحكم كامل في الصلاحيات والاشتراكات</span>
-            </div>
-          </div>
-          <div class="showcase-tags">
-            <span class="showcase-tag">Flutter (Web/Desktop/Mobile)</span>
-            <span class="showcase-tag">Cloud Firestore Streams</span>
-            <span class="showcase-tag">BLoC / Cubit</span>
-            <span class="showcase-tag">+5 tags</span>
-          </div>
-          <div class="showcase-footer">
-            <button class="btn-explore-case-study" data-open-project="laundry-saas">
-              عرض تفاصيل ودراسة المشروع
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SHOWCASE CARD 2: Makhzani ERP -->
-      <div class="showcase-card theme-emerald" data-category="saas">
-        <div class="showcase-preview-frame" data-open-project="makhzani" title="Click to view Makhzani ERP case study">
-          <img src="assets/image/makhzani_dashboard_stock.png" alt="Makhzani ERP Stock Dashboard" class="showcase-preview-img" loading="lazy" decoding="async">
-          <div class="showcase-preview-overlay">
-            <span class="showcase-preview-badge badge-emerald">🏬 Enterprise ERP</span>
-            <span class="showcase-quick-explore-hint">
-              تفاصيل المشروع
-              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </span>
-          </div>
-        </div>
-        <div class="showcase-body">
-          <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(16, 185, 129, 0.12);">🏬</div>
-            <div class="showcase-title-area">
-              <h3 class="showcase-title">Makhzani (مخزني)</h3>
-              <div class="showcase-subtitle" style="color: var(--emerald);">Warehouse, Inventory & Stock Audit ERP</div>
-            </div>
-          </div>
-          <p class="showcase-desc">
-            منظومة متطورة لإدارة المخازن والمستودعات والرقابة على الأرصدة، مصممة بنبض فوري للرصيد، ودورة تسوية المرتجعات، وجلسات جرد رقمية واعتماد الفروق بضغطة زر.
-          </p>
-          <div class="showcase-highlights">
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--emerald)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-              <span><strong>دورة الـ 4 مراحل:</strong> تكويد ← نبض رصيد ← تسوية مرتجع ← جرد</span>
-            </div>
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-              <span><strong>مطابقة الجرد الفوري:</strong> احتساب العجز والزيادة واعتماد التسوية</span>
-            </div>
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--amber)" viewBox="0 0 24 24"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
-              <span><strong>Offline Resilience:</strong> عمل مستمر مع مزامنة فورية للبيانات</span>
-            </div>
-          </div>
-          <div class="showcase-tags">
-            <span class="showcase-tag">Flutter Windows/Web</span>
-            <span class="showcase-tag">Offline First</span>
-            <span class="showcase-tag">Stock Audit Engine</span>
-            <span class="showcase-tag">+6 tags</span>
-          </div>
-          <div class="showcase-footer">
-            <button class="btn-explore-case-study" data-open-project="makhzani">
-              عرض تفاصيل ودراسة المشروع
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SHOWCASE CARD 3: Miss Safaa -->
+      <!-- SHOWCASE CARD 7: Miss Safaa -->
       <div class="showcase-card theme-teal" data-category="web">
         <div class="showcase-preview-frame" data-open-project="miss-safaa" title="Click to view Miss Safaa case study">
           <img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Platform" class="showcase-preview-img" loading="lazy" decoding="async">
@@ -524,7 +697,7 @@
         </div>
       </div>
 
-      <!-- SHOWCASE CARD 4: Bookia Store -->
+      <!-- SHOWCASE CARD 8: Bookia Store -->
       <div class="showcase-card theme-purple" data-category="mobile">
         <div class="showcase-preview-frame" data-open-project="bookia" title="Click to view Bookia Store case study">
           <img src="assets/image/bookia_home.png" alt="Bookia Mobile App Home" class="showcase-preview-img" loading="lazy" decoding="async">
@@ -570,62 +743,6 @@
           <div class="showcase-footer">
             <button class="btn-explore-case-study" data-open-project="bookia">
               عرض تفاصيل ودراسة المشروع
-              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SHOWCASE CARD 5: Vaygoo -->
-      <div class="showcase-card theme-orange" data-category="mobile web">
-        <div class="showcase-preview-frame" data-open-project="vaygoo" title="Click to view Vaygoo case study">
-          <img src="assets/image/vaygoo_web.png" alt="Vaygoo Tourism Portal" class="showcase-preview-img" loading="lazy" decoding="async">
-          <div class="showcase-preview-overlay">
-            <span class="showcase-preview-badge badge-orange">🛎️ Tourism Platform</span>
-            <span class="showcase-quick-explore-hint">
-              تفاصيل المشروع
-              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </span>
-          </div>
-        </div>
-        <div class="showcase-body">
-          <div class="showcase-header">
-            <div class="showcase-icon" style="background: rgba(249, 115, 22, 0.12);">🛎️</div>
-            <div class="showcase-title-area">
-              <h3 class="showcase-title">Vaygoo</h3>
-              <div class="showcase-subtitle" style="color: #f97316;">Collaborative On-Demand Service & Tourism Ecosystem</div>
-            </div>
-          </div>
-          <p class="showcase-desc">
-            منظومة سياحية وخدمية متكاملة لربط السياح بمقدمي الخدمات والرحلات الترفيهية في مدينة الغردقة، تشمل تطبيق الموبايل وبوابة الويب الرسمية الحية.
-          </p>
-          <div class="showcase-highlights">
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--green)" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-              <span><strong>Google Play & Live Web:</strong> منشور ومتاح على المتاجر وموقع حي</span>
-            </div>
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="var(--teal)" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-              <span><strong>Supabase & Google Maps:</strong> خرائط تفاعلية وتحديد المواقع الجغرافية</span>
-            </div>
-            <div class="showcase-highlight-item">
-              <svg width="14" height="14" fill="#f97316" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-              <span><strong>Team GitFlow:</strong> عمل جماعي احترافي وإدارة الفروع والـ PRs</span>
-            </div>
-          </div>
-          <div class="showcase-tags">
-            <span class="showcase-tag">Flutter Mobile + Web</span>
-            <span class="showcase-tag">Supabase</span>
-            <span class="showcase-tag">Google Maps</span>
-            <span class="showcase-tag">Google/FB OAuth</span>
-          </div>
-          <div class="showcase-footer">
-            <a href="https://www.vaygoo.com" target="_blank" class="btn-card-live" title="زيارة المنصة الحية (www.vaygoo.com)">
-              <span class="live-pulse-dot"></span>
-              موقع حي متاح
-            </a>
-            <button class="btn-explore-case-study" data-open-project="vaygoo">
-              تفاصيل المشروع
               <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </button>
           </div>
@@ -920,9 +1037,9 @@
     <!-- Sticky Modal Header -->
     <div class="case-study-navbar">
       <div class="case-study-nav-info">
-        <span id="modal-project-icon" class="case-study-nav-icon">✨</span>
-        <span id="modal-project-title" class="case-study-nav-title">Clean Code Laundry</span>
-        <span id="modal-project-counter" class="case-study-nav-counter">1 / 6</span>
+        <span id="modal-project-icon" class="case-study-nav-icon">📦</span>
+        <span id="modal-project-title" class="case-study-nav-title">Stocked</span>
+        <span id="modal-project-counter" class="case-study-nav-counter">1 / 8</span>
       </div>
       <div class="case-study-nav-actions">
         <button id="modal-prev-btn" class="modal-nav-btn" title="Previous Project (←)">
@@ -939,14 +1056,715 @@
       </div>
     </div>
 
-    <!-- Scrollable Body with 6 Preserved Case Studies -->
+    <!-- Scrollable Body with 8 Case Studies -->
     <div class="case-study-scroll-body">
 
       <!-- ==========================================
-           ARTICLE 1: CLEAN CODE LAUNDRY (ASTRO)
+           ARTICLE 1: STOCKED (3PL WAREHOUSE & FULFILLMENT)
            ========================================== -->
-      <article id="case-study-cleancode-laundry" class="case-study-article active">
-        
+      <article id="case-study-stocked" class="case-study-article theme-cyan active">
+
+        <div class="case-study-hero-banner">
+          <div class="case-study-badge badge-cyan">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            Full-Stack 3PL Warehouse & Fulfillment System
+          </div>
+          <h2 class="case-study-main-title">Stocked</h2>
+          <div class="case-study-main-type showcase-subtitle--cyan">Multi-Merchant 3PL Warehouse & Fulfillment Control System</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--cyan">
+            Flutter Client (Web / Cross-Platform) · Dedicated NestJS 12 + PostgreSQL 17 + Prisma 7 Backend
+          </div>
+          <p class="project-desc cs-lead-desc cs-rtl">
+            <strong>Stocked</strong> هو نظام متكامل لإدارة مستودعات شركات الشحن والتخزين للغير (3PL) يخدم عدة تجار مستقلين داخل مستودع واحد. صُمّم بعزل كامل لكل تاجر (الأصناف والأكواد التسلسلية والأرفف والأرصدة) وتتبّع دقيق لكل قطعة مادية عبر باركود تسلسلي فريد (<code>StockUnit</code>) يوثّق رحلتها من الاستلام والتسكين وحجز الشحنات حتى المرتجعات والجرد الفعلي — مع عميل Flutter خالٍ تمامًا من <code>setState</code> (15 وحدة، 22 شاشة) وخادم خلفي مستقل مبني بـ <strong>NestJS وPostgreSQL 17 وPrisma 7</strong>.
+          </p>
+        </div>
+
+        <!-- Operational Lifecycle Highlight -->
+        <div class="cs-callout">
+          <h4 class="cs-callout-title">🔄 End-to-End 3PL Operational Lifecycle</h4>
+          <p class="cs-callout-body cs-rtl">
+            تأهيل التاجر وتخصيص صفوفه وأرففه ← <strong>الاستلام (سريع أو مفصّل)</strong> وإصدار باركود تسلسلي لكل قطعة وطباعة ملصقات <code>CODE128</code> ← <strong>تجهيز الشحنات</strong> مع حجز ذري للكمية (<code>reservedQuantity</code>) والصرف بالمسح الضوئي وطباعة البوليصة ← <strong>دورة مرتجعات من 3 مراحل</strong> (عهدة منفصلة ← فحص ← قرار مشرف) ← <strong>جرد فعلي</strong> يقفل عمليات الكتابة بالكامل حتى الاعتماد.
+          </p>
+        </div>
+
+        <!-- Client-Side 3 Pillars -->
+        <h4 class="cs-section-heading">📱 Flutter Client & Operational Workflows</h4>
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title">📦 Serialized Barcodes, Receiving & Shipments</h4>
+            <p class="cs-pillar-text cs-rtl">
+              كل قطعة تحصل على باركود تسلسلي دائم يتتبع حالتها (<code>AVAILABLE</code> ← <code>SHIPPED</code> ← <code>RETURN_CUSTODY</code> ← إعادة للمخزون أو تسليم/إتلاف). يضم النظام مسارين للاستلام (معالج سريع ومفصّل مع طلبات تصحيح يراجعها المدير)، وتجهيز وشحن بالمسح الضوئي مع بوالص شحن قابلة للطباعة، وملصقات <code>CODE128</code> (حتى 1,000 ملصق بالدفعة) وتقارير A4 عربية.
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🔁 3-Stage Returns & Scoped Stocktakes</h4>
+            <p class="cs-pillar-text cs-rtl">
+              تفصل دورة المرتجعات بين (1) الاستلام الفعلي في رف عهدة منفصل بحد أقصى لا يتجاوز المشحون، (2) الفحص والتقسيم بين سليم (يعود للمخزون فورًا) وملحوظات (تالف/كسر/اختلاف)، و(3) قرار إشرافي بالقبول أو الرفض، مع طابور تحقق للباركودات غير المعروفة. كما يدعم الجرد الفعلي بنطاقات متعددة (كامل/تاجر/صف/رف) مع نسخ عدّ وحضور واعتماد ذري للفروق.
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--amber">🏪 Merchant Portal & 4 Server-Enforced Roles</h4>
+            <p class="cs-pillar-text cs-rtl">
+              أربعة أدوار مفروضة على الخادم: <code>ADMIN</code>، <code>WAREHOUSE_KEEPER</code>، <code>EMPLOYEE</code>، و<code>MERCHANT</code>. يحصل التاجر على بوابة ذاتية لمتابعة أرصدته وحركاته (بتحديث ذكي كل 20 ثانية عند النشاط مع تخزين مؤقت محلي)، وإنشاء طلبات شحن يدويًا أو عبر رفع ملفات Excel (<code>.xlsx</code>) بالمعاينة وتنبيهات العجز، مع إخفاء تلقائي لهويات موظفي المخزن عن استجابات التجار.
+            </p>
+          </div>
+        </div>
+
+        <!-- Dedicated Backend Engineering Section -->
+        <div class="cs-deepdive-panel">
+          <div class="cs-deepdive-header">
+            <h3 class="cs-deepdive-title">🛡️ Backend Engineering</h3>
+            <span class="cs-deepdive-badge">NestJS 12 · PostgreSQL 17 · Prisma 7 · 59 Migrations</span>
+          </div>
+          <div class="cs-deepdive-grid">
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🔒 Immutable Ledger via PostgreSQL Triggers</h5>
+              <p class="cs-spec-text cs-rtl">
+                <strong>111 Trigger</strong> و<strong>157 دالة PL/pgSQL</strong> داخل PostgreSQL تمنع أي تعديل أو حذف (<code>BEFORE UPDATE OR DELETE</code>) في دفاتر الحركات والوحدات والتدقيق، مع مفاتيح أجنبية مركّبة لعزل بيانات التجار وأداة مطابقة SQL فورية (<code>FULL JOIN</code>) لكشف أي تعارض بين القطع الفعلية والأرصدة.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🔑 Idempotency Keys & SHA-256 Request Hashing</h5>
+              <p class="cs-spec-text cs-rtl">
+                تتطلب كل عمليات الكتابة مفتاح <code>Idempotency-Key</code> (UUID v4) مرتبطًا ببصمة <code>SHA-256</code> للحمولة وهوية المنفّذ؛ إعادة المحاولة المتطابقة تعيد النتيجة المحفوظة بأمان دون تكرار الحركات، بينما يُرفض تعديل الحمولة برمز <code>409 Conflict</code>.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">⚙️ Deterministic Row Locking & Write-Freeze</h5>
+              <p class="cs-spec-text cs-rtl">
+                معاملات <code>ReadCommitted</code> قابلة لإعادة المحاولة (حتى 3 مرات على تعارضات <code>40001</code>/<code>40P01</code>) ترتّب <code>itemIds</code> قبل قفل <code>SELECT ... FOR UPDATE</code> لمنع الـ Deadlocks، وتعيد التحقق من جلسة ودور المنفّذ داخل المعاملة، مع بوابة كتابة مخزّنة في قاعدة البيانات (<code>STOCKTAKE_ACTIVE</code>) تجمّد جميع التعديلات أثناء الجرد.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🧱 6-Stage Global Guard Pipeline</h5>
+              <p class="cs-spec-text cs-rtl">
+                يمر كل طلب عبر 6 حراس عالميين بقاعدة الرفض الافتراضي: <code>IpRateLimitGuard → SessionGuard → UserRateLimitGuard → PasswordChangeGuard → RolesGuard → CredentialPendingGuard</code> يليه <code>MerchantStaffRedactionInterceptor</code>، مع ربط صريح لـ Firebase Auth بسجلات <code>AuthIdentityBinding</code> وحدود حجم طلبات منفصلة (<code>16 KiB</code> افتراضيًا).
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🛡️ Least-Privilege DB Role (Boot-Verified)</h5>
+              <p class="cs-spec-text cs-rtl">
+                تُشغَّل الترحيلات بحاوية منفصلة، بينما يعمل الـ API بدور قاعدة بيانات مقيد بدون صلاحيات DDL أو وصول لجدول <code>_prisma_migrations</code>. في الإنتاج يفحص الخادم <code>pg_roles</code> و<code>pg_class</code> عند الإقلاع و<strong>يرفض التشغيل</strong> إذا اتصل كـ Superuser أو مالك لأي جدول أو Trigger.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">📄 XLSX Upload Defender & Safe Media</h5>
+              <p class="cs-spec-text cs-rtl">
+                فاحص هيكلي مسبق لأرشيفات ZIP/OOXML قبل <code>ExcelJS</code> يصدّ قنابل الضغط (<code>&gt;8 MiB</code>)، تعدد الملفات (<code>&gt;256</code>)، اجتياز المسارات (<code>..</code>)، الملفات المشفّرة، والـ VBA Macros؛ كما تُحوَّل صور المنتجات عبر <code>sharp</code> إلى WebP مع تنظيف ذري للملفات اليتيمة.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🧪 3-Tier Automated Test Pyramid (419 Suites)</h5>
+              <p class="cs-spec-text cs-rtl">
+                تغطية اختبار شاملة تضم <strong>246</strong> حزمة اختبار Flutter (245 وحدة/واجهة + 1 تكامل) و<strong>173</strong> حزمة في الخادم الخلفي: <strong>39</strong> اختبار وحدة Vitest، و<strong>88</strong> اختبار API E2E بـ Supertest، و<strong>46</strong> اختبار PostgreSQL حي للـ Triggers والتزامن وصلاحيات الدور والنسخ الاحتياطي.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🐳 Hardened Docker/Caddy & Encrypted Backups</h5>
+              <p class="cs-spec-text cs-rtl">
+                حاويات مثبّتة ببصمة SHA-256 مع <code>read_only: true</code> و<code>cap_drop: [ALL]</code> و<code>no-new-privileges</code> وشبكة PostgreSQL داخلية معزولة (<code>internal: true</code>) وCaddy بـ HTTPS/HSTS/CSP، مع نسخ احتياطي متدفق <code>pg_dump</code> يُفحص عبر <code>pg_restore --list</code> ويُشفّر بـ <code>age</code> (مفتاح عام فقط دون نص واضح على القرص) ويُرفع عبر <code>rclone</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-tags cs-tags-row">
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">flutter_bloc (Cubit)</span>
+          <span class="tag">NestJS 12</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">PostgreSQL 17</span>
+          <span class="tag">Prisma 7</span>
+          <span class="tag">Firebase Auth</span>
+          <span class="tag">Docker & Caddy</span>
+          <span class="tag">Vitest</span>
+          <span class="tag">Argon2id</span>
+          <span class="tag">Sharp / WebP</span>
+        </div>
+
+        <!-- Screenshots Showcase Area -->
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 System Screens &amp; Workflows</h4>
+
+          <div class="gallery-tabs">
+            <button class="gallery-tab active" data-tab="stocked-warehouse">📦 Warehouse Ops</button>
+            <button class="gallery-tab" data-tab="stocked-merchant">🏪 Merchant Portal</button>
+          </div>
+
+          <!-- Tab 1: Warehouse Ops -->
+          <div id="stocked-warehouse" class="gallery-container gallery-container--wide active">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">stocked_dashboard.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/stocked_dashboard.png" alt="Stocked Warehouse Balance Dashboard" width="2000" height="992" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">لوحة رصيد المخزن (Warehouse Balance Dashboard)</div>
+                <div class="gallery-card-desc">تعرض أرصدة الرفوف والجاهز للشحن والمحجوز للأوردرات والنواقص مع إجراءات سريعة للاستلام والشحن بالسكان وبحث دليل المخزون. فحص فروقات الرصيد اللحظي يكشف أي تعارض بين القطع الفعلية والأرصدة فورًا قبل أن يتحوّل إلى عجز مخفي.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">stocked_receiving.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/stocked_receiving.png" alt="Stocked 4-Step Goods Receiving Wizard" width="2000" height="767" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">معالج استلام البضاعة في 4 خطوات (Goods Receiving Wizard)</div>
+                <div class="gallery-card-desc">مسار منظّم من 4 مراحل (التاجر ← الأصناف ← الرف ← المراجعة) مع بحث بالاسم أو الكود وإمكانية إنشاء صنف جديد مباشرة من نفس الشاشة. يمنع تسكين البضاعة على رف خاطئ أو خلط أصناف التجار، ويختصر وقت الاستلام دون تنقّل بين شاشات متعددة.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">stocked_stocktake.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/stocked_stocktake.png" alt="Stocked Scoped Stocktake Dialog &amp; Write Freeze" width="2000" height="951" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">فتح جرد جديد وقفل العمليات (Scoped Stocktake &amp; Write Freeze)</div>
+                <div class="gallery-card-desc">نافذة لفتح جلسة جرد مرنة النطاق (المخزن بالكامل، تاجر، صف، أو رف) مع توثيق مدير الجرد والحاضرين والسبب وتأكيد صريح قبل البدء. تجميد التعديلات التشغيلية أثناء العدّ يمنع انجراف الأرصدة وتضارب النتائج بينما تتحرك البضائع داخل المستودع.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Merchant Portal -->
+          <div id="stocked-merchant" class="gallery-container gallery-container--wide">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">stocked_merchant_portal.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/stocked_merchant_portal.png" alt="Stocked Merchant Self-Service Balance Portal" width="2000" height="994" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">بوابة التاجر الذاتية — رصيدي (Merchant Balance Portal)</div>
+                <div class="gallery-card-desc">تتيح للتاجر متابعة رصيده الفعلي والمحجوز والمتاح للطلب، مع عدّادات حالات الأوردرات وقسم «يحتاج انتباهك» وقائمة أصنافه وسجل حركاته الموقّعة. تغني شركة الشحن عن استفسارات الواتساب والمكالمات اليومية المتكررة حول الرصيد المتبقي لكل تاجر.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">stocked_merchant_orders.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/stocked_merchant_orders.png" alt="Stocked Merchant Orders &amp; Excel Bulk Upload" width="2000" height="964" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">أوردرات التاجر ورفع Excel الجماعي (Merchant Orders &amp; Bulk Upload)</div>
+                <div class="gallery-card-desc">شاشة «أوردراتي» بمرشّحات الحالة (الكل، تم الطلب، تم التحضير، تم الشحن، ملغي) مع زر أوردر جديد والطباعة ورفع الأوردرات جماعيًا عبر Excel. تقضي على أخطاء الإدخال اليدوي وتسمح للتاجر بتحميل عشرات الطلبات دفعة واحدة بدل إرسالها في رسائل متفرقة.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Project Banner -->
+        <div class="case-study-next-project-banner">
+          <div>
+            <div class="next-project-eyebrow">Next Case Study</div>
+            <div class="next-project-name">Laundry System</div>
+          </div>
+          <button class="btn-next-project" data-next-project="laundry-system">
+            استكشف المشروع التالي
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+      </article>
+
+      <!-- ==========================================
+           ARTICLE 2: LAUNDRY SYSTEM
+           ========================================== -->
+      <article id="case-study-laundry-system" class="case-study-article theme-blue">
+
+        <div class="case-study-hero-banner">
+          <div class="case-study-badge badge-blue">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            Production Operations, POS & Fleet Suite
+          </div>
+          <h2 class="case-study-main-title">Laundry System</h2>
+          <div class="case-study-main-type showcase-subtitle--blue">Operations, POS, Accounting & Fleet Dispatch Suite</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--blue">
+            Admin / POS / Cashier Web Suite · Field Pickup-Driver Mobile App · Public Order Tracking
+          </div>
+          <p class="project-desc cs-lead-desc cs-rtl">
+            منظومة تشغيل متكاملة لإدارة المغاسل ومراكز العناية، تتكوّن من <strong>لوحة إدارة ونقطة بيع ويب (POS)</strong> للمشرفين والكاشيرات و<strong>تطبيق موبايل ميداني لمناديب الاستلام</strong> و<strong>صفحة ويب عامة لتتبّع الطلبات بدون تسجيل دخول</strong>. تربط المنظومة دورة العمل كاملة بدءًا من تكويد العملاء الموحّد واستلام الطلبات والتسعير بالمتر المربع أو القطعة وإصدار الفواتير والطباعة الحرارية، وصولًا للخزنة غير القابلة للتعديل، الأقسام المتعددة، الحضور والرواتب، الكوبونات، وبرامج الولاء.
+          </p>
+        </div>
+
+        <!-- Operational Lifecycle Highlight -->
+        <div class="cs-callout">
+          <h4 class="cs-callout-title">🔄 Field-to-Branch Operational Flow</h4>
+          <p class="cs-callout-body cs-rtl">
+            تكويد عميل تسلسلي موحّد مع فهرس هاتف يمنع التكرار بين المندوب والفرع ← <strong>استلام أولي بعدد القطع</strong> ← <strong>تسعير لاحق بالمتر المربع (m²) أو بالقطعة</strong> مع العربون والخصم والكوبون ← <strong>إصدار فاتورة ذريًا</strong> + إرسال نص الفاتورة عبر واتساب + طباعة حرارية وتاجات ← <strong>تتبّع عام للعميل بدون بيانات حساسة</strong> ← قيد فوري في دفتر الخزنة غير القابل للتعديل.
+          </p>
+        </div>
+
+        <!-- 4 Core Capability Pillars -->
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title">🧾 Intake, Pricing, Invoices & Thermal Print</h4>
+            <p class="cs-pillar-text cs-rtl">
+              فصل نظيف بين الاستلام الأولي والتسعير (بالمتر المربع أو بالقطعة) ومسودات الفواتير والترقيم التسلسلي الذري، مع استكمال المتبقي والمرتجعات بأسباب موثّقة وإرسال فواتير نصية جاهزة عبر واتساب. يدعم الطباعة المباشرة من المتصفح لإيصالات 80 مم عبر <strong>WebUSB (ESC/POS)</strong> وملصقات وتاجات الساتان المستمرة عبر <strong>QZ Tray (TSPL)</strong>.
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--emerald">💰 Append-Only Cashbox & Multi-Division</h4>
+            <p class="cs-pillar-text cs-rtl">
+              دفتر مالي غير قابل للتعديل أو الحذف (<code>Append-Only</code>) بوحدات مالية فرعية صحيحة (<code>amountMinor</code>) مع قيود عكسية صريحة، يدعم الكاش وفودافون كاش وإنستاباي والمصروفات. يغطي قسم <strong>المغسلة والسجاد</strong> وقسم <strong>غسيل السيارات</strong> (فئات مركبات، باقات، تطبيع أرقام اللوحات، وطابور حي: انتظار ← غسيل ← جاهز) مع تقارير مالية بـ 7 منظورات وتوقيت محلي يدعم التوقيت الصيفي (DST).
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--amber">👥 Attendance, Payroll, Coupons & Loyalty</h4>
+            <p class="cs-pillar-text cs-rtl">
+              لوحة حضور وانصراف حية بمؤقتات ورديات فورية وسجل تدقيق، وخطط رواتب (يومي/أسبوعي/شهري) وسُلف منتصف الفترة وتقارير تسوية الرواتب، مع دفتر مستحقات شركاء التوصيل والمناديب. كما تشمل كوبونات خصم أحادية الاستخدام وبرنامج ولاء متعدد المستويات يتكامل تلقائيًا مع رسائل واتساب.
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🚚 Driver App, Public Tracking & Roles</h4>
+            <p class="cs-pillar-text cs-rtl">
+              تطبيق ميداني للمناديب (دخول برقم المركبة، فحص الروت/الجلبريك، تخزين مشفّر، بحث سريع بالهاتف أو الكود، وإنشاء طلبات ذرية مع واتساب)، وصفحة تتبّع عامة برمز فريد تعرض حالة الطلب وعدد القطع فقط دون أي بيانات شخصية (Zero PII)، مع نظام دخول من مرحلتين وقفل كاشير سريع لـ 3 أدوار فرع (<code>admin</code> / <code>cashier</code> / <code>gate</code>).
+            </p>
+          </div>
+        </div>
+
+        <!-- Engineering Highlights Panel -->
+        <div class="cs-deepdive-panel">
+          <div class="cs-deepdive-header">
+            <h3 class="cs-deepdive-title">⚙️ Architecture & Security Highlights</h3>
+            <span class="cs-deepdive-badge">25 Active Modules · 34 Rule Modules · 450 Test Suites</span>
+          </div>
+          <div class="cs-deepdive-grid">
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🛡️ Modular Compiled Firestore Security Rules</h5>
+              <p class="cs-spec-text cs-rtl">
+                مُجمّع Node.js يبني 34 وحدة قواعد في ملف <code>firestore.rules</code> (2,629 سطرًا) بقاعدة الرفض الافتراضي والتحقق عبر الوثائق (<code>getAfter()</code>) لربط الطلب والعداد والعميل والخزنة والكوبون ذريًا مع طوابع زمنية من الخادم.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">⚡ Atomic Transactions & Zero-setState UI</h5>
+              <p class="cs-spec-text cs-rtl">
+                معاملات Firestore ذرية بمعرّفات عمليات حتمية لمنع التكرار وإعادة المحاولة الآمنة، وبنية Clean Feature-First خالية من <code>setState</code> في تطبيق الإدارة مع فحص تلقائي لتحديثات الويب عبر <code>version.json</code>.
+              </p>
+            </div>
+            <div class="cs-spec-item">
+              <h5 class="cs-spec-title">🧪 Multi-Layer Testing Coverage</h5>
+              <p class="cs-spec-text cs-rtl">
+                <strong>404</strong> حزمة اختبار Dart (397 في تطبيق الإدارة + 7 في تطبيق المناديب) مدعومة بـ <strong>46</strong> حزمة اختبار لقواعد الأمان على Firebase Emulator للتحقق من الأدوار والقيود المالية.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-tags cs-tags-row">
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart 3</span>
+          <span class="tag">BLoC / Cubit</span>
+          <span class="tag">Cloud Firestore</span>
+          <span class="tag">Firebase Auth</span>
+          <span class="tag">Firebase Hosting</span>
+          <span class="tag">Firestore Security Rules</span>
+          <span class="tag">WebUSB (ESC/POS)</span>
+          <span class="tag">QZ Tray (TSPL)</span>
+          <span class="tag">RTL Arabic UI</span>
+        </div>
+
+        <!-- Screenshots Showcase Area -->
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 Suite Screens &amp; Modules</h4>
+
+          <div class="gallery-tabs">
+            <button class="gallery-tab active" data-tab="laundry-sys-carpets">🧺 Carpets &amp; Laundry</button>
+            <button class="gallery-tab" data-tab="laundry-sys-carwash">🚗 Car Wash</button>
+            <button class="gallery-tab" data-tab="laundry-sys-backoffice">📊 Back Office</button>
+          </div>
+
+          <!-- Tab 1: Carpets & Laundry -->
+          <div id="laundry-sys-carpets" class="gallery-container gallery-container--wide active">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_orders.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_orders.png" alt="Laundry System Carpets Orders Board &amp; WhatsApp Controls" width="2000" height="959" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">لوحة طلبات السجاد والغسيل (Carpets &amp; Laundry Orders Board)</div>
+                <div class="gallery-card-desc">تتيح البحث برقم الفاتورة أو الهاتف أو الاسم، والفلترة بحالات التشغيل (قيد الانتظار، تم الغسيل، تم التسليم، عليها متبقي)، مع بطاقة طلب تعرض كود العميل وتغيير الحالة وطباعة الساتان وإصدار الفاتورة وتعديلها وإرسالها أو إعادة رسالة الاستلام عبر واتساب. تمنع ضياع الطلبات أو نسيان المبالغ المتبقية وتختصر متابعة كل عميل بضغطة واحدة من شاشة واحدة.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_new_order.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_new_order.png" alt="Laundry System New Order Intake &amp; Pricing Dialog" width="2000" height="1521" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">تسجيل أوردر جديد والتسعير والتحصيل (New Order &amp; Deposit Dialog)</div>
+                <div class="gallery-card-desc">تبحث عن العميل برقم الهاتف أو الكود مع توليد كود مستقل تلقائيًا للعملاء الجدد، وتسجّل الأصناف والكميات والمساحة الإجمالية بالمتر المربع ورسوم التوصيل والخصم وكود الكوبون، مع اختيار الدفع عند الإنشاء (بدون دفع، عربون، أو دفع كامل). تقضي على تكرار ملفات العملاء وأخطاء حساب العربون والمتبقي أثناء ذروة الاستلام.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Car Wash -->
+          <div id="laundry-sys-carwash" class="gallery-container gallery-container--wide">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_car_queue.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_car_queue.png" alt="Laundry System Live Car Wash Queue Board" width="2000" height="1000" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">طابور غسيل السيارات الحي (Live Car Wash Queue)</div>
+                <div class="gallery-card-desc">تسجّل المركبات برقم اللوحة المصرية وتوزّعها على أعمدة حية (في الانتظار، في الغسيل، جاهزة للتسليم) مع رقم الدور وشارة «التالي» وزر بدء الغسيل، وأقسام للمركبات ذات المبالغ المتبقية والزيارات المنتهية اليوم. تمنع تضارب الأدوار وتكدّس السيارات وتُبقي فريق الغسيل والكاشير متزامنين لحظة بلحظة.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_car_intake.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_car_intake.png" alt="Laundry System Vehicle Intake &amp; Wash Package Selection" width="2000" height="1360" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">استقبال مركبة واختيار الباقة (Vehicle Intake &amp; Packages)</div>
+                <div class="gallery-card-desc">تبحث برقم الهاتف مع دعم تسجيل أكثر من شخص على نفس الرقم وعرض عدد المعاملات السابقة وتقييم العميل، ثم تسجّل اللوحة والماركة وفئة المركبة وباقة الغسيل وسعرها مع الخصم والكوبون وحساب الصافي المطلوب. تعالج مشكلة الأرقام المشتركة بين أفراد الأسرة أو السائقين وتوحّد تسعير الباقات دون اجتهاد من الكاشير.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: Back Office -->
+          <div id="laundry-sys-backoffice" class="gallery-container gallery-container--wide">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_reports.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_reports.png" alt="Laundry System Multi-Division Financial Reports" width="2000" height="1018" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">التقارير المالية ومقارنة الأقسام (Multi-Division Financial Reports)</div>
+                <div class="gallery-card-desc">تعرض إجمالي التحصيل والمصاريف والمرتجعات وصافي الإيراد بفترات مرنة (اليوم، الأسبوع، الشهر، مدة مخصصة) مع مقارنة مباشرة بين قسمي السجاد والسيارات وتبويبات الكاشير وسجل العمليات والمصروفات والخصومات، ضمن وحدة المالية الشاملة للمصاريف والكوبونات والرواتب. تكشف صافي الربح الحقيقي لكل قسم وتُغلق فجوة تضارب الخزنة بين الورديات.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_whatsapp_templates.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_whatsapp_templates.png" alt="Laundry System WhatsApp Message Templates &amp; Customer Tiers" width="2000" height="1004" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">قوالب رسائل واتساب ومستويات الولاء (WhatsApp Templates &amp; Tiers)</div>
+                <div class="gallery-card-desc">تخصّص رسائل الأوردر الجديد والفاتورة بمتغيرات تلقائية (كود العميل، مستوى العميل ونجومه، الأصناف، الإجمالي، كوبون الخصم) مع معاينة فورية واختبار مستويات التقييم من عميل جديد حتى البلاتيني والـ VIP. توحّد التواصل الاحترافي مع العملاء وتلغي كتابة رسائل الإيصال والفاتورة يدويًا مع كل طلب.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_users.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_users.png" alt="Laundry System Cashiers, Roles &amp; User Permissions" width="2000" height="1017" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">إدارة الكاشير والمستخدمين والصلاحيات (Cashiers &amp; Access Control)</div>
+                <div class="gallery-card-desc">تعرض ملخص الحسابات والكاشيرات النشطين والمدراء مع إدارة الصلاحيات وبريد الاستعادة وإضافة كاشير جديد أو إعادة تعيين كلمات المرور. تفصل صلاحيات الكاشير عن إعدادات الإدارة والتقارير الحساسة وتضبط مسؤولية كل عملية باسم صاحب الحساب.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">laundry_system_workspace.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/laundry_system_workspace.png" alt="Laundry System Full Admin Workspace &amp; Quick Actions" width="2000" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">مساحة الإدارة الكاملة والإجراءات السريعة (Full Admin Workspace)</div>
+                <div class="gallery-card-desc">تجمع وحدات التشغيل في شريط جانبي واحد (الطلبات، العملاء، الحضور، المناديب، الموظفون، المالية، فئات المركبات، باقات الغسيل، المستخدمون، الإعدادات) مع أزرار سريعة لإنشاء أوردر، قفل الوردية وتبديل الكاشير، مسح الباركود، وتحديث المزامنة. تُلغي التنقّل بين أدوات منفصلة وتختصر تبديل الورديات واستدعاء الطلبات بالباركود في ثوانٍ.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Project Banner -->
+        <div class="case-study-next-project-banner">
+          <div>
+            <div class="next-project-eyebrow">Next Case Study</div>
+            <div class="next-project-name">Pay-Oil POS</div>
+          </div>
+          <button class="btn-next-project" data-next-project="pay-oil">
+            استكشف المشروع التالي
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+      </article>
+
+      <!-- ==========================================
+           ARTICLE 3: PAY-OIL POS
+           ========================================== -->
+      <article id="case-study-pay-oil" class="case-study-article theme-amber">
+
+        <div class="case-study-hero-banner">
+          <div class="case-study-badge badge-amber">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            Automotive Lubricants POS & Inventory System
+          </div>
+          <h2 class="case-study-main-title">Pay-Oil POS</h2>
+          <div class="case-study-main-type showcase-subtitle--amber">POS & Inventory Management for Car Oils, Filters & Accessories</div>
+          <div class="case-study-platform-pill pill-multi cs-platform-pill--amber">
+            Flutter Web POS · Firebase Spark Plan Security · WebUSB Thermal & Label Printing
+          </div>
+          <p class="project-desc cs-lead-desc cs-rtl">
+            <strong>Pay-Oil POS</strong> هو نظام نقاط بيع وإدارة مخزون متخصص لمحلات زيوت وفلاتر وكماليات السيارات بواجهة عربية كاملة (RTL) وتجربة تشغيل سريعة تعتمد على قارئ الباركود واختصارات الكيبورد. صُمّم ليعمل بالكامل على <strong>خطة Firebase Spark المجانية</strong> بدون Cloud Functions مدفوعة، مع فصل صارم للصلاحيات بين المدير والكاشير وحماية مالية كاملة في قواعد الأمان لضمان سرية أسعار التكلفة ومنع البيع بالسالب.
+          </p>
+        </div>
+
+        <!-- Problems & Engineering Solutions -->
+        <h4 class="cs-section-heading">🎯 Domain Problems & Engineering Solutions</h4>
+        <div class="cs-ps-grid">
+          <div class="cs-ps-card cs-rtl">
+            <div class="cs-ps-problem">المشكلة: تعدد الموردين وتتبع المديونيات يدويًا</div>
+            <div class="cs-ps-solution">
+              <strong>الحل:</strong> استلام بضاعة ذري من الموردين (سداد كامل أو جزئي أو آجل) مرتبط بكشف حساب زمني برصيد تراكمي وتخزين قراءات ذكي، مع سداد مديونيات عبر 5 طرق دفع (كاش، تحويل بنكي، إنستاباي، فودافون كاش، شيك).
+            </div>
+          </div>
+          <div class="cs-ps-card cs-rtl">
+            <div class="cs-ps-problem">المشكلة: البيع بالجركن المغلق أو باللتر السايب من نفس الرصيد</div>
+            <div class="cs-ps-solution">
+              <strong>الحل:</strong> توحيد رصيد الصنف بوحدة الملي-وحدة الصحيحة (<code>stockMilli</code> حيث 1 لتر أو 1 قطعة = 1,000) مع معاملات تحويل وأسعار بيع لكل وحدة، وإعادة حساب تلقائي لمتوسط التكلفة المرجّح بـ <code>BigInt</code> عند كل استلام.
+            </div>
+          </div>
+          <div class="cs-ps-card cs-rtl">
+            <div class="cs-ps-problem">المشكلة: غياب الباركود على العبوات والبيع السايب وبطء الكاونتر</div>
+            <div class="cs-ps-solution">
+              <strong>الحل:</strong> دعم باركود مزدوج (توليد ليبلات <code>Code128</code> داخلية + باركود المصنع)، طباعة ملصقات <code>50×30mm</code>، مثبت تركيز دائم للسكانر (<code>Scanner Focus Keeper</code>)، بحث عربي مطبّع فوري، شريط مفضلات البيع السريع، واختصارات كيبورد (<code>F2</code>–<code>F10</code>).
+            </div>
+          </div>
+          <div class="cs-ps-card cs-rtl">
+            <div class="cs-ps-problem">المشكلة: البيع بالسالب وانحراف المخزون وسرية أسعار التكلفة</div>
+            <div class="cs-ps-solution">
+              <strong>الحل:</strong> اشتقاق كل تغيير مخزني من حركات غير قابلة للتعديل (<code>stockMovements</code>) داخل معاملات Firestore ذرية تمنع البيع بالسالب، وعزل سجل التكلفة التاريخي (<code>productCostVersions</code>) للمدير فقط لحساب الأرباح التاريخية دون كشف الجملة للكاشير.
+            </div>
+          </div>
+          <div class="cs-ps-card cs-rtl">
+            <div class="cs-ps-problem">المشكلة: ضبط ورديات الكاشير والأمان بدون سيرفر مدفوع</div>
+            <div class="cs-ps-solution">
+              <strong>الحل:</strong> وردية نشطة واحدة لكل كاشير بإحصاء كاش/فيزا وإغلاق وتسليم عهدة باعتماد المدير، وفصل صلاحيات المدير والكاشير في 9 وحدات <code>Firestore Rules</code> على خطة Spark المجانية تتحقق من الأسعار والخصومات والكميات عبر <code>get()</code>/<code>getAfter()</code>.
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Deep-Dive Pillars -->
+        <div class="cs-pillars-grid">
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title">🖨️ Direct WebUSB 80mm Receipts & 50×30 Labels</h4>
+            <p class="cs-pillar-text cs-rtl">
+              رسم إيصالات 80 مم عربية على Canvas وتحويلها إلى بايتات <code>ESC/POS</code> (بدقة 203 DPI مع أمر القص) تُرسل مباشرة عبر <strong>WebUSB</strong> بدون حوار الطباعة مع بديل HTML تلقائي، بجانب معاينة وطباعة ليبلات باركود <code>Code128</code> بمقاس 50×30 مم بعدد نسخ قابل للتحديد.
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--teal">🚗 Customer Vehicles & Historical Profit Analytics</h4>
+            <p class="cs-pillar-text cs-rtl">
+              ملفات عملاء مربوطة برقم الهاتف لتسجيل نوع السيارة وقراءة العداد وموعد تغيير الزيت القادم وسجل الفواتير، مع تقارير أرباح تعتمد على نسخة التكلفة التاريخية لكل فاتورة وتنبيهات النواقص وهامش الربح الأدنى، وضغط صور المنتجات محليًا (<code>&le; 55 KB</code>) دون الحاجة لتخزين مدفوع.
+            </p>
+          </div>
+          <div class="cs-pillar-card">
+            <h4 class="cs-pillar-title cs-pillar-title--emerald">🧪 Spark-First Engineering & Adversarial Tests</h4>
+            <p class="cs-pillar-text cs-rtl">
+              إنشاء حسابات الموظفين عبر مثيل <code>FirebaseApp</code> ثانوي دون تسجيل خروج المدير، وتحديث ذاتي للويب عبر <code>version.json</code>، مدعوم بـ <strong>56</strong> حزمة اختبار Flutter و<strong>13</strong> حزمة اختبار أمان هجومية على Firestore Emulator (تختبر تزوير الأسعار وتسريب التكاليف والبيع المتزامن لآخر قطعة) واختبار دخان على Chrome.
+            </p>
+          </div>
+        </div>
+
+        <!-- Transparent Roadmap Strip for Planned Items -->
+        <div class="cs-roadmap-strip cs-rtl">
+          <span class="cs-roadmap-label">قريبًا (Roadmap)</span>
+          <span class="cs-roadmap-text">
+            مزايا مخطّطة في الإصدارات القادمة وليست ضمن النسخة الحالية: البيع الآجل للعملاء، مرتجعات المبيعات والموردين، شاشة سجل حركة الصنف، تنبيهات تغيير الزيت التلقائية، تصدير تقارير PDF/Excel، وتعدد الفروع.
+          </span>
+        </div>
+
+        <div class="project-tags cs-tags-row">
+          <span class="tag">Flutter</span>
+          <span class="tag">Dart</span>
+          <span class="tag">Flutter Web</span>
+          <span class="tag">BLoC / Cubit</span>
+          <span class="tag">GoRouter</span>
+          <span class="tag">Firebase Auth</span>
+          <span class="tag">Cloud Firestore</span>
+          <span class="tag">Firestore Security Rules</span>
+          <span class="tag">WebUSB / ESC-POS</span>
+          <span class="tag">Firebase Hosting</span>
+        </div>
+
+        <!-- Screenshots Showcase Area -->
+        <div class="cs-gallery-section">
+          <h4 class="cs-section-heading">📸 POS &amp; Inventory Screens</h4>
+
+          <div class="gallery-tabs">
+            <button class="gallery-tab active" data-tab="payoil-pos-tab">⚡ Cashier POS</button>
+            <button class="gallery-tab" data-tab="payoil-backoffice-tab">📊 Back Office</button>
+          </div>
+
+          <!-- Tab 1: Cashier POS -->
+          <div id="payoil-pos-tab" class="gallery-container gallery-container--wide active">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">payoil_pos.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/payoil_pos.png" alt="Pay-Oil POS Active Checkout with Live Oil Search &amp; Unit Picker" width="2000" height="986" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة البيع الفعّال واختيار الوحدة (Active Checkout &amp; Unit Picker)</div>
+                <div class="gallery-card-desc">بحث فوري بالسكانر أو الاسم (F2) يعرض الزيوت بأسعارها والرصيد المتاح، مع اختيار البيع بالجركن أو باللتر وتعديل الكمية والخصم (F4) وحساب الباقي وتأكيد البيع بـ Enter. توحّد البيع بالجركن واللتر السايب من رصيد مخزني واحد دون كسور خاطئة أو تباطؤ على الكاونتر.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">payoil_pos_ready.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/payoil_pos_ready.png" alt="Pay-Oil POS Ready Cashier Screen &amp; Shift Cash Indicator" width="2000" height="989" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">شاشة الكاشير الجاهزة وعهدة الوردية (Cashier Ready &amp; Shift Cash)</div>
+                <div class="gallery-card-desc">تبدأ بتركيز تلقائي على حقل السكانر مع إدخال اختياري لرقم موبايل العميل (F3) واختيار الدفع نقدًا أو بالبطاقة وشريط اختصارات الكيبورد ومؤشر عهدة الوردية في الأعلى. تسرّع خدمة الزبائن بيد واحدة على الكيبورد وتضبط تسليم عهدة الكاشير بدقة بين الورديات.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Back Office -->
+          <div id="payoil-backoffice-tab" class="gallery-container gallery-container--wide">
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">payoil_inventory.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/payoil_inventory.png" alt="Pay-Oil Inventory &amp; Unit Pricing Management" width="2000" height="990" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">الأصناف والمخزون والوحدات (Inventory, Costing &amp; Labels)</div>
+                <div class="gallery-card-desc">تعرض مؤشرات الأصناف وقيمة المخزون والنواقص الحرجة مع فلاتر التصنيف، وجدول الرصيد ومتوسط التكلفة وأسعار البيع لكل وحدة، ولوحة جانبية لهامش الربح وطباعة الليبل (F6) وتعديل الصنف والباركود والرصيد. تمنع البيع بخسارة وتكشف الأصناف الموشكة على النفاد قبل توقف المبيعات.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">payoil_receiving.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/payoil_receiving.png" alt="Pay-Oil Goods Receiving &amp; Supplier Balance Tracking" width="2000" height="988" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">استلام البضاعة وحساب المورد (Goods Receiving &amp; Supplier Dues)</div>
+                <div class="gallery-card-desc">تدعم الاستلام من مورد برقم فاتورته أو الإضافة الخارجية مع مسح الأصناف وتحديد المدفوع الآن والمتبقي المضاف تلقائيًا لرصيد المورد، وتحديث المخزون ومتوسط التكلفة المرجّح في خطوة واحدة. تستبدل دفاتر مديونيات الموردين الورقية وتمنع تضارب تكاليف الشراء المتغيرة.</div>
+              </div>
+            </div>
+
+            <div class="gallery-card">
+              <div class="gallery-window-bar">
+                <span class="gallery-dot gallery-dot--red"></span>
+                <span class="gallery-dot gallery-dot--yellow"></span>
+                <span class="gallery-dot gallery-dot--green"></span>
+                <span class="gallery-window-filename">payoil_reports.png</span>
+              </div>
+              <div class="gallery-card-img-container">
+                <img src="assets/image/payoil_reports.png" alt="Pay-Oil Finance &amp; Historical-Cost Profit Reports" width="2000" height="639" loading="lazy" decoding="async" fetchpriority="low">
+              </div>
+              <div class="gallery-card-caption cs-rtl">
+                <div class="gallery-card-title">المالية وتقارير الأرباح بالتكلفة التاريخية (Finance &amp; Profit Reports)</div>
+                <div class="gallery-card-desc">توفّر فترات جاهزة (اليوم، أمس، آخر 7 أيام، هذا الشهر، الشهر الماضي، وفترة مخصصة) مع فحص التنبيهات ومستحقات الموردين. احتساب الربح بتكلفة كل صنف وقت بيعه — لا بالتكلفة الحالية — يمنع تشوّه الأرباح عند تغيّر أسعار الزيوت من الموردين.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Project Banner -->
+        <div class="case-study-next-project-banner">
+          <div>
+            <div class="next-project-eyebrow">Next Case Study</div>
+            <div class="next-project-name">Vaygoo</div>
+          </div>
+          <button class="btn-next-project" data-next-project="vaygoo">
+            استكشف المشروع التالي
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+      </article>
+
+      <!-- ==========================================
+           ARTICLE 6: CLEAN CODE LAUNDRY (ASTRO)
+           ========================================== -->
+      <article id="case-study-cleancode-laundry" class="case-study-article">
+
         <div class="case-study-hero-banner">
           <div class="case-study-badge badge-astro">
             <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -998,7 +1816,7 @@
         <!-- Screenshots Showcase Area -->
         <div style="width: 100%; margin-bottom: 3rem;">
           <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Platform Mockups & Live Previews</h4>
-          
+
           <div class="gallery-tabs">
             <button class="gallery-tab active" data-tab="cleancode-home">✨ الرئيسية والتعريف (Home & Hero)</button>
             <button class="gallery-tab" data-tab="cleancode-services">🧮 الخدمات وحاسبة الأسعار (Services & Pricing)</button>
@@ -1048,220 +1866,9 @@
         <div class="case-study-next-project-banner">
           <div>
             <div class="next-project-eyebrow">Next Case Study</div>
-            <div class="next-project-name">Laundry SaaS Platform</div>
+            <div class="next-project-name">Miss Safaa (صفاء زيدان) Web Platform</div>
           </div>
-          <button class="btn-next-project" data-next-project="laundry-saas">
-            استكشف المشروع التالي
-            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </button>
-        </div>
-
-      </article>
-
-      <!-- ==========================================
-           ARTICLE 2: LAUNDRY SAAS PLATFORM
-           ========================================== -->
-      <article id="case-study-laundry-saas" class="case-study-article">
-        
-        <div class="case-study-hero-banner">
-          <div class="case-study-badge badge-blue">
-            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            Featured Production SaaS Platform
-          </div>
-          <h2 class="case-study-main-title">Laundry SaaS Platform</h2>
-          <div class="case-study-main-type" style="color: var(--accent);">Multi-Tenant Laundry Ecosystem & Order Dispatching</div>
-          <div class="case-study-platform-pill pill-multi">
-            Super Admin Web + Cashier Panel + Delivery Mobile App
-          </div>
-          <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text);">
-            منظومة برمجية متكاملة (SaaS) لإدارة المغاسل بمختلف الفروع والعملاء، مصممة بهندسة برمجية صارمة تعتمد على البث المباشر للطلبات والتحكم الكامل في الصلاحيات والمستندات، مع التكامل المباشر لتوليد وإرسال الفواتير للعملاء آلياً عبر WhatsApp فور تسجيلها من المندوب.
-          </p>
-        </div>
-
-        <!-- 3 Pillars -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--accent); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">👑 Super Admin Dashboard</h4>
-            <p style="font-size: 14px; color: var(--muted);">لوحة تحكم برمجية شاملة لإدارة كافة المغاسل المشتركة، تتيح التحكم الكامل في خطط الاشتراكات وفترات الصلاحية لكل مغسلة بشكل منفصل وآمن تماماً.</p>
-          </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--teal); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">💻 Cashier & Owner Web View</h4>
-            <p style="font-size: 14px; color: var(--muted);">لوحة الكاشير والمالك لمتابعة الطلبات عبر بث مباشر مستمر (Live Stream)؛ تظهر الطلبات وتتحدث فوراً بمجرد اتخاذ أي إجراء من المندوب دون الحاجة لتحديث الصفحة.</p>
-          </div>
-          <div style="background: var(--bg3); padding: 1.5rem; border-radius: 14px; border: 1px solid var(--border);">
-            <h4 style="color: var(--amber); font-family: 'Syne', sans-serif; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 8px;">📱 Delivery Agent Mobile App</h4>
-            <p style="font-size: 14px; color: var(--muted);">تطبيق المندوب الميداني لاستلام الأصناف من العملاء وتحديدها، مع ميزة توليد الفواتير وإرسالها فوراً للعميل مباشرة عبر تطبيق WhatsApp بشكل تلقائي.</p>
-          </div>
-        </div>
-
-        <div class="project-tags" style="margin-bottom: 2.5rem;">
-          <span class="tag" style="background: rgba(79,140,255,0.1); color: var(--accent);">Flutter (Mobile/Web/Desktop)</span>
-          <span class="tag" style="background: rgba(124,92,252,0.1); color: var(--accent2);">BLoC / Cubit State Management</span>
-          <span class="tag" style="background: rgba(34,211,176,0.1); color: var(--teal);">Firebase Core & Auth</span>
-          <span class="tag" style="background: rgba(34,211,176,0.1); color: var(--teal);">Cloud Firestore Real-time Streams</span>
-          <span class="tag" style="background: rgba(245,166,35,0.1); color: var(--amber);">WhatsApp Native Integration</span>
-          <span class="tag" style="background: rgba(244,114,182,0.1); color: var(--pink);">Clean Architecture</span>
-          <span class="tag">Flutter Secure Storage</span>
-          <span class="tag">url_launcher</span>
-        </div>
-
-        <!-- Screenshots Showcase Area -->
-        <div style="width: 100%; margin-bottom: 3rem;">
-          <h4 style="font-family: 'Syne', sans-serif; color: var(--text); font-size: 16px; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.05em;">📸 Application Mockups & Interactive Previews</h4>
-          
-          <div class="gallery-tabs">
-            <button class="gallery-tab active" data-tab="saas-super-admin">👑 Super Admin Panel (Dark)</button>
-            <button class="gallery-tab" data-tab="saas-cashier">💻 Cashier Dashboard (Light)</button>
-            <button class="gallery-tab" data-tab="saas-delivery">📱 Delivery Agent App (Mobile)</button>
-          </div>
-
-          <!-- Super Admin Panel Tab Grid -->
-          <div id="saas-super-admin" class="gallery-container active">
-            
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">super_admin_dashboard.png</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/super_admin_dashboard.png" alt="Super Admin Dashboard Panel" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">لوحة تحكم المدير العام (SaaS Admin Panel)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">إدارة جميع المغاسل المشتركة وتفعيل خطط الاشتراكات وفترات الصلاحية مع عرض إحصائيات عامة للنظام.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">add_laundry_modal.png</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/super_admin_add_laundry.png" alt="Add Laundry Popup Modal" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل مغسلة جديدة (Add Laundry Tenant)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة برمجية لتأمين إدخال كود Firebase، وربط المالك، والتحقق الآمن من الصلاحيات وربط أرقام الهواتف.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">add_cashier_modal.png</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/super_admin_add_cashier.png" alt="Add Cashier Modal Popup" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تعيين حساب كاشير (Add Tenant Cashier)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">نافذة إضافة الموظفين المسؤولين عن البيع داخل مغسلة معينة وربطهم برمجياً من خلال الـ Firebase UID.</div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Cashier Panel Tab Grid -->
-          <div id="saas-cashier" class="gallery-container">
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cashier_order_details.png</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/cashier_order_details.png" alt="Cashier Order Details" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تفاصيل الفاتورة والطلب (Live Order Details)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">واجهة الكاشير التفاعلية لمتابعة تفاصيل العميل، الأصناف المختارة، الأسعار وإرسال الفاتورة عبر WhatsApp.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">cashier_sidebar_navigation.png</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/cashier_sidebar.png" alt="Cashier Sidebar Grid" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">قائمة التحكم والإدارة (Sidebar Control)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">لوحة كاملة تتيح التنقل بين الطلبات، قاعدة بيانات العملاء، تسعير الأصناف، المركبات والمندوبين، والخزينة.</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Delivery Agent App Tab Grid -->
-          <div id="saas-delivery" class="gallery-container">
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">delivery_home.jpg</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/delivery_home.jpg" alt="Delivery App Home Screen" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">الشاشة الرئيسية للمندوب (Driver Home Screen)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">لوحة المندوب السريعة للبحث الفوري عن العملاء برقم الهاتف أو الكود، وبدء تسجيل طلب جديد.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">delivery_new_order_1.jpg</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/delivery_new_order_1.jpg" alt="Delivery Register Order 1" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل طلب جديد — جزء 1 (Register Order - Client & Items)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">إدخال بيانات العميل (الهاتف، الاسم، العنوان) وتحديد كميات الأصناف المراد استلامها تفصيلياً.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div style="background: #1c1c24; padding: 8px 16px; display: flex; gap: 6px; align-items: center; border-bottom: 1px solid var(--border);">
-                <span style="width: 10px; height: 10px; background: #ff5f56; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #ffbd2e; border-radius: 50%;"></span>
-                <span style="width: 10px; height: 10px; background: #27c93f; border-radius: 50%;"></span>
-                <span style="margin-left: 10px; font-size: 11px; color: var(--muted); font-family: monospace;">delivery_new_order_2.jpg</span>
-              </div>
-              <div class="gallery-card-img-container">
-                <img src="assets/image/delivery_new_order_2.jpg" alt="Delivery Register Order 2" loading="lazy" decoding="async" fetchpriority="low">
-              </div>
-              <div style="padding: 1rem; border-top: 1px solid var(--border); background: var(--bg3); flex-grow: 1;">
-                <div class="gallery-card-title" style="font-size: 14px; font-weight: 600; color: var(--text);">تسجيل طلب جديد — جزء 2 (Register Order - Finalize & Invoice)</div>
-                <div class="gallery-card-desc" style="font-size: 12px; color: var(--muted); margin-top: 4px;">تأكيد تفاصيل الطلب وتوليد الفاتورة مع ميزة إرسالها تلقائياً للعميل برابط فوري عبر WhatsApp.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Next Project Banner -->
-        <div class="case-study-next-project-banner">
-          <div>
-            <div class="next-project-eyebrow">Next Case Study</div>
-            <div class="next-project-name">Makhzani (مخزني) ERP</div>
-          </div>
-          <button class="btn-next-project" data-next-project="makhzani">
+          <button class="btn-next-project" data-next-project="miss-safaa">
             استكشف المشروع التالي
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </button>
@@ -1271,7 +1878,7 @@
 
 
       <!-- ==========================================
-           ARTICLE 2: MAKHZANI (مخزني) ERP
+           ARTICLE 5: MAKHZANI (مخزني) ERP
            ========================================== -->
       <article id="case-study-makhzani" class="case-study-article">
         
@@ -1464,9 +2071,9 @@
         <div class="case-study-next-project-banner">
           <div>
             <div class="next-project-eyebrow">Next Case Study</div>
-            <div class="next-project-name">Miss Safaa (صفاء زيدان) Web Platform</div>
+            <div class="next-project-name">Clean Code Laundry Platform</div>
           </div>
-          <button class="btn-next-project" data-next-project="miss-safaa">
+          <button class="btn-next-project" data-next-project="cleancode-laundry">
             استكشف المشروع التالي
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </button>
@@ -1476,7 +2083,7 @@
 
 
       <!-- ==========================================
-           ARTICLE 3: MISS SAFAA WEB PLATFORM
+           ARTICLE 7: MISS SAFAA WEB PLATFORM
            ========================================== -->
       <article id="case-study-miss-safaa" class="case-study-article">
         
@@ -1881,13 +2488,13 @@
           </div>
         </div>
 
-        <!-- Next Project Banner -->
+        <!-- Next Project Banner (Loops back to project 1) -->
         <div class="case-study-next-project-banner">
           <div>
             <div class="next-project-eyebrow">Next Case Study</div>
-            <div class="next-project-name">Vaygoo Tourism Ecosystem</div>
+            <div class="next-project-name">Stocked — 3PL Warehouse & Fulfillment</div>
           </div>
-          <button class="btn-next-project" data-next-project="vaygoo">
+          <button class="btn-next-project" data-next-project="stocked">
             استكشف المشروع التالي
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </button>
@@ -1897,7 +2504,7 @@
 
 
       <!-- ==========================================
-           ARTICLE 5: VAYGOO PLATFORM
+           ARTICLE 4: VAYGOO PLATFORM
            ========================================== -->
       <article id="case-study-vaygoo" class="case-study-article">
         
@@ -1916,13 +2523,17 @@
               <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               Live Web Platform (www.vaygoo.com) ↗
             </a>
-            <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank" class="project-live-btn" style="border-color: rgba(74, 222, 128, 0.3); background: rgba(74, 222, 128, 0.08); color: var(--green);">
-              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M3.609 1.814L13.793 12 3.61 22.186a2.43 2.43 0 0 1-.61-.75V2.564c.163-.3.376-.56.609-.75zm11.246 11.248l2.585 2.586-11.45 6.611 8.865-9.197zm0-2.124L5.99 1.74l11.45 6.612-2.585 2.586zm1.472 1.062l3.414 1.972a1.328 1.328 0 0 1 0 2.056l-3.414 1.972-2.327-2.328 2.327-2.672z"/></svg>
+            <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank" rel="noopener noreferrer" class="project-live-btn project-live-btn--play">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.793 12 3.61 22.186a2.43 2.43 0 0 1-.61-.75V2.564c.163-.3.376-.56.609-.75zm11.246 11.248l2.585 2.586-11.45 6.611 8.865-9.197zm0-2.124L5.99 1.74l11.45 6.612-2.585 2.586zm1.472 1.062l3.414 1.972a1.328 1.328 0 0 1 0 2.056l-3.414 1.972-2.327-2.328 2.327-2.672z"/></svg>
               Google Play Store (App) ↗
+            </a>
+            <a href="https://apps.apple.com/app/id6826380839" target="_blank" rel="noopener noreferrer" class="project-live-btn project-live-btn--apple">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.82 1.12-1.95 1-3.09-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1 2.97 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+              App Store (iOS) ↗
             </a>
           </div>
           <p class="project-desc" style="font-size: 16px; line-height: 1.8; color: var(--text); margin-top: 1.25rem;">
-            منظومة سياحية وخدمية متكاملة لربط السياح والعملاء بمقدمي الخدمات والرحلات الترفيهية في مدينة الغردقة (رحلات بحرية، سفاري الصحراء، مساج وسبا، وصالونات تجميل). تتضمن المنظومة <strong>تطبيق الهاتف المحمول (iOS / Android)</strong>، و<strong>بوابة الويب الرسمية الحية (www.vaygoo.com)</strong>، ولوحة تحكم إدارية. تم تطوير المشروع بالتعاون مع فريق برمجي، مما صقل مهارات العمل الجماعي، وإدارة الشيفرة عبر Git & GitHub، وتقسيم المهام والبرانشات وحل التعارضات برمجياً.
+            منظومة سياحية وخدمية متكاملة لربط السياح والعملاء بمقدمي الخدمات والرحلات الترفيهية في مدينة الغردقة (رحلات بحرية، سفاري الصحراء، مساج وسبا، وصالونات تجميل). تتضمن المنظومة <strong>تطبيق الهاتف المحمول المنشور على App Store وGoogle Play</strong>، و<strong>بوابة الويب الرسمية الحية (www.vaygoo.com)</strong>، ولوحة تحكم إدارية. تم تطوير المشروع بالتعاون مع فريق برمجي، مما صقل مهارات العمل الجماعي، وإدارة الشيفرة عبر Git & GitHub، وتقسيم المهام والبرانشات وحل التعارضات برمجياً.
           </p>
         </div>
 
@@ -2114,13 +2725,13 @@
           </div>
         </div>
 
-        <!-- Next Project Banner (Loops back to project 1) -->
+        <!-- Next Project Banner -->
         <div class="case-study-next-project-banner">
           <div>
             <div class="next-project-eyebrow">Next Case Study</div>
-            <div class="next-project-name">Clean Code Laundry Platform</div>
+            <div class="next-project-name">Makhzani (مخزني) ERP</div>
           </div>
-          <button class="btn-next-project" data-next-project="cleancode-laundry">
+          <button class="btn-next-project" data-next-project="makhzani">
             استكشف المشروع التالي
             <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </button>

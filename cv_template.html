@@ -40,8 +40,8 @@
   header {
     text-align: center;
     border-bottom: 1.5px solid #0f172a;
-    padding-bottom: 6px;
-    margin-bottom: 8px;
+    padding-bottom: 5px;
+    margin-bottom: 6px;
   }
 
   h1.name {
@@ -73,7 +73,7 @@
 
   /* SECTIONS */
   section {
-    margin-bottom: 8px;
+    margin-bottom: 6.5px;
   }
 
   h2.section-heading {
@@ -81,8 +81,8 @@
     font-weight: 700;
     color: #0f172a;
     border-bottom: 1px solid #cbd5e1;
-    padding-bottom: 2px;
-    margin-bottom: 5px;
+    padding-bottom: 1.5px;
+    margin-bottom: 4px;
     text-transform: uppercase;
     letter-spacing: 0.4px;
   }
@@ -90,7 +90,7 @@
   .summary-text {
     font-size: 8.8pt;
     color: #334155;
-    line-height: 1.4;
+    line-height: 1.35;
     text-align: left;
   }
 
@@ -102,8 +102,8 @@
   .skill-item {
     font-size: 8.7pt;
     color: #334155;
-    line-height: 1.38;
-    margin-bottom: 2px;
+    line-height: 1.33;
+    margin-bottom: 1.5px;
   }
 
   .skill-item strong {
@@ -113,7 +113,7 @@
 
   /* EXPERIENCE & PROJECT ITEMS */
   .entry {
-    margin-bottom: 6px;
+    margin-bottom: 5px;
     page-break-inside: avoid;
     break-inside: avoid;
   }
@@ -176,8 +176,8 @@
   ul.bullets li {
     font-size: 8.6pt;
     color: #334155;
-    line-height: 1.36;
-    margin-bottom: 1.5px;
+    line-height: 1.32;
+    margin-bottom: 1px;
     text-align: left;
   }
 
@@ -224,7 +224,7 @@
     <section>
       <h2 class="section-heading">Professional Summary</h2>
       <p class="summary-text">
-        <strong>Junior Flutter Developer</strong> with proven experience building and shipping cross-platform applications across <strong>Mobile (Android/iOS)</strong>, <strong>Windows Desktop</strong>, and <strong>Web</strong>. Proficient in <strong>Clean Architecture (MVVM)</strong>, <strong>BLoC/Cubit</strong>, and integrating real-time backends (<strong>Firebase, Supabase</strong>). Track record deploying production applications to <strong>Google Play</strong> and live cloud hosting, with strong focus on performance, responsive UI, and clean, maintainable code.
+        <strong>Junior Flutter Developer</strong> shipping cross-platform apps for <strong>Android/iOS</strong>, <strong>Web</strong>, and <strong>Windows</strong>, including <strong>POS</strong>, <strong>3PL warehouse</strong>, and <strong>operations</strong> suites. Proficient in <strong>Clean Architecture (MVVM)</strong>, <strong>BLoC/Cubit</strong>, and <strong>Firebase / Supabase</strong>, with production releases on the <strong>App Store</strong>, <strong>Google Play</strong>, and cloud hosting.
       </p>
     </section>
 
@@ -253,9 +253,9 @@
           <span>Remote · Suez, Egypt</span>
         </div>
         <ul class="bullets">
-          <li>Architected and deployed multi-platform production apps (Mobile, Web, Desktop) for enterprise clients and businesses.</li>
-          <li>Integrated real-time cloud services using <strong>Firebase & Supabase</strong> with secure role-based access control (RBAC).</li>
-          <li>Built high-performance, SEO-optimized web platforms delivering fast Core Web Vitals and automated WhatsApp lead flows.</li>
+          <li>Architected and shipped cross-platform <strong>POS</strong>, <strong>3PL warehouse</strong>, and <strong>operations</strong> suites across <strong>Flutter Web</strong> and mobile.</li>
+          <li>Enforced server-side <strong>RBAC</strong>, atomic inventory/financial ledgers, and security rules across <strong>Firebase</strong> and <strong>Supabase</strong> backends.</li>
+          <li>Engineered browser-direct <strong>WebUSB</strong> thermal printing, barcode workflows, and automated <strong>WhatsApp</strong> invoicing for retail operations.</li>
         </ul>
       </div>
 
@@ -279,6 +279,23 @@
     <section>
       <h2 class="section-heading">Featured Projects</h2>
 
+      <!-- Stocked -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Stocked — Multi-Merchant 3PL Warehouse &amp; Fulfillment System</span>
+          <span class="entry-date">2026</span>
+        </div>
+        <div class="entry-sub">
+          <span class="entry-subtitle">Flutter Web &amp; Cross-Platform Client · Dedicated NestJS / PostgreSQL / Prisma Backend</span>
+          <span>Full-Stack · 4 Roles</span>
+        </div>
+        <ul class="bullets">
+          <li>Stopped stock drift via a <strong>NestJS/PostgreSQL/Prisma</strong> immutable ledger (<strong>111</strong> triggers), idempotent writes, and stocktake write-freeze.</li>
+          <li>Built a <strong>Flutter (Cubit)</strong> client with per-unit serialized <strong>CODE128</strong> barcodes (<strong>4</strong> roles) &amp; self-service merchant portal (<strong>Excel</strong> order import).</li>
+          <li>Verified receiving, reserved-stock dispatch, and <strong>3-stage</strong> returns via <strong>419</strong> test suites (<strong>246</strong> Flutter, <strong>88</strong> E2E, <strong>46</strong> live <strong>PostgreSQL</strong>, <strong>39</strong> unit).</li>
+        </ul>
+      </div>
+
       <!-- Vaygoo -->
       <div class="entry">
         <div class="entry-header">
@@ -287,45 +304,47 @@
         </div>
         <div class="entry-links">
           <strong>Live Web:</strong> <a href="https://www.vaygoo.com" target="_blank">www.vaygoo.com</a> &nbsp;|&nbsp;
-          <strong>Google Play:</strong> <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank">Google Play Store</a>
+          <strong>Google Play:</strong> <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank">Google Play</a> &nbsp;|&nbsp;
+          <strong>App Store:</strong> <a href="https://apps.apple.com/app/id6826380839" target="_blank">App Store (iOS)</a>
         </div>
         <ul class="bullets">
-          <li>Published a production travel booking ecosystem featuring a mobile customer app and web management portal.</li>
-          <li>Integrated <strong>Supabase Realtime</strong> for live booking status, Google & Facebook OAuth, and <strong>Google Maps</strong> geolocation.</li>
-          <li>Collaborated in a remote engineering team adhering to <strong>GitFlow</strong>, pull-request reviews, and Clean Architecture with Cubit.</li>
+          <li>Shipped a production travel booking app to <strong>Google Play</strong> and the <strong>App Store</strong> alongside the live <strong>www.vaygoo.com</strong> web portal.</li>
+          <li>Integrated <strong>Supabase Realtime</strong> for live booking status, Google &amp; Facebook OAuth, and <strong>Google Maps</strong> geolocation.</li>
+          <li>Collaborated in a remote engineering team adhering to <strong>GitFlow</strong>, pull-request reviews, and <strong>Clean Architecture</strong> with <strong>Cubit</strong>.</li>
         </ul>
       </div>
 
-      <!-- Laundry SaaS Platform -->
+      <!-- Laundry System -->
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Laundry SaaS Platform — Multi-Tenant Management System</span>
+          <span class="entry-title">Laundry System — Operations, POS &amp; Car Wash Management Suite</span>
           <span class="entry-date">2026</span>
         </div>
         <div class="entry-sub">
-          <span class="entry-subtitle">Multi-Platform Ecosystem (Super Admin Web + Cashier Panel + Delivery Mobile App)</span>
-          <span>Production SaaS</span>
+          <span class="entry-subtitle">Flutter Web POS &amp; Admin · Android Field Driver App · Public Tracking · Cloud Firestore</span>
+          <span>Production · 25 Modules</span>
         </div>
         <ul class="bullets">
-          <li>Engineered a multi-tenant SaaS platform managing branch subscriptions, staff roles, and order fulfillment.</li>
-          <li>Built live order dispatching powered by <strong>Cloud Firestore Real-time Streams</strong> for instant cashier updates without reload.</li>
-          <li>Automated digital invoicing with instant, pre-formatted customer delivery receipts dispatched directly via WhatsApp.</li>
+          <li>Built a <strong>Flutter (Cubit)</strong> Web POS, <strong>Android</strong> driver app, and zero-PII tracking unifying laundry/car-wash orders &amp; <strong>WhatsApp</strong> billing.</li>
+          <li>Eliminated cashbox drift with an append-only minor-unit <strong>Firestore</strong> ledger, <strong>WebUSB (ESC/POS)</strong> &amp; <strong>QZ Tray (TSPL)</strong> printing, and payroll.</li>
+          <li>Enforced atomic multi-document invariants in <strong>34</strong> <strong>Firestore Security Rules</strong> modules, backed by <strong>404</strong> Dart and <strong>46</strong> emulator test suites.</li>
         </ul>
       </div>
 
-      <!-- Clean Code Laundry -->
+      <!-- Pay-Oil POS -->
       <div class="entry">
         <div class="entry-header">
-          <span class="entry-title">Clean Code Laundry — Commercial Astro Web Platform</span>
+          <span class="entry-title">Pay-Oil POS — Point of Sale &amp; Inventory System</span>
           <span class="entry-date">2026</span>
         </div>
-        <div class="entry-links">
-          <strong>Live Website:</strong> <a href="https://cleancode-laundry.com/" target="_blank">cleancode-laundry.com</a>
+        <div class="entry-sub">
+          <span class="entry-subtitle">Flutter Web POS for Automotive Oil Shops · BLoC / Cubit · GoRouter · Cloud Firestore (Spark)</span>
+          <span>9 Modules · 2 Roles</span>
         </div>
         <ul class="bullets">
-          <li>Designed and built a fast commercial web platform utilizing <strong>Astro Islands Architecture</strong> (Zero-JS by default).</li>
-          <li>Implemented an interactive client-side <strong>Carpet Price Calculator</strong> for real-time area (L × W) and discount validation.</li>
-          <li>Integrated automated WhatsApp lead generation and structured <strong>LocalBusiness Schema.org</strong> SEO markup.</li>
+          <li>Solved jerrycan/loose-liter sales from one milli-unit balance in a <strong>Flutter Web</strong> POS with <strong>BigInt</strong> weighted costing and supplier ledgers.</li>
+          <li>Accelerated checkout via <strong>Code128</strong> scans, <strong>F2–F10</strong> hotkeys, <strong>WebUSB (ESC/POS)</strong> 80mm receipts, shift handovers, &amp; vehicle logs.</li>
+          <li>Isolated wholesale costs on <strong>Firebase Spark</strong> via <strong>9</strong> <strong>Firestore Rules</strong> modules, verified by <strong>56</strong> Flutter and <strong>13</strong> adversarial emulator suites.</li>
         </ul>
       </div>
     </section>

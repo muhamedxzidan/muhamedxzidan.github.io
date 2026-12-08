@@ -934,15 +934,788 @@
         align-items: flex-start;
       }
     }
+
+    /* Sticky header */
+    html {
+      scroll-padding-top: 84px;
+    }
+
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      z-index: 60;
+      background: linear-gradient(90deg, var(--amber), var(--coral), var(--orchid));
+      transform: scaleX(0);
+      transform-origin: left center;
+    }
+
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(3, 0, 3, 0.55);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      transition: background-color 200ms ease, border-color 200ms ease;
+    }
+
+    .nav-wrap.is-scrolled {
+      background: rgba(13, 10, 13, 0.88);
+      border-bottom-color: var(--border-hover);
+    }
+
+    .nav {
+      height: 68px;
+    }
+
+    .brand {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .nav-link {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      padding: 0 2px;
+    }
+
+    .nav-cv {
+      padding: 0 14px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(104deg, var(--orchid) 0%, var(--coral) 50%, var(--amber) 100%);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .nav-cv:hover {
+      filter: brightness(1.08);
+    }
+
+    .nav-dropdown {
+      position: relative;
+    }
+
+    .projects-menu {
+      position: absolute;
+      top: calc(100% + 12px);
+      left: 50%;
+      width: 240px;
+      padding: 8px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      display: grid;
+      gap: 2px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translate(-50%, -6px);
+      transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+    }
+
+    .nav-dropdown.is-open .projects-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 0 12px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .menu-item:hover {
+      background: var(--surface-hover);
+      color: var(--ink);
+    }
+
+    .nav-end {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .menu-btn span {
+      width: 18px;
+      height: 1.75px;
+      border-radius: 2px;
+      background: var(--ink);
+      transition: transform 200ms ease;
+    }
+
+    .menu-btn[aria-expanded="true"] span:first-child {
+      transform: translateY(3.9px) rotate(45deg);
+    }
+
+    .menu-btn[aria-expanded="true"] span:last-child {
+      transform: translateY(-3.9px) rotate(-45deg);
+    }
+
+    /* Hero with portrait */
+    .hero {
+      min-height: 0;
+      padding-top: 0;
+      padding-bottom: 72px;
+    }
+
+    .hero-stage {
+      padding-top: 88px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 380px;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .hero-title {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      font-weight: 600;
+    }
+
+    .hero-title .display-word {
+      display: block;
+      align-self: flex-start;
+      margin-top: 0;
+      text-align: left;
+      font-size: clamp(42px, 6.4vw, 84px);
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      padding-bottom: 0.06em;
+      background-size: 200% 100%;
+    }
+
+    .hero-intro {
+      margin-top: 26px;
+      align-self: auto;
+      max-width: 520px;
+      text-align: left;
+      font-size: 17px;
+      line-height: 27px;
+    }
+
+    .hero-actions {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-btn {
+      height: 48px;
+      padding: 0 22px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: background-color 180ms ease, border-color 180ms ease, transform 150ms ease;
+    }
+
+    .hero-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-hover);
+    }
+
+    .hero-btn:active {
+      transform: scale(0.98);
+    }
+
+    .hero-btn-primary {
+      border: 0;
+      background: linear-gradient(104deg, var(--orchid) 0%, var(--coral) 50%, var(--amber) 100%);
+      background-size: 200% 100%;
+    }
+
+    .hero-btn-primary:hover {
+      background-position: 100% 0;
+    }
+
+    .portrait {
+      position: relative;
+      justify-self: end;
+      width: 100%;
+      max-width: 380px;
+    }
+
+    .portrait-frame {
+      position: relative;
+      padding: 3px;
+      border-radius: 28px;
+      overflow: hidden;
+      isolation: isolate;
+      box-shadow: 0 30px 80px rgba(217, 70, 239, 0.18), 0 24px 64px rgba(0, 0, 0, 0.65);
+    }
+
+    .portrait-frame::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      z-index: -1;
+      background: conic-gradient(var(--amber), var(--coral), var(--orchid), var(--violet), var(--amber));
+    }
+
+    .portrait-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 25px;
+    }
+
+    .portrait-chip {
+      position: absolute;
+      left: 50%;
+      bottom: -18px;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      height: 36px;
+      padding: 0 14px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero .cap-pills {
+      margin-top: 64px;
+    }
+
+    /* Hover polish */
+    .bento-cell {
+      transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+    }
+
+    .bento-cell:hover {
+      border-color: var(--border-hover);
+      background: var(--surface);
+      transform: translateY(-2px);
+    }
+
+    .project-band {
+      background-size: 200% 100%;
+    }
+
+    /* Project details */
+    .project-details {
+      margin: 14px 0 4px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--panel);
+      overflow: hidden;
+    }
+
+    .details-toggle {
+      list-style: none;
+      cursor: pointer;
+      min-height: 56px;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--surface);
+      transition: background-color 180ms ease;
+    }
+
+    .details-toggle::-webkit-details-marker {
+      display: none;
+    }
+
+    .details-toggle:hover {
+      background: var(--surface-hover);
+    }
+
+    .details-label {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .details-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--ink-3);
+    }
+
+    .details-chevron {
+      color: var(--ink-2);
+      transition: transform 220ms ease;
+    }
+
+    .project-details[open] .details-chevron {
+      transform: rotate(180deg);
+    }
+
+    .details-body {
+      padding: 20px 18px 22px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 26px;
+      border-top: 1px solid var(--border);
+    }
+
+    .details-head-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .details-heading {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+
+    .highlight-list {
+      margin-top: 12px;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+    }
+
+    .highlight-item {
+      position: relative;
+      padding: 12px 14px 12px 30px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 13.5px;
+      line-height: 19px;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .highlight-item::before {
+      content: "";
+      position: absolute;
+      left: 14px;
+      top: 18px;
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--amber), var(--orchid));
+    }
+
+    .gallery-nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    .gallery-btn {
+      width: 44px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 15px;
+      color: var(--ink-2);
+      transition: border-color 180ms ease, color 180ms ease;
+    }
+
+    .gallery-btn:hover {
+      border-color: var(--border-hover);
+      color: var(--ink);
+    }
+
+    .gallery-track {
+      margin-top: 12px;
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 10px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--border) transparent;
+    }
+
+    .shot {
+      flex: 0 0 auto;
+      width: min(460px, 82%);
+      scroll-snap-align: start;
+      min-width: 0;
+    }
+
+    .shot.is-phone {
+      width: 190px;
+    }
+
+    .shot-frame {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--address);
+      cursor: zoom-in;
+      transition: border-color 180ms ease;
+    }
+
+    .shot.is-phone .shot-frame {
+      aspect-ratio: 9 / 19;
+    }
+
+    .shot-frame:hover {
+      border-color: var(--border-hover);
+    }
+
+    .shot-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 400ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .shot-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .shot figcaption {
+      margin-top: 8px;
+      font-size: 12.5px;
+      line-height: 18px;
+      color: var(--ink-3);
+    }
+
+    .details-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .details-links .tech-pill {
+      height: 34px;
+      color: var(--ink);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      margin: auto;
+      max-width: min(1200px, 94vw);
+      max-height: 92vh;
+      padding: 14px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      color: var(--ink);
+    }
+
+    .lightbox::backdrop {
+      background: rgba(3, 0, 3, 0.86);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+
+    .lightbox img {
+      display: block;
+      max-width: 100%;
+      max-height: calc(92vh - 96px);
+      margin: 0 auto;
+      border-radius: 12px;
+    }
+
+    .lightbox-caption {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--ink-2);
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: rgba(13, 10, 13, 0.75);
+      border: 1px solid var(--border);
+      font-size: 22px;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    /* Motion */
+    @media (prefers-reduced-motion: no-preference) {
+      .anim-word-1 {
+        animation: word1In 700ms cubic-bezier(0.16, 1, 0.3, 1) both, gradientFlow 9s ease-in-out 1s infinite alternate;
+      }
+
+      .anim-word-2 {
+        animation: slideLeft 600ms cubic-bezier(0.16, 1, 0.3, 1) 260ms both, gradientFlow 9s ease-in-out 1.4s infinite alternate;
+      }
+
+      .anim-word-3 {
+        animation: slideRight 600ms cubic-bezier(0.16, 1, 0.3, 1) 380ms both, gradientFlow 9s ease-in-out 1.8s infinite alternate;
+      }
+
+      .hero-title .display-word {
+        letter-spacing: -0.035em;
+      }
+
+      @keyframes word1In {
+        from { opacity: 0; transform: translateY(24px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .anim-portrait {
+        animation: portraitIn 900ms cubic-bezier(0.16, 1, 0.3, 1) 200ms both;
+      }
+
+      .anim-portrait .portrait-frame {
+        animation: float 6s ease-in-out 1.2s infinite alternate;
+      }
+
+      .portrait-frame::before {
+        animation: spin 10s linear infinite;
+      }
+
+      .portrait-chip {
+        animation: chipIn 500ms cubic-bezier(0.16, 1, 0.3, 1) 900ms both;
+      }
+
+      .project-band {
+        animation: gradientFlow 12s ease-in-out infinite alternate;
+      }
+
+      .orb {
+        animation: float 5s ease-in-out infinite alternate;
+      }
+
+      .orb-item:nth-child(2n) .orb {
+        animation-delay: -2.5s;
+      }
+
+      .orb-item:nth-child(3n) .orb {
+        animation-delay: -1.2s;
+      }
+
+      .reveal-up {
+        transition-delay: var(--d, 0ms);
+      }
+
+      .project-details[open] .highlight-item,
+      .project-details[open] .shot {
+        animation: riseIn 500ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+
+      .project-details[open] .shot:nth-child(2) { animation-delay: 60ms; }
+      .project-details[open] .shot:nth-child(3) { animation-delay: 120ms; }
+      .project-details[open] .shot:nth-child(n + 4) { animation-delay: 180ms; }
+
+      @keyframes gradientFlow {
+        from { background-position: 0% 50%; }
+        to { background-position: 100% 50%; }
+      }
+
+      @keyframes portraitIn {
+        from { opacity: 0; transform: translateY(28px) scale(0.94); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+      }
+
+      @keyframes chipIn {
+        from { opacity: 0; transform: translate(-50%, 10px); }
+        to { opacity: 1; transform: translate(-50%, 0); }
+      }
+
+      @keyframes float {
+        from { transform: translateY(0); }
+        to { transform: translateY(-8px); }
+      }
+
+      @keyframes spin {
+        to { transform: rotate(1turn); }
+      }
+
+      @keyframes riseIn {
+        from { opacity: 0; transform: translateY(12px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    }
+
+    @media (max-width: 1100px) {
+      .hero-stage {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px 16px 18px;
+        background: rgba(13, 10, 13, 0.97);
+        border-bottom: 1px solid var(--border);
+        max-height: calc(100vh - 68px);
+        overflow-y: auto;
+      }
+
+      .nav-links.is-open {
+        display: flex;
+      }
+
+      .nav-link {
+        height: 44px;
+        justify-content: space-between;
+        width: 100%;
+      }
+
+      .nav-cv {
+        justify-content: center;
+        margin-top: 8px;
+      }
+
+      .projects-menu {
+        position: static;
+        width: auto;
+        padding: 0 0 4px 8px;
+        background: none;
+        border: 0;
+        box-shadow: none;
+        transform: none;
+        display: none;
+      }
+
+      .nav-dropdown.is-open .projects-menu {
+        display: grid;
+        transform: none;
+      }
+
+      .menu-btn {
+        display: inline-flex;
+      }
+
+      .hero-stage {
+        padding-top: 48px;
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .portrait {
+        order: -1;
+        justify-self: center;
+        max-width: 260px;
+      }
+
+      .hero .cap-pills {
+        margin-top: 48px;
+        justify-content: flex-start;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .status-pill {
+        display: none;
+      }
+
+      .hero-stage {
+        padding-top: 32px;
+      }
+
+      .hero-title .display-word {
+        font-size: clamp(38px, 11vw, 48px);
+      }
+
+      .hero-intro {
+        font-size: 16px;
+        line-height: 25px;
+      }
+
+      .hero-btn {
+        flex: 1;
+      }
+
+      .portrait {
+        max-width: 240px;
+      }
+
+      .details-toggle {
+        padding: 0 14px;
+      }
+
+      .details-count {
+        display: none;
+      }
+
+      .details-body {
+        padding: 16px 14px 18px;
+      }
+
+      .highlight-list {
+        grid-template-columns: 1fr;
+      }
+
+      .shot.is-phone {
+        width: 150px;
+      }
+    }
   </style>
 </head>
 <body>
 
-  <header class="hero">
-    <div class="nav-wrap">
-      <div class="container">
-        <nav class="nav" aria-label="Primary">
-          <a href="#" class="brand">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="nav-wrap" id="siteNav">
+    <div class="container">
+      <nav class="nav" aria-label="Primary">
+        <a href="#top" class="brand">
             <span class="brand-mark" aria-hidden="true">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
                 <polygon points="14 2 4 12 7 15 20 2 14 2"></polygon>
@@ -952,35 +1725,65 @@
             <span>Mohamed Zidan</span>
           </a>
 
-          <div class="nav-links">
-            <a href="#about" class="nav-link">About</a>
-            <a href="#projects" class="nav-link" id="projectsNavLink">
+        <div class="nav-links" id="navLinks">
+          <a href="#about" class="nav-link">About</a>
+          <div class="nav-dropdown">
+            <button type="button" class="nav-link" id="projectsNavLink" aria-expanded="false" aria-controls="projectsMenu">
               <span>Projects</span>
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="6 9 12 15 18 9"></polyline>
               </svg>
-            </a>
-            <a href="#contact" class="nav-link">Contact</a>
+            </button>
+            <div class="projects-menu" id="projectsMenu"><a href="#project-stocked" class="menu-item">Stocked</a><a href="#project-laundry-system" class="menu-item">Laundry System</a><a href="#project-pay-oil" class="menu-item">Pay-Oil POS</a><a href="#project-vaygoo" class="menu-item">Vaygoo</a><a href="#project-makhzani" class="menu-item">Makhzani</a><a href="#project-cleancode-laundry" class="menu-item">Clean Code Laundry</a><a href="#project-miss-safaa" class="menu-item">Miss Safaa</a><a href="#project-bookia" class="menu-item">Bookia Store</a></div>
           </div>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="Mohamed_Zidan_Flutter_Developer_CV.pdf" download class="nav-link nav-cv">Download CV</a>
+        </div>
 
-          <a href="#contact" class="status-pill anim-pills">
+        <div class="nav-end">
+          <a href="#contact" class="status-pill">
             <span class="status-dot" aria-hidden="true"></span>
             <span>Available for work</span>
           </a>
-        </nav>
-      </div>
+          <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+            <span></span><span></span>
+          </button>
+        </div>
+      </nav>
     </div>
+  </div>
 
+  <header class="hero" id="top">
     <div class="container">
       <div class="hero-stage">
-        <h1 class="display-word word-1 anim-word-1">Built for</h1>
-        <p class="hero-intro anim-intro">
-          I design and ship cross-platform Flutter applications for Android, iOS, Web, and Windows Desktop — from production POS and 3PL warehouse systems to consumer booking apps.
-        </p>
-        <div class="display-word word-2 anim-word-2" aria-hidden="true">Real Products,</div>
-        <div class="display-word word-3 anim-word-3" aria-hidden="true">Zero Templates.</div>
+        <div class="hero-copy">
+          <p class="hero-eyebrow anim-intro">Mohamed Zidan · Junior Flutter Developer · Suez, Egypt</p>
+          <h1 class="hero-title">
+            <span class="display-word word-1 anim-word-1">Built for</span>
+            <span class="display-word word-2 anim-word-2">Real Products,</span>
+            <span class="display-word word-3 anim-word-3">Zero Templates.</span>
+          </h1>
+          <p class="hero-intro anim-intro">
+            I design and ship cross-platform Flutter applications for Android, iOS, Web, and Windows Desktop — from production POS and 3PL warehouse systems to consumer booking apps.
+          </p>
+          <div class="hero-actions anim-pills">
+            <a href="#projects" class="hero-btn hero-btn-primary">View projects</a>
+            <a href="#contact" class="hero-btn">Get in touch</a>
+          </div>
+        </div>
 
-        <div class="cap-pills anim-pills">
+        <figure class="portrait anim-portrait">
+          <div class="portrait-frame">
+            <img src="assets/image/zidan_portrait.jpg" alt="Mohamed Zidan" width="640" height="640" fetchpriority="high" />
+          </div>
+          <figcaption class="portrait-chip">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Flutter · Android · iOS · Web · Windows</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="cap-pills anim-pills">
           <a href="#about" class="cap-pill">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
             <span>Clean Architecture</span>
@@ -998,7 +1801,6 @@
             <span>4-Platform Release</span>
           </a>
         </div>
-      </div>
     </div>
   </header>
 
@@ -1010,7 +1812,7 @@
           <h2 class="about-statement reveal-up">
             A junior Flutter developer focused on shipping maintainable, production-grade software across mobile, web, and desktop.
           </h2>
-          <div class="detail-grid">
+          <div class="detail-grid reveal-up" style="--d: 120ms">
             <div class="detail-item">
               <span class="detail-key">Location</span>
               <span class="detail-val">Suez, Egypt — Working Remotely</span>
@@ -1039,37 +1841,37 @@
         </div>
 
         <div class="integrations">
-          <div class="orb-item">
+          <div class="orb-item reveal-up" style="--d: 0ms">
             <div class="orb">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
             </div>
             <span class="orb-label">Flutter</span>
           </div>
-          <div class="orb-item">
+          <div class="orb-item reveal-up" style="--d: 80ms">
             <div class="orb">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
             </div>
             <span class="orb-label">Firebase</span>
           </div>
-          <div class="orb-item">
+          <div class="orb-item reveal-up" style="--d: 160ms">
             <div class="orb">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
             </div>
             <span class="orb-label">Supabase</span>
           </div>
-          <div class="orb-item">
+          <div class="orb-item reveal-up" style="--d: 240ms">
             <div class="orb">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
             </div>
             <span class="orb-label">BLoC</span>
           </div>
-          <div class="orb-item">
+          <div class="orb-item reveal-up" style="--d: 320ms">
             <div class="orb">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
             </div>
             <span class="orb-label">GetIt</span>
           </div>
-          <div class="orb-item">
+          <div class="orb-item reveal-up" style="--d: 400ms">
             <div class="orb">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
             </div>
@@ -1084,7 +1886,7 @@
       <div class="container" style="display: flex; flex-direction: column; gap: 28px;">
 
         <!-- Project 1: Stocked -->
-        <article class="project-panel" id="project-stocked">
+        <article class="project-panel reveal-up" id="project-stocked">
           <div class="project-band">
             <div>
               <h3 class="project-title">Stocked</h3>
@@ -1095,23 +1897,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Merchant Portal</div>
                 <div class="cell-caption">Excel (.xlsx) order uploads</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">CODE128 Barcodes</div>
                 <div class="cell-caption">Up to 1,000 labels per batch</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">3-Stage Returns</div>
                 <div class="cell-caption">Custody shelf → inspect → split</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Scoped Stocktakes</div>
                 <div class="cell-caption">Warehouse, merchant, row or shelf</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Role Scoping</div>
                 <div class="cell-caption">4 roles, merchant staff redaction</div>
               </div>
@@ -1148,10 +1950,34 @@
               <span class="tech-pill">Docker</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">5 screens · 11 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">Serialized Barcodes, Receiving &amp; Shipments</li><li class="highlight-item">3-Stage Returns &amp; Scoped Stocktakes</li><li class="highlight-item">Merchant Portal &amp; 4 Server-Enforced Roles</li><li class="highlight-item">Immutable Ledger via PostgreSQL Triggers</li><li class="highlight-item">Idempotency Keys &amp; SHA-256 Request Hashing</li><li class="highlight-item">Deterministic Row Locking &amp; Write-Freeze</li><li class="highlight-item">6-Stage Global Guard Pipeline</li><li class="highlight-item">Least-Privilege DB Role (Boot-Verified)</li><li class="highlight-item">XLSX Upload Defender &amp; Safe Media</li><li class="highlight-item">3-Tier Automated Test Pyramid (419 Suites)</li><li class="highlight-item">Hardened Docker/Caddy &amp; Encrypted Backups</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/stocked_dashboard.png" data-caption="Warehouse Balance Dashboard" aria-label="Enlarge: Warehouse Balance Dashboard"><img src="assets/image/stocked_dashboard.png" alt="Warehouse Balance Dashboard" loading="lazy" decoding="async" /></button><figcaption>Warehouse Balance Dashboard</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/stocked_receiving.png" data-caption="Goods Receiving Wizard" aria-label="Enlarge: Goods Receiving Wizard"><img src="assets/image/stocked_receiving.png" alt="Goods Receiving Wizard" loading="lazy" decoding="async" /></button><figcaption>Goods Receiving Wizard</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/stocked_stocktake.png" data-caption="Scoped Stocktake &amp; Write Freeze" aria-label="Enlarge: Scoped Stocktake &amp; Write Freeze"><img src="assets/image/stocked_stocktake.png" alt="Scoped Stocktake &amp; Write Freeze" loading="lazy" decoding="async" /></button><figcaption>Scoped Stocktake &amp; Write Freeze</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/stocked_merchant_portal.png" data-caption="Merchant Balance Portal" aria-label="Enlarge: Merchant Balance Portal"><img src="assets/image/stocked_merchant_portal.png" alt="Merchant Balance Portal" loading="lazy" decoding="async" /></button><figcaption>Merchant Balance Portal</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/stocked_merchant_orders.png" data-caption="Merchant Orders &amp; Bulk Upload" aria-label="Enlarge: Merchant Orders &amp; Bulk Upload"><img src="assets/image/stocked_merchant_orders.png" alt="Merchant Orders &amp; Bulk Upload" loading="lazy" decoding="async" /></button><figcaption>Merchant Orders &amp; Bulk Upload</figcaption></figure></div>
+              </div>
+              
+            </div>
+          </details>
         </article>
 
         <!-- Project 2: Laundry System -->
-        <article class="project-panel" id="project-laundry-system">
+        <article class="project-panel reveal-up" id="project-laundry-system">
           <div class="project-band">
             <div>
               <h3 class="project-title">Laundry System</h3>
@@ -1162,23 +1988,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Flutter Web POS + Admin</div>
                 <div class="cell-caption">Admin &amp; cashier web suite</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">Android Driver App</div>
                 <div class="cell-caption">Vehicle-number login, encrypted storage</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">Public Order Tracking</div>
                 <div class="cell-caption">Zero-PII public order status</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">WebUSB + QZ Tray</div>
                 <div class="cell-caption">ESC/POS &amp; TSPL thermal printing</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Append-Only Cashbox</div>
                 <div class="cell-caption">Append-only cashbox ledger</div>
               </div>
@@ -1215,10 +2041,34 @@
               <span class="tech-pill">QZ Tray</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">8 screens · 7 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">Intake, Pricing, Invoices &amp; Thermal Print</li><li class="highlight-item">Append-Only Cashbox &amp; Multi-Division</li><li class="highlight-item">Attendance, Payroll, Coupons &amp; Loyalty</li><li class="highlight-item">Driver App, Public Tracking &amp; Roles</li><li class="highlight-item">Modular Compiled Firestore Security Rules</li><li class="highlight-item">Atomic Transactions &amp; Zero-setState UI</li><li class="highlight-item">Multi-Layer Testing Coverage</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_orders.png" data-caption="Carpets &amp; Laundry Orders Board" aria-label="Enlarge: Carpets &amp; Laundry Orders Board"><img src="assets/image/laundry_system_orders.png" alt="Carpets &amp; Laundry Orders Board" loading="lazy" decoding="async" /></button><figcaption>Carpets &amp; Laundry Orders Board</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_new_order.png" data-caption="New Order &amp; Deposit Dialog" aria-label="Enlarge: New Order &amp; Deposit Dialog"><img src="assets/image/laundry_system_new_order.png" alt="New Order &amp; Deposit Dialog" loading="lazy" decoding="async" /></button><figcaption>New Order &amp; Deposit Dialog</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_car_queue.png" data-caption="Live Car Wash Queue" aria-label="Enlarge: Live Car Wash Queue"><img src="assets/image/laundry_system_car_queue.png" alt="Live Car Wash Queue" loading="lazy" decoding="async" /></button><figcaption>Live Car Wash Queue</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_car_intake.png" data-caption="Vehicle Intake &amp; Packages" aria-label="Enlarge: Vehicle Intake &amp; Packages"><img src="assets/image/laundry_system_car_intake.png" alt="Vehicle Intake &amp; Packages" loading="lazy" decoding="async" /></button><figcaption>Vehicle Intake &amp; Packages</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_reports.png" data-caption="Multi-Division Financial Reports" aria-label="Enlarge: Multi-Division Financial Reports"><img src="assets/image/laundry_system_reports.png" alt="Multi-Division Financial Reports" loading="lazy" decoding="async" /></button><figcaption>Multi-Division Financial Reports</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_whatsapp_templates.png" data-caption="WhatsApp Templates &amp; Tiers" aria-label="Enlarge: WhatsApp Templates &amp; Tiers"><img src="assets/image/laundry_system_whatsapp_templates.png" alt="WhatsApp Templates &amp; Tiers" loading="lazy" decoding="async" /></button><figcaption>WhatsApp Templates &amp; Tiers</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_users.png" data-caption="Cashiers &amp; Access Control" aria-label="Enlarge: Cashiers &amp; Access Control"><img src="assets/image/laundry_system_users.png" alt="Cashiers &amp; Access Control" loading="lazy" decoding="async" /></button><figcaption>Cashiers &amp; Access Control</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/laundry_system_workspace.png" data-caption="Full Admin Workspace" aria-label="Enlarge: Full Admin Workspace"><img src="assets/image/laundry_system_workspace.png" alt="Full Admin Workspace" loading="lazy" decoding="async" /></button><figcaption>Full Admin Workspace</figcaption></figure></div>
+              </div>
+              
+            </div>
+          </details>
         </article>
 
         <!-- Project 3: Pay-Oil POS -->
-        <article class="project-panel" id="project-pay-oil">
+        <article class="project-panel reveal-up" id="project-pay-oil">
           <div class="project-band">
             <div>
               <h3 class="project-title">Pay-Oil POS</h3>
@@ -1229,23 +2079,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Dual-Unit Sales</div>
                 <div class="cell-caption">Jerrycan + loose liter, one balance</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">Weighted Costing</div>
                 <div class="cell-caption">Milli-unit inventory valuation</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">Code128 Scanning</div>
                 <div class="cell-caption">Barcode-driven checkout</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Keyboard-First Hotkeys</div>
                 <div class="cell-caption">F2–F10 for the whole sale flow</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">WebUSB Printing</div>
                 <div class="cell-caption">80 mm ESC/POS receipts</div>
               </div>
@@ -1282,10 +2132,34 @@
               <span class="tech-pill">Hotkeys</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">5 screens · 3 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">Direct WebUSB 80mm Receipts &amp; 50×30 Labels</li><li class="highlight-item">Customer Vehicles &amp; Historical Profit Analytics</li><li class="highlight-item">Spark-First Engineering &amp; Adversarial Tests</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/payoil_pos.png" data-caption="Active Checkout &amp; Unit Picker" aria-label="Enlarge: Active Checkout &amp; Unit Picker"><img src="assets/image/payoil_pos.png" alt="Active Checkout &amp; Unit Picker" loading="lazy" decoding="async" /></button><figcaption>Active Checkout &amp; Unit Picker</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/payoil_pos_ready.png" data-caption="Cashier Ready &amp; Shift Cash" aria-label="Enlarge: Cashier Ready &amp; Shift Cash"><img src="assets/image/payoil_pos_ready.png" alt="Cashier Ready &amp; Shift Cash" loading="lazy" decoding="async" /></button><figcaption>Cashier Ready &amp; Shift Cash</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/payoil_inventory.png" data-caption="Inventory, Costing &amp; Labels" aria-label="Enlarge: Inventory, Costing &amp; Labels"><img src="assets/image/payoil_inventory.png" alt="Inventory, Costing &amp; Labels" loading="lazy" decoding="async" /></button><figcaption>Inventory, Costing &amp; Labels</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/payoil_receiving.png" data-caption="Goods Receiving &amp; Supplier Dues" aria-label="Enlarge: Goods Receiving &amp; Supplier Dues"><img src="assets/image/payoil_receiving.png" alt="Goods Receiving &amp; Supplier Dues" loading="lazy" decoding="async" /></button><figcaption>Goods Receiving &amp; Supplier Dues</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/payoil_reports.png" data-caption="Finance &amp; Profit Reports" aria-label="Enlarge: Finance &amp; Profit Reports"><img src="assets/image/payoil_reports.png" alt="Finance &amp; Profit Reports" loading="lazy" decoding="async" /></button><figcaption>Finance &amp; Profit Reports</figcaption></figure></div>
+              </div>
+              
+            </div>
+          </details>
         </article>
 
         <!-- Project 4: Vaygoo -->
-        <article class="project-panel" id="project-vaygoo">
+        <article class="project-panel reveal-up" id="project-vaygoo">
           <div class="project-band">
             <div>
               <h3 class="project-title">Vaygoo</h3>
@@ -1298,23 +2172,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Mobile + Web Portal</div>
                 <div class="cell-caption">One codebase, two surfaces</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">Real-Time Reservations</div>
                 <div class="cell-caption">Supabase Realtime sync</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">Google / Facebook OAuth</div>
                 <div class="cell-caption">Social sign-in</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Google Maps</div>
                 <div class="cell-caption">Geolocation for services</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Dual Store Published</div>
                 <div class="cell-caption">Google Play + App Store</div>
               </div>
@@ -1351,10 +2225,34 @@
               <span class="tech-pill">App Store</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">6 screens · 3 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">OAuth Authentication</li><li class="highlight-item">Layout, Cities &amp; Profile</li><li class="highlight-item">Database &amp; Supabase</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/vaygoo_web.png" data-caption="Vaygoo Web Portal" aria-label="Enlarge: Vaygoo Web Portal"><img src="assets/image/vaygoo_web.png" alt="Vaygoo Web Portal" loading="lazy" decoding="async" /></button><figcaption>Vaygoo Web Portal</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/vaygoo_login.png" data-caption="Social &amp; OTP Login" aria-label="Enlarge: Social &amp; OTP Login"><img src="assets/image/vaygoo_login.png" alt="Social &amp; OTP Login" loading="lazy" decoding="async" /></button><figcaption>Social &amp; OTP Login</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/vaygoo_client_home.png" data-caption="Client Home Screen" aria-label="Enlarge: Client Home Screen"><img src="assets/image/vaygoo_client_home.png" alt="Client Home Screen" loading="lazy" decoding="async" /></button><figcaption>Client Home Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/vaygoo_provider_home.png" data-caption="Provider Dashboard" aria-label="Enlarge: Provider Dashboard"><img src="assets/image/vaygoo_provider_home.png" alt="Provider Dashboard" loading="lazy" decoding="async" /></button><figcaption>Provider Dashboard</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/vaygoo_add_service.png" data-caption="Add Tourism Service" aria-label="Enlarge: Add Tourism Service"><img src="assets/image/vaygoo_add_service.png" alt="Add Tourism Service" loading="lazy" decoding="async" /></button><figcaption>Add Tourism Service</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/vaygoo_bookings.png" data-caption="Reservations &amp; Schedule" aria-label="Enlarge: Reservations &amp; Schedule"><img src="assets/image/vaygoo_bookings.png" alt="Reservations &amp; Schedule" loading="lazy" decoding="async" /></button><figcaption>Reservations &amp; Schedule</figcaption></figure></div>
+              </div>
+              <div class="details-links"><a class="tech-pill" href="https://www.vaygoo.com" target="_blank" rel="noopener noreferrer">Live site <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a><a class="tech-pill" href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank" rel="noopener noreferrer">Google Play <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a><a class="tech-pill" href="https://apps.apple.com/app/id6826380839" target="_blank" rel="noopener noreferrer">App Store <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div>
+            </div>
+          </details>
         </article>
 
         <!-- Project 5: Makhzani -->
-        <article class="project-panel" id="project-makhzani">
+        <article class="project-panel reveal-up" id="project-makhzani">
           <div class="project-band">
             <div>
               <h3 class="project-title">Makhzani</h3>
@@ -1363,23 +2261,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Multi-Platform ERP</div>
                 <div class="cell-caption">Windows desktop, web &amp; mobile</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">Stock Audit Flows</div>
                 <div class="cell-caption">Digital audits &amp; variance settlement</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">Supabase + GetIt</div>
                 <div class="cell-caption">Cloud data &amp; dependency injection</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Supplier Returns</div>
                 <div class="cell-caption">Return settlement cycle</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Offline Resilience</div>
                 <div class="cell-caption">Keeps working, syncs when back</div>
               </div>
@@ -1412,10 +2310,34 @@
               <span class="tech-pill">PDF / Excel / ESC-POS</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">5 screens · 3 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">Live Stock Pulse &amp; Balance</li><li class="highlight-item">Supplier Returns &amp; Settlement</li><li class="highlight-item">Stocktake Sessions &amp; Variance Matching</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/makhzani_dashboard_stock.png" data-caption="Stock Balance &amp; Alerts" aria-label="Enlarge: Stock Balance &amp; Alerts"><img src="assets/image/makhzani_dashboard_stock.png" alt="Stock Balance &amp; Alerts" loading="lazy" decoding="async" /></button><figcaption>Stock Balance &amp; Alerts</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/makhzani_add_item.png" data-caption="Add &amp; Code New Item" aria-label="Enlarge: Add &amp; Code New Item"><img src="assets/image/makhzani_add_item.png" alt="Add &amp; Code New Item" loading="lazy" decoding="async" /></button><figcaption>Add &amp; Code New Item</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/makhzani_returns_settlement.png" data-caption="Returns &amp; Settlement" aria-label="Enlarge: Returns &amp; Settlement"><img src="assets/image/makhzani_returns_settlement.png" alt="Returns &amp; Settlement" loading="lazy" decoding="async" /></button><figcaption>Returns &amp; Settlement</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/makhzani_movements_log.png" data-caption="Movement Audit Log" aria-label="Enlarge: Movement Audit Log"><img src="assets/image/makhzani_movements_log.png" alt="Movement Audit Log" loading="lazy" decoding="async" /></button><figcaption>Movement Audit Log</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/makhzani_audit_session.png" data-caption="Digital Stock Audit Session" aria-label="Enlarge: Digital Stock Audit Session"><img src="assets/image/makhzani_audit_session.png" alt="Digital Stock Audit Session" loading="lazy" decoding="async" /></button><figcaption>Digital Stock Audit Session</figcaption></figure></div>
+              </div>
+              
+            </div>
+          </details>
         </article>
 
         <!-- Project 6: Clean Code Laundry -->
-        <article class="project-panel" id="project-cleancode-laundry">
+        <article class="project-panel reveal-up" id="project-cleancode-laundry">
           <div class="project-band">
             <div>
               <h3 class="project-title">Clean Code Laundry</h3>
@@ -1424,23 +2346,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Astro Islands</div>
                 <div class="cell-caption">Static, fast, SEO-ready</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">WhatsApp Deep-Link Booking</div>
                 <div class="cell-caption">Pre-filled message per quote</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">m² Pricing Calculator</div>
                 <div class="cell-caption">Instant carpet &amp; upholstery quotes</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Arabic RTL Layout</div>
                 <div class="cell-caption">Native right-to-left reading</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Schema.org SEO</div>
                 <div class="cell-caption">LocalBusiness structured data</div>
               </div>
@@ -1472,10 +2394,34 @@
               <span class="tech-pill">Schema.org SEO</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">2 screens · 3 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">Astro Islands Architecture</li><li class="highlight-item">Interactive Carpet Calculator</li><li class="highlight-item">WhatsApp Lead Flow &amp; Bill Tracking</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/cleancode_laundry_home.png" data-caption="Hero &amp; Value Proposition" aria-label="Enlarge: Hero &amp; Value Proposition"><img src="assets/image/cleancode_laundry_home.png" alt="Hero &amp; Value Proposition" loading="lazy" decoding="async" /></button><figcaption>Hero &amp; Value Proposition</figcaption></figure><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/cleancode_laundry_services.png" data-caption="Services &amp; Dynamic Calculator" aria-label="Enlarge: Services &amp; Dynamic Calculator"><img src="assets/image/cleancode_laundry_services.png" alt="Services &amp; Dynamic Calculator" loading="lazy" decoding="async" /></button><figcaption>Services &amp; Dynamic Calculator</figcaption></figure></div>
+              </div>
+              <div class="details-links"><a class="tech-pill" href="https://cleancode-laundry.com/" target="_blank" rel="noopener noreferrer">Live site <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div>
+            </div>
+          </details>
         </article>
 
         <!-- Project 7: Miss Safaa -->
-        <article class="project-panel" id="project-miss-safaa">
+        <article class="project-panel reveal-up" id="project-miss-safaa">
           <div class="project-band">
             <div>
               <h3 class="project-title">Miss Safaa</h3>
@@ -1484,23 +2430,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Flutter Web</div>
                 <div class="cell-caption">Desktop &amp; mobile storefront</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">WhatsApp Ordering</div>
                 <div class="cell-caption">Direct order from any book</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">Dynamic SEO</div>
                 <div class="cell-caption">seo + meta_seo OpenGraph tags</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Firebase Hosting</div>
                 <div class="cell-caption">Fast global delivery</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Responsive RTL</div>
                 <div class="cell-caption">flutter_screenutil layout</div>
               </div>
@@ -1532,10 +2478,34 @@
               <span class="tech-pill">Firebase Hosting</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">1 screen · 3 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">Web SEO &amp; Social Meta</li><li class="highlight-item">Pixel-Perfect Responsive UI</li><li class="highlight-item">BLoC &amp; Visibility Motion</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot"><button type="button" class="shot-frame" data-full="assets/image/miss_safaa_web.png" data-caption="Miss Safaa Web Landing Page" aria-label="Enlarge: Miss Safaa Web Landing Page"><img src="assets/image/miss_safaa_web.png" alt="Miss Safaa Web Landing Page" loading="lazy" decoding="async" /></button><figcaption>Miss Safaa Web Landing Page</figcaption></figure></div>
+              </div>
+              <div class="details-links"><a class="tech-pill" href="https://miss-safaa.web.app/" target="_blank" rel="noopener noreferrer">Live site <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a></div>
+            </div>
+          </details>
         </article>
 
         <!-- Project 8: Bookia Store -->
-        <article class="project-panel" id="project-bookia">
+        <article class="project-panel reveal-up" id="project-bookia">
           <div class="project-band">
             <div>
               <h3 class="project-title">Bookia Store</h3>
@@ -1544,23 +2514,23 @@
           </div>
           <div class="project-body">
             <div class="bento-grid">
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 0ms">
                 <div class="cell-title">Clean Architecture</div>
                 <div class="cell-caption">Feature-first modular layers</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 70ms">
                 <div class="cell-title">8-Step OTP Auth</div>
                 <div class="cell-caption">Splash to OTP recovery</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 140ms">
                 <div class="cell-title">BLoC State</div>
                 <div class="cell-caption">Predictable cart &amp; auth flows</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 210ms">
                 <div class="cell-title">Wishlist &amp; Cart</div>
                 <div class="cell-caption">REST API cart &amp; wishlist</div>
               </div>
-              <div class="bento-cell">
+              <div class="bento-cell reveal-up" style="--d: 280ms">
                 <div class="cell-title">Secure Storage</div>
                 <div class="cell-caption">Encrypted session storage</div>
               </div>
@@ -1592,6 +2562,30 @@
               <span class="tech-pill">Dio REST API</span>
             </div>
           </div>
+
+          <details class="project-details">
+            <summary class="details-toggle">
+              <span class="details-label">Project details</span>
+              <span class="details-meta"><span class="details-count">11 screens · 3 highlights</span><svg class="details-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </summary>
+            <div class="details-body">
+              <div class="details-block">
+                <h4 class="details-heading">Highlights</h4>
+                <ul class="highlight-list"><li class="highlight-item">REST APIs Integration</li><li class="highlight-item">Secure Storage &amp; Caching</li><li class="highlight-item">Premium UX &amp; Animations</li></ul>
+              </div>
+              <div class="details-block">
+                <div class="details-head-row">
+                  <h4 class="details-heading">Screens</h4>
+                  <div class="gallery-nav">
+                    <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screen">&larr;</button>
+                    <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screen">&rarr;</button>
+                  </div>
+                </div>
+                <div class="gallery-track" tabindex="0" aria-label="Screens"><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step1_splash.png" data-caption="Splash Screen" aria-label="Enlarge: Splash Screen"><img src="assets/image/bookia_step1_splash.png" alt="Splash Screen" loading="lazy" decoding="async" /></button><figcaption>Splash Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step2_welcome.png" data-caption="Welcome Screen" aria-label="Enlarge: Welcome Screen"><img src="assets/image/bookia_step2_welcome.png" alt="Welcome Screen" loading="lazy" decoding="async" /></button><figcaption>Welcome Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step3_login.png" data-caption="Login Screen" aria-label="Enlarge: Login Screen"><img src="assets/image/bookia_step3_login.png" alt="Login Screen" loading="lazy" decoding="async" /></button><figcaption>Login Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step4_register.png" data-caption="Register Screen" aria-label="Enlarge: Register Screen"><img src="assets/image/bookia_step4_register.png" alt="Register Screen" loading="lazy" decoding="async" /></button><figcaption>Register Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step5_forgot.png" data-caption="Forgot Password" aria-label="Enlarge: Forgot Password"><img src="assets/image/bookia_step5_forgot.png" alt="Forgot Password" loading="lazy" decoding="async" /></button><figcaption>Forgot Password</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step6_otp.png" data-caption="OTP Verification" aria-label="Enlarge: OTP Verification"><img src="assets/image/bookia_step6_otp.png" alt="OTP Verification" loading="lazy" decoding="async" /></button><figcaption>OTP Verification</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step7_reset.png" data-caption="Create New Password" aria-label="Enlarge: Create New Password"><img src="assets/image/bookia_step7_reset.png" alt="Create New Password" loading="lazy" decoding="async" /></button><figcaption>Create New Password</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_step8_changed.png" data-caption="Password Changed" aria-label="Enlarge: Password Changed"><img src="assets/image/bookia_step8_changed.png" alt="Password Changed" loading="lazy" decoding="async" /></button><figcaption>Password Changed</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_home.png" data-caption="Bookstore Home Screen" aria-label="Enlarge: Bookstore Home Screen"><img src="assets/image/bookia_home.png" alt="Bookstore Home Screen" loading="lazy" decoding="async" /></button><figcaption>Bookstore Home Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_wishlist.png" data-caption="Wishlist Screen" aria-label="Enlarge: Wishlist Screen"><img src="assets/image/bookia_wishlist.png" alt="Wishlist Screen" loading="lazy" decoding="async" /></button><figcaption>Wishlist Screen</figcaption></figure><figure class="shot is-phone"><button type="button" class="shot-frame" data-full="assets/image/bookia_cart.png" data-caption="Cart Screen" aria-label="Enlarge: Cart Screen"><img src="assets/image/bookia_cart.png" alt="Cart Screen" loading="lazy" decoding="async" /></button><figcaption>Cart Screen</figcaption></figure></div>
+              </div>
+              
+            </div>
+          </details>
         </article>
 
       </div>
@@ -1600,7 +2594,7 @@
     <!-- Featured In -->
     <section class="featured-section">
       <div class="container">
-        <div class="featured-grid">
+        <div class="featured-grid reveal-up">
           <div>
             <div class="featured-mark">Google Play</div>
             <div class="featured-caption">Vaygoo live on Play Store</div>
@@ -1620,12 +2614,12 @@
     <!-- Contact -->
     <section id="contact" class="contact-section">
       <div class="container">
-        <h2 class="contact-heading">
+        <h2 class="contact-heading reveal-up">
           Let's build something<br />worth shipping.
         </h2>
 
         <div class="contact-tiles">
-          <a href="mailto:mohamed.zidanx99@gmail.com" class="contact-tile">
+          <a href="mailto:mohamed.zidanx99@gmail.com" class="contact-tile reveal-up" style="--d: 0ms">
             <div class="contact-tile-left">
               <span class="contact-icon" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
@@ -1635,7 +2629,7 @@
             <span class="contact-arrow" aria-hidden="true">→</span>
           </a>
 
-          <a href="https://wa.me/201210560229" target="_blank" rel="noopener noreferrer" class="contact-tile">
+          <a href="https://wa.me/201210560229" target="_blank" rel="noopener noreferrer" class="contact-tile reveal-up" style="--d: 90ms">
             <div class="contact-tile-left">
               <span class="contact-icon" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -1645,7 +2639,7 @@
             <span class="contact-arrow" aria-hidden="true">→</span>
           </a>
 
-          <a href="Mohamed_Zidan_Flutter_Developer_CV.pdf" download class="contact-tile">
+          <a href="Mohamed_Zidan_Flutter_Developer_CV.pdf" download class="contact-tile reveal-up" style="--d: 180ms">
             <div class="contact-tile-left">
               <span class="contact-icon" aria-hidden="true">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><polyline points="9 15 12 18 15 15"></polyline></svg>
@@ -1657,7 +2651,7 @@
         </div>
 
         <div class="closing-wrap">
-          <div class="closing-banner">
+          <div class="closing-banner reveal-up">
             <p class="closing-text">
               Open for freelance, contract, and full-time Flutter roles — remote, worldwide.
             </p>
@@ -1671,34 +2665,173 @@
     </section>
   </main>
 
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img id="lightboxImg" alt="" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </dialog>
+
   <script>
     (function () {
-      try {
-        var navProjects = document.getElementById('projectsNavLink');
-        if (navProjects) {
-          navProjects.addEventListener('click', function () {
-            navProjects.classList.toggle('open');
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function initReveal() {
+        var targets = document.querySelectorAll('.reveal-up, .reveal-window');
+        if (!('IntersectionObserver' in window)) {
+          targets.forEach(function (el) { el.classList.add('is-visible'); });
+          return;
+        }
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
           });
+        }, { threshold: 0.08 });
+        targets.forEach(function (el) { revealObserver.observe(el); });
+      }
+
+      function initHeader() {
+        var nav = document.getElementById('siteNav');
+        var progress = document.querySelector('.scroll-progress');
+        var ticking = false;
+        function update() {
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          var ratio = max > 0 ? window.scrollY / max : 0;
+          nav.classList.toggle('is-scrolled', window.scrollY > 8);
+          progress.style.transform = 'scaleX(' + ratio + ')';
+          ticking = false;
+        }
+        window.addEventListener('scroll', function () {
+          if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(update);
+          }
+        }, { passive: true });
+        update();
+      }
+
+      function initMenus() {
+        var menuBtn = document.getElementById('menuBtn');
+        var navLinks = document.getElementById('navLinks');
+        var projectsBtn = document.getElementById('projectsNavLink');
+        var dropdown = projectsBtn.parentElement;
+
+        function setDropdown(open) {
+          dropdown.classList.toggle('is-open', open);
+          projectsBtn.classList.toggle('open', open);
+          projectsBtn.setAttribute('aria-expanded', String(open));
         }
 
-        if ('IntersectionObserver' in window) {
-          var observer = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                observer.unobserve(entry.target);
-              }
-            });
-          }, { threshold: 0.08 });
+        function setMenu(open) {
+          navLinks.classList.toggle('is-open', open);
+          menuBtn.setAttribute('aria-expanded', String(open));
+          menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+          if (!open) setDropdown(false);
+        }
 
-          document.querySelectorAll('.reveal-up, .reveal-window').forEach(function (el) {
-            observer.observe(el);
-          });
+        projectsBtn.addEventListener('click', function (event) {
+          event.stopPropagation();
+          setDropdown(!dropdown.classList.contains('is-open'));
+        });
+
+        menuBtn.addEventListener('click', function (event) {
+          event.stopPropagation();
+          setMenu(!navLinks.classList.contains('is-open'));
+        });
+
+        navLinks.addEventListener('click', function (event) {
+          if (event.target.closest('a')) setMenu(false);
+        });
+
+        document.addEventListener('click', function (event) {
+          if (!event.target.closest('#siteNav')) setMenu(false);
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape') setMenu(false);
+        });
+      }
+
+      function animateDetails(details, open) {
+        var body = details.querySelector('.details-body');
+        if (reduceMotion || !body.animate) {
+          details.open = open;
+          return;
+        }
+        if (open) {
+          details.open = true;
+          var target = body.offsetHeight;
+          body.animate([{ height: '0px', opacity: 0 }, { height: target + 'px', opacity: 1 }],
+            { duration: 420, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' });
         } else {
-          document.querySelectorAll('.reveal-up, .reveal-window').forEach(function (el) {
-            el.classList.add('is-visible');
-          });
+          var start = body.offsetHeight;
+          var closing = body.animate([{ height: start + 'px', opacity: 1 }, { height: '0px', opacity: 0 }],
+            { duration: 280, easing: 'ease' });
+          closing.onfinish = function () { details.open = false; };
         }
+      }
+
+      function initDetails() {
+        document.querySelectorAll('.project-details').forEach(function (details) {
+          details.querySelector('.details-toggle').addEventListener('click', function (event) {
+            event.preventDefault();
+            animateDetails(details, !details.open);
+          });
+
+          var track = details.querySelector('.gallery-track');
+          details.querySelectorAll('.gallery-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var step = Number(btn.getAttribute('data-dir')) * track.clientWidth * 0.8;
+              track.scrollBy({ left: step, behavior: reduceMotion ? 'auto' : 'smooth' });
+            });
+          });
+          track.addEventListener('keydown', function (event) {
+            if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+            event.preventDefault();
+            var dir = event.key === 'ArrowRight' ? 1 : -1;
+            track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduceMotion ? 'auto' : 'smooth' });
+          });
+        });
+      }
+
+      function initLightbox() {
+        var dialog = document.getElementById('lightbox');
+        var img = document.getElementById('lightboxImg');
+        var caption = document.getElementById('lightboxCaption');
+        if (!dialog.showModal) return;
+
+        document.querySelectorAll('.shot-frame').forEach(function (frame) {
+          frame.addEventListener('click', function () {
+            img.src = frame.getAttribute('data-full');
+            img.alt = frame.getAttribute('data-caption');
+            caption.textContent = frame.getAttribute('data-caption');
+            dialog.showModal();
+          });
+        });
+
+        document.getElementById('lightboxClose').addEventListener('click', function () {
+          dialog.close();
+        });
+        dialog.addEventListener('click', function (event) {
+          if (event.target === dialog) dialog.close();
+        });
+      }
+
+      function openFromHash() {
+        var target = window.location.hash && document.getElementById(window.location.hash.slice(1));
+        if (!target) return;
+        if (target.classList.contains('reveal-up')) target.classList.add('is-visible');
+      }
+
+      try {
+        initReveal();
+        initHeader();
+        initMenus();
+        initDetails();
+        initLightbox();
+        openFromHash();
       } catch (e) {
         document.querySelectorAll('.reveal-up, .reveal-window').forEach(function (el) {
           el.classList.add('is-visible');

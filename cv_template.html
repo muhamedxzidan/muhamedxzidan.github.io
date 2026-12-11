@@ -1,387 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Zidan — Junior Flutter Developer CV</title>
-<style>
-  @page {
-    size: A4;
-    margin: 8mm 12mm 8mm 12mm;
-  }
-  
-  *, *::before, *::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  body {
-    font-family: Arial, Helvetica, "Segoe UI", Roboto, sans-serif;
-    color: #1a202c;
-    background: #ffffff;
-    font-size: 9pt;
-    line-height: 1.36;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-    text-rendering: optimizeLegibility;
-  }
-
-  a {
-    color: #1d4ed8;
-    text-decoration: none;
-  }
-
-  a:hover {
-    text-decoration: underline;
-  }
-
-  /* HEADER */
-  header {
-    text-align: center;
-    border-bottom: 1.5px solid #0f172a;
-    padding-bottom: 5px;
-    margin-bottom: 6px;
-  }
-
-  h1.name {
-    font-size: 19pt;
-    font-weight: 700;
-    color: #0f172a;
-    line-height: 1.1;
-    margin-bottom: 3px;
-    letter-spacing: 0.5px;
-  }
-
-  .role-title {
-    font-size: 10.5pt;
-    font-weight: 600;
-    color: #1d4ed8;
-    margin-bottom: 4px;
-  }
-
-  .contact-bar {
-    font-size: 8.6pt;
-    color: #475569;
-    line-height: 1.35;
-  }
-
-  .contact-sep {
-    color: #94a3b8;
-    padding: 0 5px;
-  }
-
-  /* SECTIONS */
-  section {
-    margin-bottom: 6.5px;
-  }
-
-  h2.section-heading {
-    font-size: 9.8pt;
-    font-weight: 700;
-    color: #0f172a;
-    border-bottom: 1px solid #cbd5e1;
-    padding-bottom: 1.5px;
-    margin-bottom: 4px;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-  }
-
-  .summary-text {
-    font-size: 8.8pt;
-    color: #334155;
-    line-height: 1.35;
-    text-align: left;
-  }
-
-  /* SKILLS */
-  .skills-list {
-    display: block;
-  }
-
-  .skill-item {
-    font-size: 8.7pt;
-    color: #334155;
-    line-height: 1.33;
-    margin-bottom: 1.5px;
-  }
-
-  .skill-item strong {
-    color: #0f172a;
-    font-weight: 700;
-  }
-
-  /* EXPERIENCE & PROJECT ITEMS */
-  .entry {
-    margin-bottom: 5px;
-    page-break-inside: avoid;
-    break-inside: avoid;
-  }
-
-  .entry:last-child {
-    margin-bottom: 0;
-  }
-
-  .entry-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    font-size: 9.3pt;
-  }
-
-  .entry-title {
-    font-weight: 700;
-    color: #0f172a;
-  }
-
-  .entry-date {
-    font-size: 8.6pt;
-    font-weight: 600;
-    color: #475569;
-    white-space: nowrap;
-    text-align: right;
-  }
-
-  .entry-sub {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 8.5pt;
-    color: #475569;
-    margin-bottom: 2px;
-  }
-
-  .entry-subtitle {
-    font-style: italic;
-    font-weight: 500;
-    color: #334155;
-  }
-
-  .entry-links {
-    font-size: 8.4pt;
-    color: #1d4ed8;
-    margin-bottom: 2px;
-  }
-
-  .entry-links a {
-    font-weight: 500;
-  }
-
-  /* BULLETS */
-  ul.bullets {
-    margin-left: 16px;
-    list-style-type: disc;
-  }
-
-  ul.bullets li {
-    font-size: 8.6pt;
-    color: #334155;
-    line-height: 1.32;
-    margin-bottom: 1px;
-    text-align: left;
-  }
-
-  ul.bullets li strong {
-    color: #0f172a;
-    font-weight: 600;
-  }
-
-  /* PRINT OPTIMIZATION */
-  @media print {
-    body {
-      background: none;
-    }
-    .entry {
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Zidan - Flutter Developer CV</title>
+  <style>
+    @page { size: A4; margin: 15mm 17mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font: 10.4pt/1.46 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1c2738; font-variant-ligatures: none; }
+    a { color: inherit; text-decoration: none; }
+    h1 { font-size: 25pt; line-height: 1.1; letter-spacing: -0.02em; color: #0e1b2e; }
+    .role { font-size: 13pt; font-weight: 700; color: #0a4bd6; margin: 1mm 0 2mm; }
+    .contact { font-size: 9.8pt; }
+    section { margin-top: 5.2mm; }
+    h2 { font-size: 13pt; color: #0a4bd6; border-bottom: 0.3mm solid #c6d0de; padding-bottom: 1mm; margin-bottom: 2.2mm; break-after: avoid; }
+    h3 { font-size: 11.2pt; color: #0e1b2e; }
+    h3 span { font-weight: 400; color: #45546b; }
+    article { break-inside: avoid; }
+    article + article { margin-top: 3.4mm; }
+    .meta { color: #45546b; margin-bottom: 1mm; }
+    ul { padding-left: 4.5mm; }
+    li { margin-bottom: 0.8mm; }
+    li::marker { color: #0a4bd6; }
+    @media screen { body { max-width: 176mm; margin: 15mm auto; } }
+  </style>
 </head>
 <body>
-
-  <!-- HEADER -->
-  <header>
-    <h1 class="name">MOHAMED ZIDAN</h1>
-    <div class="role-title">Junior Flutter Developer</div>
-    <div class="contact-bar">
-      <span>mohamed.zidanx99@gmail.com</span>
-      <span class="contact-sep">•</span>
-      <span>+20 121 056 0229</span>
-      <span class="contact-sep">•</span>
-      <span>Suez, Egypt</span>
-      <span class="contact-sep">•</span>
-      <span><a href="https://linkedin.com/in/mohamedxzidan" target="_blank">linkedin.com/in/mohamedxzidan</a></span>
-      <span class="contact-sep">•</span>
-      <span><a href="https://github.com/muhamedxzidan" target="_blank">github.com/muhamedxzidan</a></span>
-      <span class="contact-sep">•</span>
-      <span><a href="https://muhamedxzidan.github.io/" target="_blank">muhamedxzidan.github.io</a></span>
-    </div>
-  </header>
-
-  <main>
-    <!-- PROFESSIONAL SUMMARY -->
-    <section>
-      <h2 class="section-heading">Professional Summary</h2>
-      <p class="summary-text">
-        <strong>Junior Flutter Developer</strong> shipping cross-platform apps for <strong>Android/iOS</strong>, <strong>Web</strong>, and <strong>Windows</strong>, including <strong>POS</strong>, <strong>3PL warehouse</strong>, and <strong>operations</strong> suites. Proficient in <strong>Clean Architecture (MVVM)</strong>, <strong>BLoC/Cubit</strong>, and <strong>Firebase / Supabase</strong>, with production releases on the <strong>App Store</strong>, <strong>Google Play</strong>, and cloud hosting.
-      </p>
-    </section>
-
-    <!-- TECHNICAL SKILLS -->
-    <section>
-      <h2 class="section-heading">Technical Skills</h2>
-      <div class="skills-list">
-        <p class="skill-item"><strong>Languages & Frameworks:</strong> Dart, Flutter (Android, iOS, Web, Windows Desktop), OOP, SOLID Principles.</p>
-        <p class="skill-item"><strong>Architecture & State Management:</strong> Clean Architecture (MVVM), Feature-First Modular Design, BLoC / Cubit, Repository Pattern, Dependency Injection (GetIt).</p>
-        <p class="skill-item"><strong>Backend, Cloud & Databases:</strong> Firebase (Cloud Firestore Streams, Authentication, Hosting, Storage), Supabase (Realtime, Auth), Isar, Hive, SQLite.</p>
-        <p class="skill-item"><strong>Networking, DevOps & Tools:</strong> RESTful APIs, Dio, Git / GitHub (GitFlow, PRs), Postman, Google Play Console, CI/CD, AI-assisted engineering.</p>
-      </div>
-    </section>
-
-    <!-- WORK EXPERIENCE -->
-    <section>
-      <h2 class="section-heading">Work Experience</h2>
-      
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Freelance Flutter Developer — Self-Employed</span>
-          <span class="entry-date">2026 – Present</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Cross-Platform Software Engineering & Deployment</span>
-          <span>Remote · Suez, Egypt</span>
-        </div>
-        <ul class="bullets">
-          <li>Architected and shipped cross-platform <strong>POS</strong>, <strong>3PL warehouse</strong>, and <strong>operations</strong> suites across <strong>Flutter Web</strong> and mobile.</li>
-          <li>Enforced server-side <strong>RBAC</strong>, atomic inventory/financial ledgers, and security rules across <strong>Firebase</strong> and <strong>Supabase</strong> backends.</li>
-          <li>Engineered browser-direct <strong>WebUSB</strong> thermal printing, barcode workflows, and automated <strong>WhatsApp</strong> invoicing for retail operations.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Flutter Developer Trainee — EraaSoft</span>
-          <span class="entry-date">11/2025 – 04/2026</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Professional Software Development Track</span>
-          <span>Remote · Cairo, Egypt</span>
-        </div>
-        <ul class="bullets">
-          <li>Built production-standard Flutter applications applying <strong>MVVM Clean Architecture</strong> and <strong>BLoC/Cubit</strong> state management.</li>
-          <li>Engineered resilient REST API integration pipelines with Dio, JWT token refresh interceptors, and offline caching.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- FEATURED PROJECTS -->
-    <section>
-      <h2 class="section-heading">Featured Projects</h2>
-
-      <!-- Stocked -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Stocked — Multi-Merchant 3PL Warehouse &amp; Fulfillment System</span>
-          <span class="entry-date">2026</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Flutter Web &amp; Cross-Platform Client · Dedicated NestJS / PostgreSQL / Prisma Backend</span>
-          <span>Full-Stack · 4 Roles</span>
-        </div>
-        <ul class="bullets">
-          <li>Stopped stock drift via a <strong>NestJS/PostgreSQL/Prisma</strong> immutable ledger (<strong>111</strong> triggers), idempotent writes, and stocktake write-freeze.</li>
-          <li>Built a <strong>Flutter (Cubit)</strong> client with per-unit serialized <strong>CODE128</strong> barcodes (<strong>4</strong> roles) &amp; self-service merchant portal (<strong>Excel</strong> order import).</li>
-          <li>Verified receiving, reserved-stock dispatch, and <strong>3-stage</strong> returns via <strong>419</strong> test suites (<strong>246</strong> Flutter, <strong>88</strong> E2E, <strong>46</strong> live <strong>PostgreSQL</strong>, <strong>39</strong> unit).</li>
-        </ul>
-      </div>
-
-      <!-- Vaygoo -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Vaygoo — On-Demand Tourism Booking Ecosystem</span>
-          <span class="entry-date">2026 – Present</span>
-        </div>
-        <div class="entry-links">
-          <strong>Live Web:</strong> <a href="https://www.vaygoo.com" target="_blank">www.vaygoo.com</a> &nbsp;|&nbsp;
-          <strong>Google Play:</strong> <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel" target="_blank">Google Play</a> &nbsp;|&nbsp;
-          <strong>App Store:</strong> <a href="https://apps.apple.com/app/id6826380839" target="_blank">App Store (iOS)</a>
-        </div>
-        <ul class="bullets">
-          <li>Shipped a production travel booking app to <strong>Google Play</strong> and the <strong>App Store</strong> alongside the live <strong>www.vaygoo.com</strong> web portal.</li>
-          <li>Integrated <strong>Supabase Realtime</strong> for live booking status, Google &amp; Facebook OAuth, and <strong>Google Maps</strong> geolocation.</li>
-          <li>Collaborated in a remote engineering team adhering to <strong>GitFlow</strong>, pull-request reviews, and <strong>Clean Architecture</strong> with <strong>Cubit</strong>.</li>
-        </ul>
-      </div>
-
-      <!-- Laundry System -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Laundry System — Operations, POS &amp; Car Wash Management Suite</span>
-          <span class="entry-date">2026</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Flutter Web POS &amp; Admin · Android Field Driver App · Public Tracking · Cloud Firestore</span>
-          <span>Production · 25 Modules</span>
-        </div>
-        <ul class="bullets">
-          <li>Built a <strong>Flutter (Cubit)</strong> Web POS, <strong>Android</strong> driver app, and zero-PII tracking unifying laundry/car-wash orders &amp; <strong>WhatsApp</strong> billing.</li>
-          <li>Eliminated cashbox drift with an append-only minor-unit <strong>Firestore</strong> ledger, <strong>WebUSB (ESC/POS)</strong> &amp; <strong>QZ Tray (TSPL)</strong> printing, and payroll.</li>
-          <li>Enforced atomic multi-document invariants in <strong>34</strong> <strong>Firestore Security Rules</strong> modules, backed by <strong>404</strong> Dart and <strong>46</strong> emulator test suites.</li>
-        </ul>
-      </div>
-
-      <!-- Pay-Oil POS -->
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Pay-Oil POS — Point of Sale &amp; Inventory System</span>
-          <span class="entry-date">2026</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Flutter Web POS for Automotive Oil Shops · BLoC / Cubit · GoRouter · Cloud Firestore (Spark)</span>
-          <span>9 Modules · 2 Roles</span>
-        </div>
-        <ul class="bullets">
-          <li>Solved jerrycan/loose-liter sales from one milli-unit balance in a <strong>Flutter Web</strong> POS with <strong>BigInt</strong> weighted costing and supplier ledgers.</li>
-          <li>Accelerated checkout via <strong>Code128</strong> scans, <strong>F2–F10</strong> hotkeys, <strong>WebUSB (ESC/POS)</strong> 80mm receipts, shift handovers, &amp; vehicle logs.</li>
-          <li>Isolated wholesale costs on <strong>Firebase Spark</strong> via <strong>9</strong> <strong>Firestore Rules</strong> modules, verified by <strong>56</strong> Flutter and <strong>13</strong> adversarial emulator suites.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- EDUCATION & CERTIFICATIONS -->
-    <section>
-      <h2 class="section-heading">Education & Certifications</h2>
-      
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Flutter Developer Diploma — EraaSoft</span>
-          <span class="entry-date">11/2025 – 04/2026</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Comprehensive Cross-Platform Software Engineering Track</span>
-          <span>Remote · Cairo, Egypt</span>
-        </div>
-        <ul class="bullets">
-          <li>Completed intensive engineering coursework covering Dart, OOP, Clean Architecture (MVVM), BLoC/Cubit, REST APIs, and Firebase.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <span class="entry-title">Code Smarter With AI — Professional Certificate</span>
-          <span class="entry-date">08/2026</span>
-        </div>
-        <div class="entry-sub">
-          <span class="entry-subtitle">Instructor: Eng. Usama Elgendy · Software Engineer</span>
-          <span>18 Training Hours</span>
-        </div>
-        <ul class="bullets">
-          <li>Trained on modern AI-assisted workflows: prompt engineering, automated debugging, and architectural code refactoring.</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
+<header><h1>Mohamed Zidan</h1>
+<p class="role">Flutter Developer</p>
+<p class="contact">Suez, Egypt · Remote, UTC+2 · Open to full-time or contract</p>
+<p class="contact"><a href="mailto:mohamed.zidanx99@gmail.com">mohamed.zidanx99@gmail.com</a> · <a href="tel:+201210560229">+20 121 056 0229</a> · <a href="https://www.linkedin.com/in/mohamedxzidan/">linkedin.com/in/mohamedxzidan</a><br><a href="https://github.com/muhamedxzidan">github.com/muhamedxzidan</a> · Portfolio: <a href="https://muhamedxzidan.github.io/">muhamedxzidan.github.io</a></p>
+</header>
+<section><h2>Professional summary</h2>
+<p>Flutter developer building and shipping cross-platform apps for Android, iOS, Web and Windows desktop. My systems run in production for real clients: a laundry operations suite used by about 35 businesses, a 3PL warehouse platform used by 2 companies, and a tourism booking app live on Google Play and the App Store with online payments. I work with Clean Architecture (MVVM), BLoC/Cubit, Firebase and Supabase, and back my projects with automated tests.</p>
+</section>
+<section><h2>Technical skills</h2>
+<ul>
+<li><strong>Languages and frameworks:</strong> Dart, Flutter (Android, iOS, Web, Windows Desktop), OOP, SOLID principles</li>
+<li><strong>Architecture and state management:</strong> Clean Architecture (MVVM), feature-first modular design, BLoC/Cubit, Repository pattern, dependency injection (GetIt)</li>
+<li><strong>Backend, cloud and databases:</strong> Firebase (Cloud Firestore streams, Authentication, Hosting, Storage, Security Rules), Supabase (Realtime, Auth), Isar, Hive, SQLite</li>
+<li><strong>Testing:</strong> Flutter test suites, Firebase Emulator tests, automated test coverage on production projects</li>
+<li><strong>Networking and tools:</strong> REST APIs, Dio, Git/GitHub (GitFlow, pull requests), Postman, Google Play Console, CI/CD, AI-assisted engineering</li>
+<li><strong>Languages:</strong> Arabic (native), English (intermediate)</li>
+</ul>
+</section>
+<section><h2>Work experience</h2>
+<article><h3>Freelance Flutter Developer, Self-employed</h3>
+<p class=meta>2026 – Present · Remote, Suez, Egypt</p>
+<ul>
+<li>Designed and shipped POS, 3PL warehouse and operations systems for paying clients: about 35 businesses run on my laundry system, and 2 companies run on my warehouse platform, one of them a shipping and fulfillment company.</li>
+<li>Implemented server-side access control and inventory and financial ledgers on Firebase and Supabase.</li>
+<li>Built browser-based thermal printing, barcode workflows and automated WhatsApp invoicing.</li>
+</ul>
+</article>
+<article><h3>Flutter Developer Trainee, EraaSoft</h3>
+<p class=meta>11/2025 – 04/2026 · Remote, Cairo, Egypt</p>
+<ul>
+<li>Built production-standard Flutter applications with MVVM Clean Architecture and BLoC/Cubit state management.</li>
+<li>Built REST API integrations with Dio, JWT token refresh interceptors and offline caching.</li>
+</ul>
+</article>
+</section>
+<section><h2>Featured projects</h2>
+<article><h3>Laundry System <span>(2026)</span></h3>
+<p class=meta>Operations, POS and car wash management suite</p>
+<ul>
+<li>In daily use by about 35 laundry businesses.</li>
+<li>Web POS, Android driver app and public order tracking, with real-time updates through Cloud Firestore streams.</li>
+<li>25 modules, ledger-based cashbox, receipt printing, automated WhatsApp invoices and 34 Firestore security rules modules.</li>
+</ul>
+</article>
+<article><h3>Stocked <span>(2026)</span></h3>
+<p class=meta>Multi-merchant 3PL warehouse and fulfillment platform</p>
+<ul>
+<li>Used by 2 client companies, one of them a shipping and fulfillment company.</li>
+<li>NestJS, PostgreSQL and Prisma backend with a Flutter Web client.</li>
+<li>Immutable ledger, barcode labels and a merchant portal, verified with 419 tests.</li>
+</ul>
+</article>
+<article><h3>Vaygoo <span>(2026 – Present)</span></h3>
+<p class=meta>Tourism and service booking app · <a href="https://www.vaygoo.com">vaygoo.com</a></p>
+<ul>
+<li>Live on Google Play and the App Store, with a web portal; online payments work in both the app and the website.</li>
+<li>Real-time booking status with Supabase Realtime, Google and Facebook sign-in, and Google Maps geolocation.</li>
+<li>Built with a remote team using GitFlow, pull-request reviews and Clean Architecture with Cubit.</li>
+</ul>
+</article>
+<article><h3>Pay-Oil POS <span>(2026)</span></h3>
+<p class=meta>Flutter Web point-of-sale system for oil shops</p>
+<ul>
+<li>Barcode checkout, hotkeys, receipt printing, shift handovers and supplier ledgers.</li>
+<li>9 modules and 2 roles, tested with 56 Flutter test suites and 13 emulator suites.</li>
+</ul>
+</article>
+</section>
+<section><h2>Education and certifications</h2>
+<ul>
+<li><strong>Flutter Developer Diploma, EraaSoft</strong> (11/2025 – 04/2026): Dart, OOP, Clean Architecture (MVVM), BLoC/Cubit, REST APIs and Firebase.</li>
+<li><strong>Code Smarter With AI, professional certificate</strong> (08/2026): 18 training hours on AI-assisted workflows, prompt engineering, automated debugging and code refactoring.</li>
+</ul>
+</section>
 </body>
 </html>

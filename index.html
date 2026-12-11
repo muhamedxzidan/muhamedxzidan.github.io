@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A4BD6'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='800' fill='%23FFFFFF'%3EMZ%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
   <script>
     (() => {
       let saved = null;
@@ -59,6 +59,13 @@
       --stage-cleancode: #D5EFC4;
       --stage-safaa: #F9D3CF;
       --stage-bookia: #EADFC8;
+      --accent-vaygoo: #B8480B;
+      --accent-stocked: #0F6B4A;
+      --accent-laundry: #3446C9;
+      --accent-payoil: #8A5F00;
+      --accent-cleancode: #3B7A12;
+      --accent-safaa: #B3323F;
+      --accent-bookia: #6B4A2B;
       --shot-shadow: 0 12px 32px rgba(14, 27, 46, 0.14);
       --backdrop: rgba(14, 27, 46, 0.8);
       --tilt-glare: rgba(255, 255, 255, 0.24);
@@ -91,6 +98,13 @@
       --stage-cleancode: #33591F;
       --stage-safaa: #6E2A33;
       --stage-bookia: #544526;
+      --accent-vaygoo: #FF9D66;
+      --accent-stocked: #5FD3A4;
+      --accent-laundry: #A3B1FF;
+      --accent-payoil: #FFD04D;
+      --accent-cleancode: #9BDB6B;
+      --accent-safaa: #FF9AA2;
+      --accent-bookia: #D9B48F;
       --shot-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
       --backdrop: rgba(4, 8, 16, 0.86);
       --tilt-glare: rgba(255, 255, 255, 0.18);
@@ -118,6 +132,13 @@
         --stage-cleancode: #33591F;
         --stage-safaa: #6E2A33;
         --stage-bookia: #544526;
+        --accent-vaygoo: #FF9D66;
+        --accent-stocked: #5FD3A4;
+        --accent-laundry: #A3B1FF;
+        --accent-payoil: #FFD04D;
+        --accent-cleancode: #9BDB6B;
+        --accent-safaa: #FF9AA2;
+        --accent-bookia: #D9B48F;
         --shot-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
         --backdrop: rgba(4, 8, 16, 0.86);
         --tilt-glare: rgba(255, 255, 255, 0.18);
@@ -577,6 +598,23 @@
       gap: var(--project-gap);
     }
 
+    .project-barcode {
+      display: block;
+      width: 100%;
+      height: 64px;
+      margin-bottom: 28px;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .project-barcode.is-drawn {
+      border-bottom: 0;
+    }
+
+    .small-project .project-barcode {
+      height: 44px;
+      margin-bottom: 20px;
+    }
+
     .project-head {
       display: grid;
       grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
@@ -585,11 +623,18 @@
       margin-bottom: clamp(24px, 3vw, 36px);
     }
 
+    .project h3,
+    .small-project h3 {
+      font-family: "Anybody", "Schibsted Grotesk", system-ui, sans-serif;
+      font-weight: 850;
+      font-stretch: 125%;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+      color: var(--accent);
+    }
+
     .project h3 {
-      font-size: clamp(1.9rem, 3.4vw, 2.8rem);
-      font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.025em;
+      font-size: clamp(1.55rem, 3.9vw, 2.8rem);
     }
 
     .project-lead {
@@ -826,10 +871,13 @@
 
     .small-project h3 {
       margin-top: 22px;
-      font-size: 28px;
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
+      font-size: 26px;
+    }
+
+    @media (min-width: 900px) and (max-width: 1100px) {
+      .small-project h3 {
+        font-size: 24px;
+      }
     }
 
     .small-project p {
@@ -1170,7 +1218,7 @@
 
       .small-projects {
         grid-template-columns: 1fr;
-        gap: 56px;
+        gap: 64px;
       }
 
       .about-grid {
@@ -1317,7 +1365,8 @@
         <p class="section-lead">Seven different products. Each one solves a different problem.</p>
 
         <div class="project-list">
-          <article id="project-vaygoo" class="project" style="--stage: var(--stage-vaygoo);">
+          <article id="project-vaygoo" class="project" style="--stage: var(--stage-vaygoo); --accent: var(--accent-vaygoo);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="VAYGOO"></canvas>
             <div class="project-head">
               <div>
                 <h3>Vaygoo</h3>
@@ -1385,7 +1434,8 @@
             </div>
           </article>
 
-          <article id="project-stocked" class="project" style="--stage: var(--stage-stocked);">
+          <article id="project-stocked" class="project" style="--stage: var(--stage-stocked); --accent: var(--accent-stocked);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="STOCKED"></canvas>
             <div class="project-head">
               <div>
                 <h3>Stocked</h3>
@@ -1449,7 +1499,8 @@
             </div>
           </article>
 
-          <article id="project-laundry-system" class="project" style="--stage: var(--stage-laundry);">
+          <article id="project-laundry-system" class="project" style="--stage: var(--stage-laundry); --accent: var(--accent-laundry);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="LAUNDRY SYSTEM"></canvas>
             <div class="project-head">
               <div>
                 <h3>Laundry System</h3>
@@ -1518,7 +1569,8 @@
             </div>
           </article>
 
-          <article id="project-pay-oil" class="project" style="--stage: var(--stage-payoil);">
+          <article id="project-pay-oil" class="project" style="--stage: var(--stage-payoil); --accent: var(--accent-payoil);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="PAY-OIL POS"></canvas>
             <div class="project-head">
               <div>
                 <h3>Pay-Oil POS</h3>
@@ -1577,7 +1629,8 @@
         </div>
 
         <div class="small-projects">
-          <article id="project-cleancode-laundry" class="small-project" style="--stage: var(--stage-cleancode);">
+          <article id="project-cleancode-laundry" class="small-project" style="--stage: var(--stage-cleancode); --accent: var(--accent-cleancode);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="CLEAN CODE"></canvas>
             <div class="small-stage">
               <button type="button" class="shot-btn" data-group="cleancode-laundry" aria-label="View Clean Code home page">
                 <img src="assets/image/web/cleancode_home.webp" alt="Clean Code home page" width="1600" height="1000" loading="lazy">
@@ -1591,7 +1644,8 @@
             </div>
           </article>
 
-          <article id="project-miss-safaa" class="small-project" style="--stage: var(--stage-safaa);">
+          <article id="project-miss-safaa" class="small-project" style="--stage: var(--stage-safaa); --accent: var(--accent-safaa);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="MISS SAFAA"></canvas>
             <div class="small-stage">
               <button type="button" class="shot-btn" data-group="miss-safaa" aria-label="View Miss Safaa home page">
                 <img src="assets/image/web/miss_safaa_web.webp" alt="Miss Safaa home page" width="1024" height="498" loading="lazy">
@@ -1605,7 +1659,8 @@
             </div>
           </article>
 
-          <article id="project-bookia" class="small-project" style="--stage: var(--stage-bookia);">
+          <article id="project-bookia" class="small-project" style="--stage: var(--stage-bookia); --accent: var(--accent-bookia);">
+            <canvas class="project-barcode" aria-hidden="true" data-code="BOOKIA"></canvas>
             <div class="small-stage small-stage--phones">
               <button type="button" class="shot-btn" data-group="bookia" aria-label="View Home">
                 <img src="assets/image/web/bookia_home.webp" alt="Home" width="467" height="1024" loading="lazy">
@@ -1861,30 +1916,52 @@
         return values.map((v) => CODE128_PATTERNS[v]);
       }
 
-      function parseHexColor(hex, fallback) {
-        const clean = (hex || "").trim().replace("#", "");
-        if (clean.length === 6) {
-          const n = parseInt(clean, 16);
-          if (!Number.isNaN(n)) return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+      function parseColor(value, fallback) {
+        const clean = (value || "").trim();
+        if (clean.startsWith("#")) {
+          const hex = clean.slice(1);
+          if (hex.length === 6) {
+            const n = parseInt(hex, 16);
+            if (!Number.isNaN(n)) return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+          } else if (hex.length === 3) {
+            const r = parseInt(hex[0] + hex[0], 16);
+            const g = parseInt(hex[1] + hex[1], 16);
+            const b = parseInt(hex[2] + hex[2], 16);
+            if (!Number.isNaN(r) && !Number.isNaN(g) && !Number.isNaN(b)) return [r, g, b];
+          }
         }
+        const rgb = clean.match(/^rgba?\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)/);
+        if (rgb) return [Number(rgb[1]), Number(rgb[2]), Number(rgb[3])];
         return fallback;
       }
 
-      function initBarcode() {
-        const canvas = document.getElementById("hero-barcode");
-        const hero = document.getElementById("top");
-        if (!canvas || !hero) return null;
+      function createBarcode(canvas, options) {
+        if (!canvas) return null;
         const ctx = canvas.getContext("2d");
         if (!ctx) return null;
 
-        const symbolPatterns = encodeCode128B("MOHAMED ZIDAN");
+        const text = options.text || "";
+        if (!text) return null;
+
+        const pointerArea = options.pointerArea || canvas;
+        const colorSource = options.colorSource || canvas;
+        const colorVar = options.colorVar || "--accent";
+        const hotColorVar = options.hotColorVar || null;
+        const baseline = options.baseline || 0;
+        const restBase = options.restHeight != null ? options.restHeight : 0.38;
+        const hoverRadius = options.radius || 180;
+        const introDuration = options.introDuration || 950;
+        const enableScrollWaves = Boolean(options.scrollWaves);
+        const ignoreInteractive = Boolean(options.ignoreInteractive);
+        const getModuleWidth = typeof options.moduleWidth === "function"
+          ? options.moduleWidth
+          : () => options.moduleWidth || 3;
+
+        const symbolPatterns = encodeCode128B(text);
         const symbolRuns = [];
-        let symbolModules = 0;
         for (const pattern of symbolPatterns) {
           for (let i = 0; i < pattern.length; i++) {
-            const width = Number(pattern[i]);
-            symbolRuns.push({ bar: i % 2 === 0, width });
-            symbolModules += width;
+            symbolRuns.push({ bar: i % 2 === 0, width: Number(pattern[i]) });
           }
         }
         const quietZoneModules = 10;
@@ -1894,14 +1971,16 @@
         let dpr = 1;
         let bars = [];
         let baseRgb = [61, 116, 234];
-        let hotRgb = [255, 255, 255];
+        let hotRgb = hotColorVar ? [255, 255, 255] : null;
+        let baseCss = "rgb(61,116,234)";
 
-        // The wave starts once the bars themselves are on screen
-        let heroVisible = !("IntersectionObserver" in window);
+        // The wave starts once the canvas itself enters the viewport
+        let visible = !("IntersectionObserver" in window);
         let rafId = 0;
         let lastFrame = 0;
         let introStart = 0;
         let introDone = isReducedMotion();
+        let baselineFrac = introDone ? 1 : 0;
         let pointerActive = false;
         let pointerX = 0;
         let ripples = [];
@@ -1911,9 +1990,12 @@
         let touchSeen = Boolean(coarseMQ && coarseMQ.matches);
 
         function readColors() {
-          const styles = getComputedStyle(root);
-          baseRgb = parseHexColor(styles.getPropertyValue("--bar"), [61, 116, 234]);
-          hotRgb = parseHexColor(styles.getPropertyValue("--bar-hot"), [255, 255, 255]);
+          const styles = getComputedStyle(colorSource);
+          baseRgb = parseColor(styles.getPropertyValue(colorVar), baseRgb);
+          baseCss = "rgb(" + baseRgb[0] + "," + baseRgb[1] + "," + baseRgb[2] + ")";
+          if (hotColorVar) {
+            hotRgb = parseColor(styles.getPropertyValue(hotColorVar), [255, 255, 255]);
+          }
         }
 
         function buildBars() {
@@ -1925,7 +2007,7 @@
           canvas.height = Math.round(height * dpr);
           ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-          const mod = window.innerWidth < 640 ? 3 : 4;
+          const mod = getModuleWidth();
           const nextBars = [];
           let cursor = 0;
           let idx = 0;
@@ -1935,7 +2017,7 @@
               const run = symbolRuns[r];
               const runW = run.width * mod;
               if (run.bar) {
-                const restH = 0.34 + ((idx * 37) % 9) * 0.01;
+                const restH = restBase - 0.04 + ((idx * 37) % 9) * 0.01;
                 const initialH = introDone ? restH : 0;
                 nextBars.push({
                   x: cursor,
@@ -1957,16 +2039,28 @@
 
         function draw() {
           ctx.clearRect(0, 0, width, height);
+          const usableH = Math.max(1, height - baseline);
+
+          if (baseline > 0 && baselineFrac > 0) {
+            ctx.fillStyle = baseCss;
+            ctx.fillRect(0, height - baseline, width * Math.min(1, baselineFrac), baseline);
+          }
+
+          if (!hotRgb) ctx.fillStyle = baseCss;
+
           for (let i = 0; i < bars.length; i++) {
             const bar = bars[i];
-            const barH = Math.max(0, Math.min(1, bar.h)) * height;
+            const barH = Math.max(0, Math.min(1, bar.h)) * usableH;
             if (barH < 0.5) continue;
-            const t = Math.max(0, Math.min(1, bar.heat));
-            const r = Math.round(baseRgb[0] + (hotRgb[0] - baseRgb[0]) * t);
-            const g = Math.round(baseRgb[1] + (hotRgb[1] - baseRgb[1]) * t);
-            const b = Math.round(baseRgb[2] + (hotRgb[2] - baseRgb[2]) * t);
-            ctx.fillStyle = "rgb(" + r + "," + g + "," + b + ")";
-            ctx.fillRect(bar.x, height - barH, bar.w, barH);
+            if (hotRgb) {
+              const t = Math.max(0, Math.min(1, bar.heat));
+              const r = Math.round(baseRgb[0] + (hotRgb[0] - baseRgb[0]) * t);
+              const g = Math.round(baseRgb[1] + (hotRgb[1] - baseRgb[1]) * t);
+              const b = Math.round(baseRgb[2] + (hotRgb[2] - baseRgb[2]) * t);
+              ctx.fillStyle = "rgb(" + r + "," + g + "," + b + ")";
+            }
+            const topY = height - baseline - barH;
+            ctx.fillRect(bar.x, topY, bar.w, baseline > 0 ? barH + 1 : barH);
           }
         }
 
@@ -1978,23 +2072,29 @@
         }
 
         function startLoop() {
-          if (rafId || !heroVisible || isReducedMotion()) return;
+          if (rafId || !visible || isReducedMotion()) return;
           lastFrame = performance.now();
           rafId = requestAnimationFrame(tick);
         }
 
         function tick(now) {
           rafId = 0;
-          if (!heroVisible || isReducedMotion()) return;
+          if (!visible || isReducedMotion()) return;
 
           const dt = Math.min(Math.max((now - lastFrame) / 1000, 0.001), 0.05);
           lastFrame = now;
 
           if (!introDone && !introStart) introStart = now;
           const introElapsed = introStart ? now - introStart : 0;
-          if (!introDone && introElapsed >= 950) introDone = true;
+          if (!introDone && introElapsed >= introDuration) {
+            introDone = true;
+            baselineFrac = 1;
+          } else if (!introDone && baseline > 0) {
+            const baseDur = introDuration * 0.6;
+            const bp = Math.max(0, Math.min(1, introElapsed / baseDur));
+            baselineFrac = 1 - Math.pow(1 - bp, 3);
+          }
 
-          // Advance ripples and touch scroll waves
           for (let i = ripples.length - 1; i >= 0; i--) {
             ripples[i].age += dt;
             if (ripples[i].age > 1.15) ripples.splice(i, 1);
@@ -2005,19 +2105,28 @@
           }
 
           let moving = !introDone || ripples.length > 0 || scrollWaves.length > 0;
-          const hoverRadius = 180;
           const substeps = dt > 0.025 ? 2 : 1;
           const stepDt = dt / substeps;
           const stiffness = 175;
           const damping = 19;
           const heatRate = 1 - Math.exp(-14 * dt);
+          const rippleWidth = Math.min(110, Math.round(hoverRadius * 0.8));
 
           for (let i = 0; i < bars.length; i++) {
             const bar = bars[i];
 
             if (!introDone) {
-              const delay = (bar.cx / Math.max(width, 1)) * 450;
-              const p = Math.max(0, Math.min(1, (introElapsed - delay) / 450));
+              const xFrac = bar.cx / Math.max(width, 1);
+              let delay;
+              let riseDur;
+              if (baseline > 0) {
+                delay = introDuration * 0.1 + xFrac * (introDuration * 0.45);
+                riseDur = introDuration * 0.45;
+              } else {
+                delay = xFrac * 450;
+                riseDur = 450;
+              }
+              const p = Math.max(0, Math.min(1, (introElapsed - delay) / riseDur));
               const eased = 1 - Math.pow(1 - p, 3);
               bar.h = bar.restH * eased;
               bar.v = 0;
@@ -2033,7 +2142,7 @@
               if (dist < hoverRadius) {
                 const influence = 0.5 * (1 + Math.cos((Math.PI * dist) / hoverRadius));
                 targetH = Math.max(targetH, bar.restH + (1 - bar.restH) * influence);
-                targetHeat = Math.max(targetHeat, influence);
+                if (hotRgb) targetHeat = Math.max(targetHeat, influence);
               }
             }
 
@@ -2041,11 +2150,11 @@
               const rip = ripples[r];
               const radius = rip.age * 680;
               const dist = Math.abs(Math.abs(bar.cx - rip.x) - radius);
-              if (dist < 110) {
+              if (dist < rippleWidth) {
                 const decay = Math.max(0, 1 - rip.age / 1.15);
-                const pulse = 0.5 * (1 + Math.cos((Math.PI * dist) / 110)) * decay;
+                const pulse = 0.5 * (1 + Math.cos((Math.PI * dist) / rippleWidth)) * decay;
                 targetH = Math.min(1, Math.max(targetH, bar.restH + (0.98 - bar.restH) * pulse));
-                targetHeat = Math.max(targetHeat, pulse * 0.9);
+                if (hotRgb) targetHeat = Math.max(targetHeat, pulse * 0.9);
               }
             }
 
@@ -2057,7 +2166,7 @@
                 const decay = Math.max(0, 1 - wave.age / 0.9) * wave.strength;
                 const lift = 0.5 * (1 + Math.cos((Math.PI * dist) / 140)) * decay;
                 targetH = Math.min(0.88, Math.max(targetH, bar.restH + 0.42 * lift));
-                targetHeat = Math.max(targetHeat, lift * 0.55);
+                if (hotRgb) targetHeat = Math.max(targetHeat, lift * 0.55);
               }
             }
 
@@ -2066,23 +2175,27 @@
               bar.v += force * stepDt;
               bar.h += bar.v * stepDt;
             }
-            bar.heat += (targetHeat - bar.heat) * heatRate;
+            if (hotRgb) {
+              bar.heat += (targetHeat - bar.heat) * heatRate;
+            } else {
+              bar.heat = 0;
+            }
 
             if (
               Math.abs(bar.h - targetH) > 0.001 ||
               Math.abs(bar.v) > 0.001 ||
-              Math.abs(bar.heat - targetHeat) > 0.005
+              (hotRgb && Math.abs(bar.heat - targetHeat) > 0.005)
             ) {
               moving = true;
             } else {
               bar.h = targetH;
               bar.v = 0;
-              bar.heat = targetHeat;
+              bar.heat = hotRgb ? targetHeat : 0;
             }
           }
 
           draw();
-          if (moving && heroVisible) {
+          if (moving && visible) {
             rafId = requestAnimationFrame(tick);
           }
         }
@@ -2090,6 +2203,7 @@
         function snapToRest() {
           stopLoop();
           introDone = true;
+          baselineFrac = 1;
           ripples = [];
           scrollWaves = [];
           pointerActive = false;
@@ -2104,6 +2218,7 @@
         readColors();
         buildBars();
         draw();
+        if (baseline > 0) canvas.classList.add("is-drawn");
 
         if (!isReducedMotion()) {
           startLoop();
@@ -2112,8 +2227,8 @@
         if ("IntersectionObserver" in window) {
           const observer = new IntersectionObserver(
             (entries) => {
-              heroVisible = entries[0] ? entries[0].isIntersecting : true;
-              if (!heroVisible) {
+              visible = entries[0] ? entries[0].isIntersecting : true;
+              if (!visible) {
                 stopLoop();
               } else if (!introDone || ripples.length > 0 || scrollWaves.length > 0 || pointerActive) {
                 startLoop();
@@ -2124,7 +2239,7 @@
           observer.observe(canvas);
         }
 
-        hero.addEventListener("pointermove", (event) => {
+        pointerArea.addEventListener("pointermove", (event) => {
           if (event.pointerType === "touch") {
             touchSeen = true;
             return;
@@ -2136,40 +2251,46 @@
           startLoop();
         });
 
-        hero.addEventListener("pointerleave", () => {
+        pointerArea.addEventListener("pointerleave", () => {
           if (!pointerActive) return;
           pointerActive = false;
           startLoop();
         });
 
-        hero.addEventListener("pointerdown", (event) => {
+        pointerArea.addEventListener("pointerdown", (event) => {
           if (event.pointerType === "touch") touchSeen = true;
           if (isReducedMotion()) return;
-          if (event.target && event.target.closest("a, button")) return;
+          if (ignoreInteractive && event.target && event.target.closest("a, button")) return;
+          if (!introDone) {
+            introDone = true;
+            baselineFrac = 1;
+          }
           const rect = canvas.getBoundingClientRect();
           ripples.push({ x: event.clientX - rect.left, age: 0 });
           if (ripples.length > 5) ripples.shift();
           startLoop();
         });
 
-        let lastWaveTime = 0;
-        window.addEventListener(
-          "scroll",
-          () => {
-            const currentY = window.scrollY;
-            const dy = currentY - lastScrollY;
-            lastScrollY = currentY;
-            if (!touchSeen || !heroVisible || isReducedMotion()) return;
-            const now = performance.now();
-            if (Math.abs(dy) < 3 || now - lastWaveTime < 140) return;
-            lastWaveTime = now;
-            const strength = Math.min(1, Math.abs(dy) / 36);
-            scrollWaves.push({ dir: dy > 0 ? 1 : -1, strength, age: 0 });
-            if (scrollWaves.length > 3) scrollWaves.shift();
-            startLoop();
-          },
-          { passive: true }
-        );
+        if (enableScrollWaves) {
+          let lastWaveTime = 0;
+          window.addEventListener(
+            "scroll",
+            () => {
+              const currentY = window.scrollY;
+              const dy = currentY - lastScrollY;
+              lastScrollY = currentY;
+              if (!touchSeen || !visible || isReducedMotion()) return;
+              const now = performance.now();
+              if (Math.abs(dy) < 3 || now - lastWaveTime < 140) return;
+              lastWaveTime = now;
+              const strength = Math.min(1, Math.abs(dy) / 36);
+              scrollWaves.push({ dir: dy > 0 ? 1 : -1, strength, age: 0 });
+              if (scrollWaves.length > 3) scrollWaves.shift();
+              startLoop();
+            },
+            { passive: true }
+          );
+        }
 
         let resizeRaf = 0;
         window.addEventListener("resize", () => {
@@ -2189,6 +2310,56 @@
           },
           onMotionChange(reduced) {
             if (reduced) snapToRest();
+          }
+        };
+      }
+
+      function initBarcodes() {
+        const instances = [];
+        const heroCanvas = document.getElementById("hero-barcode");
+        const hero = document.getElementById("top");
+        if (heroCanvas && hero) {
+          const heroBar = safeInit(() => createBarcode(heroCanvas, {
+            text: "MOHAMED ZIDAN",
+            moduleWidth: () => (window.innerWidth < 640 ? 3 : 4),
+            restHeight: 0.38,
+            pointerArea: hero,
+            ignoreInteractive: true,
+            radius: 180,
+            baseline: 0,
+            colorSource: root,
+            colorVar: "--bar",
+            hotColorVar: "--bar-hot",
+            introDuration: 950,
+            scrollWaves: true
+          }));
+          if (heroBar) instances.push(heroBar);
+        }
+
+        document.querySelectorAll('.project-barcode').forEach((canvas) => {
+          const isSmall = Boolean(canvas.closest('.small-project'));
+          const strip = safeInit(() => createBarcode(canvas, {
+            text: canvas.dataset.code || "",
+            moduleWidth: isSmall ? 2 : 3,
+            restHeight: 0.45,
+            pointerArea: canvas,
+            radius: 110,
+            baseline: 4,
+            colorSource: canvas,
+            colorVar: "--accent",
+            hotColorVar: null,
+            introDuration: 800,
+            scrollWaves: false
+          }));
+          if (strip) instances.push(strip);
+        });
+
+        return {
+          refreshColors() {
+            instances.forEach((item) => safeInit(() => item.refreshColors()));
+          },
+          onMotionChange(reduced) {
+            instances.forEach((item) => safeInit(() => item.onMotionChange(reduced)));
           }
         };
       }
@@ -2665,8 +2836,8 @@
         });
       }
 
-      const barcode = safeInit(initBarcode);
-      safeInit(() => initTheme(() => { if (barcode) barcode.refreshColors(); }));
+      const barcodes = safeInit(initBarcodes);
+      safeInit(() => initTheme(() => { if (barcodes) barcodes.refreshColors(); }));
       safeInit(initHeadlinePreview);
       const stageReveals = safeInit(initStageReveals);
       if (!stageReveals) root.classList.remove("motion");
@@ -2676,7 +2847,7 @@
 
       onMediaChange(reducedMQ, (event) => {
         const reduced = event.matches;
-        if (barcode) barcode.onMotionChange(reduced);
+        if (barcodes) barcodes.onMotionChange(reduced);
         if (stageReveals) stageReveals.onMotionChange(reduced);
         if (mainTilt) mainTilt.onMotionChange(reduced);
       });

@@ -61,7 +61,7 @@ Flutter Developer based in Suez, Egypt, shipping cross-platform applications for
   </tr>
 </table>
 
-### All 7 Projects
+### All 8 Projects
 
 | Project | Summary | Key Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -69,6 +69,7 @@ Flutter Developer based in Suez, Egypt, shipping cross-platform applications for
 | **Laundry System** | Operations, POS, accounting, and fleet dispatch suite uniting a Flutter Web POS/admin panel, an Android field driver app, zero-PII public order tracking, WebUSB & QZ Tray thermal printing, and an append-only cashbox ledger. | Flutter Web & Android, BLoC/Cubit, Cloud Firestore, Firestore Rules, WebUSB (ESC/POS), QZ Tray (TSPL) | [Project](https://muhamedxzidan.github.io/#project-laundry-system) |
 | **Pay-Oil POS** | Arabic-first automotive lubricants POS & inventory system supporting jerrycan and loose-liter sales from one milli-unit balance, weighted costing, Code128 scanning, F2–F10 hotkeys, WebUSB 80mm printing, and Firebase Spark rules. | Flutter Web, BLoC/Cubit, GoRouter, Cloud Firestore (Spark), WebUSB (ESC/POS) | [Project](https://muhamedxzidan.github.io/#project-pay-oil) |
 | **Vaygoo** | Collaborative on-demand tourism & service booking ecosystem (mobile app + live web portal) with real-time reservations, Google/Facebook OAuth, and Google Maps geolocation. | Flutter (iOS/Android/Web), BLoC/Cubit, Supabase Realtime, Google Maps, OAuth | [Project](https://muhamedxzidan.github.io/#project-vaygoo) · [Live Web](https://www.vaygoo.com) · [Google Play](https://play.google.com/store/apps/details?id=com.vaygoo.travel) · [App Store](https://apps.apple.com/app/id6826380839) |
+| **Miss Safaa Kids** | Arabic learning app for children: a 28-letter path (listen, match, colour, stroke-ordered tracing), counting, racing games, and a gated parent area with progress. | Flutter (iOS/Android), BLoC/Cubit, Firebase Auth, SharedPreferences | [Project](https://muhamedxzidan.github.io/#project-miss-safaa-kids) |
 | **Clean Code Laundry** | High-speed Astro web platform for carpet and upholstery care featuring an interactive square-meter pricing calculator, receipt lookup, LocalBusiness Schema.org SEO, and direct WhatsApp booking. | Astro (Islands Architecture), JS/TS, Schema.org SEO, Responsive RTL | [Project](https://muhamedxzidan.github.io/#project-cleancode-laundry) · [Live Site](https://cleancode-laundry.com/) |
 | **Miss Safaa** | Interactive children's educational books platform built with Flutter Web, dynamic SEO/OpenGraph metadata, responsive RTL layout, and direct WhatsApp ordering on Firebase Hosting. | Flutter Web, BLoC/Cubit, `seo`, `meta_seo`, `flutter_screenutil`, Firebase Hosting | [Project](https://muhamedxzidan.github.io/#project-miss-safaa) · [Live Site](https://miss-safaa.web.app/) |
 | **Bookia Store** | Production-style bookstore mobile app built with Feature-First Clean Architecture, an 8-step OTP authentication journey, encrypted session storage, and REST API cart & wishlist flows. | Flutter (iOS/Android), Clean Architecture, BLoC/Cubit, Dio REST API, Secure Storage, Rive | [Project](https://muhamedxzidan.github.io/#project-bookia) |
@@ -102,7 +103,7 @@ This repository powers [muhamedxzidan.github.io](https://muhamedxzidan.github.io
 
 ```text
 .
-├── index.html                              # Single-page portfolio (inline CSS & JS) with 7 project sections
+├── index.html                              # Single-page portfolio (inline CSS & JS) with 8 project sections
 ├── cv_template.html                        # Printable A4 HTML/CSS source for the PDF resume
 ├── Mohamed_Zidan_Flutter_Developer_CV.pdf  # Downloadable PDF resume
 ├── README.md                               # Repository documentation
